@@ -402,7 +402,8 @@
     #modeSelectModal:not(.hidden) > div,
     #shuffleModal:not(.hidden) > div,
     #quickEditModal:not(.hidden) > div,
-    #submitConfirmModal:not(.hidden) > div {
+    #submitConfirmModal:not(.hidden) > div,
+    #pauseOverlay:not(.hidden) > div {
       animation: animModalPop 0.18s cubic-bezier(0.22, 1, 0.36, 1) both;
     }
     .pfilter-option-btn:active:not(:disabled),
@@ -423,9 +424,34 @@
       #modeSelectModal:not(.hidden) > div,
       #shuffleModal:not(.hidden) > div,
       #quickEditModal:not(.hidden) > div,
-      #submitConfirmModal:not(.hidden) > div {
+      #submitConfirmModal:not(.hidden) > div,
+    #pauseOverlay:not(.hidden) > div {
         animation: none !important;
       }
+    }
+    .review-fade-overlay {
+      background: linear-gradient(to bottom, rgba(248, 250, 252, 0), rgba(248, 250, 252, 0.92) 72%, rgba(248, 250, 252, 1));
+    }
+    html.dark .review-fade-overlay {
+      background: linear-gradient(to bottom, rgba(15, 23, 42, 0), rgba(15, 23, 42, 0.92) 72%, rgba(15, 23, 42, 1));
+    }
+    .lib-filter-chip.active {
+      background-color: #4F46E5 !important;
+      color: #FFFFFF !important;
+      border-color: #4F46E5 !important;
+    }
+    html.dark .lib-filter-chip.active {
+      background-color: #6366F1 !important;
+      color: #FFFFFF !important;
+      border-color: #818CF8 !important;
+    }
+    @keyframes reviewAimFlash {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(99, 102, 241, 0); }
+      25%, 65% { box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.75); }
+    }
+    .review-aim-highlight {
+      animation: reviewAimFlash 1.8s ease-out;
+      border-color: #6366F1 !important;
     }
   </style>
 </head>
@@ -434,7 +460,7 @@
   <!-- Top Navigation Bar -->
   <header class="bg-white border-b border-slate-200 sticky top-0 z-30">
     <div class="max-w-4xl mx-auto px-3 sm:px-6 h-14 flex items-center justify-between gap-2">
-      <div class="flex items-center gap-2.5 min-w-0">
+      <div class="hidden sm:flex items-center gap-2.5 min-w-0">
         <div class="w-8 h-8 rounded-lg bg-indigo-600 text-white flex items-center justify-center shrink-0">
           <i data-lucide="book-open-check" class="w-4 h-4"></i>
         </div>
@@ -448,7 +474,7 @@
         </div>
       </div>
 
-      <nav class="flex items-center gap-1 sm:gap-1.5 shrink-0">
+      <nav class="flex items-center justify-between sm:justify-end gap-1 sm:gap-1.5 flex-1 sm:flex-none shrink-0">
         <div class="hidden sm:flex items-center border border-slate-200 rounded-lg overflow-hidden mr-0.5">
           <button id="fontDecBtn" type="button" title="Giảm cỡ chữ" class="px-2 py-1 text-xs font-bold text-slate-600 hover:bg-slate-100 transition">A-</button>
           <button id="fontIncBtn" type="button" title="Tăng cỡ chữ" class="px-2 py-1 text-xs font-bold text-slate-600 hover:bg-slate-100 border-l border-slate-200 transition">A+</button>
@@ -617,9 +643,14 @@ Câu 3: Kết quả của 3 : 2 viết dưới dạng số thập phân (dùng d
           </span>
         </div>
         <div class="flex items-center justify-between sm:justify-end gap-2 w-full sm:w-auto sm:ml-auto">
-          <span id="practiceTimerBadge" class="hidden inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-indigo-50 text-indigo-700 font-mono text-xs font-bold border border-indigo-200">
-            <i data-lucide="timer" class="w-3.5 h-3.5"></i>
-            <span id="practiceTimerText">00:00</span>
+          <span class="inline-flex items-center gap-1">
+            <span id="practiceTimerBadge" class="hidden inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-indigo-50 text-indigo-700 font-mono text-xs font-bold border border-indigo-200">
+              <i data-lucide="timer" class="w-3.5 h-3.5"></i>
+              <span id="practiceTimerText">00:00</span>
+            </span>
+            <button id="pauseTimerBtn" type="button" title="Tạm dừng đồng hồ" class="hidden w-7 h-7 rounded-lg bg-amber-50 hover:bg-amber-100 border border-amber-200 text-amber-700 flex items-center justify-center transition shrink-0">
+              <i data-lucide="pause" class="w-3.5 h-3.5"></i>
+            </button>
           </span>
           <div class="flex sm:hidden items-center border border-slate-200 rounded-lg overflow-hidden">
             <button id="fontDecBtnMobile" type="button" title="Giảm cỡ chữ" class="px-2 py-1 text-[11px] font-bold text-slate-600">A-</button>
@@ -727,7 +758,9 @@ Câu 3: Kết quả của 3 : 2 viết dưới dạng số thập phân (dùng d
           </div>
         </div>
 
-        <div class="mt-6 flex flex-wrap items-center justify-center gap-2.5">
+        <div id="resultsBreakdownRow" class="mt-3 flex flex-wrap items-center justify-center gap-2 text-xs font-semibold"></div>
+
+        <div class="mt-5 flex flex-wrap items-center justify-center gap-2.5">
           <button id="retryAllBtn" type="button" class="px-4 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-semibold transition flex items-center gap-1.5">
             <i data-lucide="rotate-ccw" class="w-4 h-4"></i>
             Làm lại toàn bộ
@@ -743,9 +776,15 @@ Câu 3: Kết quả của 3 : 2 viết dưới dạng số thập phân (dùng d
         </div>
       </div>
 
-      <!-- Review Filters -->
+      <!-- Review Filters & Search Jump -->
+      <div class="space-y-2.5">
       <div class="flex flex-wrap items-center justify-between gap-2">
-        <h3 class="text-base font-bold text-slate-900">Xem lại toàn bộ bài làm & Chỗ sai ban đầu</h3>
+        <div class="flex items-center gap-2">
+          <h3 class="text-base font-bold text-slate-900">Xem lại toàn bộ bài làm & Chỗ sai ban đầu</h3>
+          <button id="reviewSearchToggleBtn" type="button" title="Tìm nhanh theo số thứ tự câu" class="w-8 h-8 rounded-xl bg-white hover:bg-indigo-50 border border-slate-200 hover:border-indigo-300 text-indigo-600 flex items-center justify-center shrink-0 transition">
+            <i data-lucide="search" class="w-4 h-4"></i>
+          </button>
+        </div>
         <div class="flex flex-wrap items-center gap-1 bg-white p-1 rounded-xl border border-slate-200 text-xs">
           <button data-filter="all" class="review-filter-btn px-2.5 py-1.5 rounded-lg font-semibold bg-indigo-600 text-white">Tất cả</button>
           <button data-filter="wrong" class="review-filter-btn px-2.5 py-1.5 rounded-lg font-semibold text-slate-600 hover:bg-slate-100">Sai ban đầu</button>
@@ -753,20 +792,25 @@ Câu 3: Kết quả của 3 : 2 viết dưới dạng số thập phân (dùng d
           <button data-filter="correct" class="review-filter-btn px-2.5 py-1.5 rounded-lg font-semibold text-slate-600 hover:bg-slate-100">Đúng lần đầu</button>
         </div>
       </div>
+      <div id="reviewSearchBar" class="hidden flex items-center gap-2 bg-white border border-indigo-200 rounded-xl p-2 azota-shadow anim-slide-next">
+        <i data-lucide="search" class="w-4 h-4 text-indigo-500 ml-1 shrink-0"></i>
+        <input id="reviewJumpInput" type="tel" inputmode="numeric" pattern="[0-9]*" placeholder="Nhập số thứ tự câu cần tìm (vd: 12)..." class="flex-1 min-w-0 bg-transparent text-sm font-semibold text-slate-900 focus:outline-none px-1 py-1" />
+        <button id="reviewJumpBtn" type="button" class="px-3.5 py-1.5 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-semibold shrink-0 transition">Đi tới</button>
+        <button id="reviewSearchCloseBtn" type="button" title="Đóng" class="w-7 h-7 rounded-lg hover:bg-slate-100 text-slate-500 flex items-center justify-center shrink-0 transition">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+      </div>
 
       <!-- Review List -->
-      <div id="reviewList" class="space-y-3"></div>
-
-      <!-- Practice History (toggleable) -->
-      <div id="historyCard" class="hidden bg-white rounded-2xl p-5 azota-shadow border border-slate-100 space-y-3 anim-view-enter">
-        <div class="flex items-center justify-between gap-2">
-          <h3 class="text-sm sm:text-base font-bold text-slate-900 flex items-center gap-1.5">
-            <i data-lucide="history" class="w-4 h-4 text-sky-600"></i>
-            Lịch sử các lần luyện tập
-          </h3>
-          <button id="clearHistoryBtn" type="button" class="text-xs font-semibold text-red-600 hover:underline">Xóa lịch sử</button>
+      <div class="relative">
+        <div id="reviewList" class="space-y-3"></div>
+        <div id="reviewShowMoreWrap" class="hidden relative -mt-12 pt-16 pb-2 flex justify-center review-fade-overlay rounded-b-2xl">
+          <button id="reviewShowMoreBtn" type="button" class="px-5 py-2.5 rounded-xl bg-white/90 hover:bg-white border border-slate-300 shadow-sm text-indigo-700 text-xs sm:text-sm font-semibold backdrop-blur-xs transition flex items-center gap-1.5">
+            <i data-lucide="chevron-down" class="w-4 h-4"></i>
+            <span id="reviewShowMoreText">Xem thêm</span>
+          </button>
         </div>
-        <div id="historyList" class="space-y-2 text-xs sm:text-sm"></div>
       </div>
     </section>
 
@@ -806,6 +850,10 @@ Câu 3: Kết quả của 3 : 2 viết dưới dạng số thập phân (dùng d
             <i data-lucide="history" class="w-4 h-4 text-sky-600"></i>
             Lịch sử
           </button>
+          <button id="libChronicReviewBtn" type="button" title="Gom các câu đã sai kinh niên từ mọi bộ đề thành 1 bài ôn" class="px-3.5 py-2 rounded-xl bg-orange-50 hover:bg-orange-100 border border-orange-200 text-orange-700 text-xs sm:text-sm font-semibold transition flex items-center gap-1.5">
+            <i data-lucide="flame" class="w-4 h-4"></i>
+            <span id="libChronicReviewText">Ôn câu hay sai</span>
+          </button>
         </div>
         <div class="w-full pt-3 mt-1 border-t border-slate-100 flex flex-wrap items-center justify-between gap-2">
           <p class="text-[11px] sm:text-xs text-slate-500">Tick chọn nhiều đề để xóa cùng lúc (xóa xong bấm <strong>Xuất thư viện chung</strong> rồi tải đè lên GitHub để đồng bộ xóa).</p>
@@ -819,6 +867,18 @@ Câu 3: Kết quả của 3 : 2 viết dưới dạng số thập phân (dùng d
               Xóa tất cả
             </button>
           </div>
+        </div>
+      </div>
+      <div id="libSearchFilterBar" class="hidden bg-white rounded-2xl p-3.5 sm:p-4 border border-slate-200 azota-shadow space-y-2.5">
+        <div class="relative">
+          <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none"></i>
+          <input id="libSearchInput" type="text" placeholder="Tìm nhanh bộ đề theo tên..." class="w-full rounded-xl border border-slate-200 bg-slate-50 pl-9 pr-3 py-2 text-xs sm:text-sm text-slate-900 focus:outline-none focus:border-indigo-500" />
+        </div>
+        <div class="flex flex-wrap items-center gap-1.5 text-xs">
+          <button type="button" data-lib-filter="all" class="lib-filter-chip active px-3 py-1 rounded-lg border border-slate-200 bg-slate-50 text-slate-600 font-semibold transition">Tất cả</button>
+          <button type="button" data-lib-filter="important" class="lib-filter-chip px-3 py-1 rounded-lg border border-slate-200 bg-slate-50 text-slate-600 font-semibold transition">Quan trọng</button>
+          <button type="button" data-lib-filter="shared" class="lib-filter-chip px-3 py-1 rounded-lg border border-slate-200 bg-slate-50 text-slate-600 font-semibold transition">Đề chung</button>
+          <button type="button" data-lib-filter="private" class="lib-filter-chip px-3 py-1 rounded-lg border border-slate-200 bg-slate-50 text-slate-600 font-semibold transition">Cá nhân</button>
         </div>
       </div>
       <label id="libSelectAllRow" for="libSelectAllCheckbox" class="hidden cursor-pointer bg-white rounded-xl px-4 py-2.5 border border-slate-200 azota-shadow flex items-center gap-3 select-none">
@@ -939,6 +999,27 @@ Câu 3: Kết quả của 3 : 2 viết dưới dạng số thập phân (dùng d
       <button id="modeContinueBtn" type="button" disabled class="w-full px-4 py-3 rounded-xl bg-indigo-600 hover:bg-indigo-700 disabled:bg-slate-300 disabled:cursor-not-allowed text-white text-sm font-semibold transition flex items-center justify-center gap-2">
         <span>Tiếp tục</span>
         <i data-lucide="arrow-right" class="w-4 h-4"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- Pause Timer Overlay Modal -->
+  <div id="pauseOverlay" class="hidden fixed inset-0 z-50 bg-slate-900/65 backdrop-blur-md flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl shadow-2xl border border-slate-200 w-full max-w-sm p-6 text-center space-y-4">
+      <div class="w-12 h-12 rounded-2xl bg-amber-50 text-amber-600 border border-amber-200 flex items-center justify-center mx-auto">
+        <i data-lucide="pause-circle" class="w-6 h-6"></i>
+      </div>
+      <div>
+        <h3 class="text-lg font-bold text-slate-900">Đang tạm dừng làm bài</h3>
+        <p class="text-xs text-slate-500 mt-1">Nội dung câu hỏi tạm ẩn để tránh nhìn đề khi nghỉ.</p>
+      </div>
+      <div class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-indigo-50 border border-indigo-200 text-indigo-700 font-mono text-base font-extrabold">
+        <i data-lucide="timer" class="w-4 h-4"></i>
+        <span id="pausedTimerText">00:00</span>
+      </div>
+      <button id="resumeTimerBtn" type="button" class="w-full px-4 py-3 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-semibold transition flex items-center justify-center gap-2">
+        <i data-lucide="play" class="w-4 h-4"></i>
+        <span>Tiếp tục làm bài</span>
       </button>
     </div>
   </div>
@@ -1341,6 +1422,7 @@ Câu 3: Kết quả của 3 : 2 viết dưới dạng số thập phân (dùng d
       tfScoringMode: 'ladder', // 'even' | 'ladder'
       flagged: {}, // { idx: true }
       timerEndTimestamp: null,
+      timerPausedRemainingSec: null,
       timerDurationSec: 0,
       sessionStartTimestamp: Date.now(),
       attemptRecorded: false,
@@ -1380,6 +1462,7 @@ Câu 3: Kết quả của 3 : 2 viết dưới dạng số thập phân (dùng d
           tfScoringMode: state.tfScoringMode,
           flagged: state.flagged,
           timerEndTimestamp: state.timerEndTimestamp,
+          timerPausedRemainingSec: state.timerPausedRemainingSec,
           timerDurationSec: state.timerDurationSec,
           sessionStartTimestamp: state.sessionStartTimestamp,
           attemptRecorded: state.attemptRecorded,
@@ -1416,8 +1499,17 @@ Câu 3: Kết quả của 3 : 2 viết dưới dạng số thập phân (dùng d
       }
       if (window.lucide) lucide.createIcons();
     }
+    function formatMmSs(totalSec) {
+      const sec = Math.max(0, Math.floor(totalSec || 0));
+      const m = Math.floor(sec / 60);
+      const s = sec % 60;
+      return `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
+    }
     function startCountdownTimer(minutes) {
       if (timerIntervalId) { clearInterval(timerIntervalId); timerIntervalId = null; }
+      state.timerPausedRemainingSec = null;
+      const ov = document.getElementById('pauseOverlay');
+      if (ov) ov.classList.add('hidden');
       const mins = Number(minutes) || 0;
       if (mins > 0) {
         state.timerDurationSec = mins * 60;
@@ -1431,8 +1523,46 @@ Câu 3: Kết quả của 3 : 2 viết dưới dạng số thập phân (dùng d
         timerIntervalId = setInterval(tickCountdownTimer, 1000);
       }
     }
+    function pauseCountdownTimer() {
+      if (!state.timerEndTimestamp || state.view !== 'practice') return;
+      const remSec = Math.max(0, Math.ceil((state.timerEndTimestamp - Date.now()) / 1000));
+      state.timerPausedRemainingSec = remSec;
+      state.timerEndTimestamp = null;
+      if (timerIntervalId) { clearInterval(timerIntervalId); timerIntervalId = null; }
+      const pTxt = document.getElementById('pausedTimerText');
+      if (pTxt) pTxt.textContent = formatMmSs(remSec);
+      const ov = document.getElementById('pauseOverlay');
+      if (ov) ov.classList.remove('hidden');
+      updateTimerBadge();
+      saveSessionToStorage();
+      lucide.createIcons();
+    }
+    function resumeFromPause() {
+      if (typeof state.timerPausedRemainingSec !== 'number') return;
+      const remSec = Math.max(1, state.timerPausedRemainingSec);
+      state.timerPausedRemainingSec = null;
+      state.timerEndTimestamp = Date.now() + remSec * 1000;
+      const ov = document.getElementById('pauseOverlay');
+      if (ov) ov.classList.add('hidden');
+      updateTimerBadge();
+      if (timerIntervalId) { clearInterval(timerIntervalId); timerIntervalId = null; }
+      if (state.view === 'practice') {
+        timerIntervalId = setInterval(tickCountdownTimer, 1000);
+      }
+      saveSessionToStorage();
+      lucide.createIcons();
+    }
     function resumeCountdownTimerIfNeeded() {
       if (timerIntervalId) { clearInterval(timerIntervalId); timerIntervalId = null; }
+      const ov = document.getElementById('pauseOverlay');
+      if (typeof state.timerPausedRemainingSec === 'number' && state.view === 'practice') {
+        const pTxt = document.getElementById('pausedTimerText');
+        if (pTxt) pTxt.textContent = formatMmSs(state.timerPausedRemainingSec);
+        if (ov) ov.classList.remove('hidden');
+        updateTimerBadge();
+        return;
+      }
+      if (ov) ov.classList.add('hidden');
       updateTimerBadge();
       if (state.timerEndTimestamp && state.view === 'practice') {
         timerIntervalId = setInterval(tickCountdownTimer, 1000);
@@ -1440,20 +1570,26 @@ Câu 3: Kết quả của 3 : 2 viết dưới dạng số thập phân (dùng d
     }
     function stopCountdownTimer() {
       if (timerIntervalId) { clearInterval(timerIntervalId); timerIntervalId = null; }
+      const ov = document.getElementById('pauseOverlay');
+      if (ov) ov.classList.add('hidden');
     }
     function updateTimerBadge() {
       const badge = document.getElementById('practiceTimerBadge');
       const txt = document.getElementById('practiceTimerText');
+      const pauseBtn = document.getElementById('pauseTimerBtn');
       if (!badge || !txt) return;
-      if (!state.timerEndTimestamp || state.view !== 'practice') {
+      const hasPaused = typeof state.timerPausedRemainingSec === 'number';
+      if ((!state.timerEndTimestamp && !hasPaused) || state.view !== 'practice') {
         badge.classList.add('hidden');
+        if (pauseBtn) pauseBtn.classList.add('hidden');
         return;
       }
-      const remSec = Math.max(0, Math.floor((state.timerEndTimestamp - Date.now()) / 1000));
-      const m = Math.floor(remSec / 60);
-      const s = remSec % 60;
-      txt.textContent = `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
+      const remSec = hasPaused
+        ? Math.max(0, state.timerPausedRemainingSec)
+        : Math.max(0, Math.floor((state.timerEndTimestamp - Date.now()) / 1000));
+      txt.textContent = formatMmSs(remSec);
       badge.classList.remove('hidden');
+      if (pauseBtn) pauseBtn.classList.toggle('hidden', hasPaused);
       if (remSec <= 300) {
         badge.className = 'inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-red-50 text-red-700 font-mono text-xs font-bold border border-red-200';
       } else {
@@ -1468,10 +1604,13 @@ Câu 3: Kết quả của 3 : 2 viết dưới dạng số thập phân (dùng d
       if (rem <= 0) {
         stopCountdownTimer();
         state.timerEndTimestamp = null;
+        state.timerPausedRemainingSec = null;
         showMiniToast('Đã hết thời gian làm bài! Hệ thống tự nộp bài.');
         submitExamAndShowResults();
       }
     }
+    document.getElementById('pauseTimerBtn').addEventListener('click', pauseCountdownTimer);
+    document.getElementById('resumeTimerBtn').addEventListener('click', resumeFromPause);
     function calcTfPoints(q, userArr) {
       if (!Array.isArray(q.answers) || !Array.isArray(userArr)) return 0;
       let correctSub = 0;
@@ -1582,7 +1721,11 @@ Câu 3: Kết quả của 3 : 2 viết dưới dạng số thập phân (dùng d
       } else {
         stopCountdownTimer();
       }
-      if (viewName === 'results') renderResults();
+      if (viewName === 'results') {
+        reviewVisibleLimit = REVIEW_PAGE_SIZE;
+        syncReviewFilterButtons();
+        renderResults();
+      }
       if (viewName === 'library') renderLibrary();
       if (viewName === 'editor') renderEditor();
       saveSessionToStorage();
@@ -2224,6 +2367,7 @@ Câu 3: Kết quả của 3 : 2 viết dưới dạng số thập phân (dùng d
       gradeAllForSubmit();
       stopCountdownTimer();
       state.timerEndTimestamp = null;
+      state.timerPausedRemainingSec = null;
       switchView('results');
     }
     document.getElementById('finishEarlyBtn').addEventListener('click', openSubmitConfirmModal);
@@ -2316,6 +2460,7 @@ Câu 3: Kết quả của 3 : 2 viết dưới dạng số thập phân (dùng d
         const scoreVal = maxPoints > 0 ? (totalPoints / maxPoints) * 10 : 0;
         hist.unshift({
           id: 'h_' + Date.now(),
+          quizId: state.quizId || null,
           title: state.quiz.title,
           dateIso: new Date().toISOString(),
           mode: state.practiceMode,
@@ -2351,6 +2496,26 @@ Câu 3: Kết quả của 3 : 2 viết dưới dạng số thập phân (dùng d
       document.getElementById('statInitialWrong').textContent = initialWrongCount;
       document.getElementById('statSkipped').textContent = skippedCount;
 
+      // Per-type score breakdown row (TN / Đ/S / TLN)
+      const bdRow = document.getElementById('resultsBreakdownRow');
+      if (bdRow) {
+        const stats = {
+          mc: { ok: 0, total: 0, label: 'TN', cls: 'bg-indigo-50 text-indigo-700 border-indigo-200' },
+          tf: { ok: 0, total: 0, label: 'Đ/S', cls: 'bg-sky-50 text-sky-700 border-sky-200' },
+          sa: { ok: 0, total: 0, label: 'TLN', cls: 'bg-emerald-50 text-emerald-700 border-emerald-200' }
+        };
+        questions.forEach((q, idx) => {
+          const st = stats[q.type];
+          if (!st) return;
+          st.total++;
+          if (state.progress[idx] && state.progress[idx].firstAttemptCorrect === true) st.ok++;
+        });
+        bdRow.innerHTML = ['mc', 'tf', 'sa']
+          .filter(k => stats[k].total > 0)
+          .map(k => `<span class="px-2.5 py-1 rounded-lg border ${stats[k].cls}">${stats[k].label}: ${stats[k].ok}/${stats[k].total}</span>`)
+          .join('');
+      }
+
       renderHistoryList();
 
       const reviewList = document.getElementById('reviewList');
@@ -2359,18 +2524,25 @@ Câu 3: Kết quả của 3 : 2 viết dưới dạng số thập phân (dùng d
       const letters = ['A', 'B', 'C', 'D'];
       const tfLetters = ['a', 'b', 'c', 'd'];
 
+      const matchingItems = [];
       questions.forEach((q, idx) => {
         const p = state.progress[idx];
         const isFirstOk = p.firstAttemptCorrect === true;
-
         const wrongTimes = wrongStats[getQuestionKey(q)] || 0;
         const isChronic = wrongTimes >= 2;
         if (state.reviewFilter === 'wrong' && isFirstOk) return;
         if (state.reviewFilter === 'correct' && !isFirstOk) return;
         if (state.reviewFilter === 'chronic' && !isChronic) return;
+        matchingItems.push({ q, idx, p, isFirstOk, wrongTimes, isChronic });
+      });
 
+      const visibleSlice = matchingItems.slice(0, reviewVisibleLimit);
+      const remainingReviewCount = Math.max(0, matchingItems.length - visibleSlice.length);
+
+      visibleSlice.forEach(({ q, idx, p, isFirstOk, wrongTimes, isChronic }) => {
         const card = document.createElement('div');
-        card.className = 'bg-white rounded-2xl p-4 sm:p-5 azota-shadow border border-slate-100';
+        card.dataset.reviewQidx = String(idx);
+        card.className = 'bg-white rounded-2xl p-4 sm:p-5 azota-shadow border border-slate-100 transition';
 
         let statusBadge = '';
         if (isFirstOk) {
@@ -2462,15 +2634,108 @@ Câu 3: Kết quả của 3 : 2 viết dưới dạng số thập phân (dùng d
       if (!reviewList.children.length) {
         reviewList.innerHTML = '<div class="bg-white rounded-2xl p-6 text-center text-sm text-slate-500">Không có câu hỏi nào khớp với bộ lọc này.</div>';
       }
+      const moreWrap = document.getElementById('reviewShowMoreWrap');
+      const moreTxt = document.getElementById('reviewShowMoreText');
+      if (moreWrap && moreTxt) {
+        if (remainingReviewCount > 0) {
+          moreWrap.classList.remove('hidden');
+          moreTxt.textContent = `Xem thêm (còn ${remainingReviewCount} câu)`;
+        } else {
+          moreWrap.classList.add('hidden');
+        }
+      }
+      lucide.createIcons();
     }
 
-    function countQuizAttempts(title) {
+    function matchesQuizHistory(h, quizId, title) {
+      if (!h) return false;
+      if (quizId && h.quizId) return h.quizId === quizId;
       const target = String(title || '').trim();
-      if (!target) return 0;
-      return loadHistory().filter(h => String(h.title || '').trim() === target).length;
+      if (!target) return false;
+      return String(h.title || '').trim() === target;
     }
 
-    let historyModalFilterTitle = null;
+    const REVIEW_PAGE_SIZE = 6;
+    let reviewVisibleLimit = REVIEW_PAGE_SIZE;
+
+    function syncReviewFilterButtons() {
+      document.querySelectorAll('.review-filter-btn').forEach(b => {
+        const active = b.dataset.filter === state.reviewFilter;
+        b.className = active
+          ? 'review-filter-btn px-2.5 py-1.5 rounded-lg font-semibold bg-indigo-600 text-white'
+          : 'review-filter-btn px-2.5 py-1.5 rounded-lg font-semibold text-slate-600 hover:bg-slate-100';
+      });
+    }
+
+    document.getElementById('reviewShowMoreBtn').addEventListener('click', () => {
+      reviewVisibleLimit += REVIEW_PAGE_SIZE;
+      renderResults();
+    });
+
+    function jumpToReviewQuestion(rawVal) {
+      const total = (state.quiz && Array.isArray(state.quiz.questions)) ? state.quiz.questions.length : 0;
+      if (!total) return;
+      const num = parseInt(String(rawVal || '').replace(/[^0-9]/g, ''), 10);
+      if (isNaN(num) || num < 1 || num > total) {
+        showMiniToast(`Vui lòng nhập số câu từ 1 đến ${total}.`);
+        return;
+      }
+      const targetIdx = num - 1;
+      state.reviewFilter = 'all';
+      if (reviewVisibleLimit < num) {
+        reviewVisibleLimit = Math.ceil(num / REVIEW_PAGE_SIZE) * REVIEW_PAGE_SIZE;
+      }
+      syncReviewFilterButtons();
+      renderResults();
+      const targetEl = document.querySelector(`[data-review-qidx="${targetIdx}"]`);
+      if (targetEl) {
+        targetEl.classList.remove('review-aim-highlight');
+        void targetEl.offsetWidth;
+        targetEl.classList.add('review-aim-highlight');
+        targetEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        setTimeout(() => targetEl.classList.remove('review-aim-highlight'), 1900);
+      }
+    }
+
+    document.getElementById('reviewSearchToggleBtn').addEventListener('click', () => {
+      const bar = document.getElementById('reviewSearchBar');
+      const input = document.getElementById('reviewJumpInput');
+      if (!bar) return;
+      const willOpen = bar.classList.contains('hidden');
+      bar.classList.toggle('hidden', !willOpen);
+      if (willOpen && input) {
+        input.focus();
+      }
+      lucide.createIcons();
+    });
+    document.getElementById('reviewSearchCloseBtn').addEventListener('click', () => {
+      document.getElementById('reviewSearchBar').classList.add('hidden');
+    });
+    document.getElementById('reviewJumpBtn').addEventListener('click', () => {
+      jumpToReviewQuestion(document.getElementById('reviewJumpInput').value);
+    });
+    document.getElementById('reviewJumpInput').addEventListener('input', (e) => {
+      e.target.value = e.target.value.replace(/[^0-9]/g, '');
+    });
+    document.getElementById('reviewJumpInput').addEventListener('keydown', (e) => {
+      if (e.key === 'Enter') {
+        e.preventDefault();
+        jumpToReviewQuestion(e.target.value);
+      }
+    });
+
+    function countQuizAttempts(title, quizId = null) {
+      if (!quizId && !String(title || '').trim()) return 0;
+      return loadHistory().filter(h => matchesQuizHistory(h, quizId, title)).length;
+    }
+
+    function getQuizBestScore(title, quizId = null) {
+      const matches = loadHistory().filter(h => matchesQuizHistory(h, quizId, title));
+      if (!matches.length) return null;
+      return Math.max(...matches.map(h => Number(h.score10) || 0));
+    }
+
+    let historyModalFilterQuiz = null;
 
     function openHistoryAttempt(histId) {
       const hist = loadHistory();
@@ -2480,6 +2745,7 @@ Câu 3: Kết quả của 3 : 2 viết dưới dạng số thập phân (dùng d
         showMiniToast('Lần làm cũ này chưa lưu chi tiết bài làm để mở lại trang kết quả.');
         return;
       }
+      if (h.quizId) state.quizId = h.quizId;
       state.quiz = JSON.parse(JSON.stringify(h.snapshot.quiz));
       state.originalQuestions = JSON.parse(JSON.stringify(h.snapshot.quiz.questions || []));
       state.progress = JSON.parse(JSON.stringify(h.snapshot.progress));
@@ -2488,12 +2754,22 @@ Câu 3: Kết quả của 3 : 2 viết dưới dạng số thập phân (dùng d
       state.attemptRecorded = true;
       state.currentIndex = 0;
       state.reviewFilter = 'all';
+      reviewVisibleLimit = REVIEW_PAGE_SIZE;
+      syncReviewFilterButtons();
       stopCountdownTimer();
       const hm = document.getElementById('historyModal');
       if (hm) hm.classList.add('hidden');
       switchView('results');
       window.scrollTo({ top: 0, behavior: 'smooth' });
       showMiniToast(`Đang xem kết quả: ${h.title || 'Đề luyện tập'}`);
+    }
+
+    function deleteSingleHistoryAttempt(histId) {
+      const next = loadHistory().filter(h => h && h.id !== histId);
+      saveHistory(next);
+      renderHistoryList();
+      if (state.view === 'library') renderLibrary();
+      showMiniToast('Đã xóa 1 lượt khỏi lịch sử.');
     }
 
     function buildHistoryItemsHtml(hist) {
@@ -2507,16 +2783,21 @@ Câu 3: Kết quả của 3 : 2 viết dưới dạng số thập phân (dùng d
         const secs = (h.durationSec || 0) % 60;
         const hasSnap = !!(h.snapshot && h.snapshot.quiz);
         return `
-          <button type="button" data-hist-id="${escapeHtml(h.id || '')}" class="w-full text-left flex flex-wrap items-center justify-between gap-2 p-2.5 rounded-xl bg-slate-50 hover:bg-indigo-50 border border-slate-200 hover:border-indigo-300 transition cursor-pointer">
-            <div class="min-w-0">
-              <div class="font-semibold text-slate-900 truncate">${escapeHtml(h.title || 'Đề luyện tập')}</div>
-              <div class="text-[11px] text-slate-500">${dateStr} • ${h.mode === 'exam' ? 'Thi thật' : 'Luyện tập'} • ${mins}p${secs}s${hasSnap ? ' • Nhấn để xem kết quả' : ''}</div>
-            </div>
-            <div class="text-right shrink-0">
-              <div class="font-extrabold text-indigo-600">${Number(h.score10).toFixed(2).replace('.', ',')}/10</div>
-              <div class="text-[11px] text-slate-500">Đúng ${h.firstCorrect}/${h.total} • Sai ${h.wrong}</div>
-            </div>
-          </button>
+          <div class="flex items-center gap-2 p-2.5 rounded-xl bg-slate-50 hover:bg-indigo-50 border border-slate-200 hover:border-indigo-300 transition">
+            <button type="button" data-hist-id="${escapeHtml(h.id || '')}" class="flex-1 min-w-0 text-left flex flex-wrap items-center justify-between gap-2 cursor-pointer">
+              <div class="min-w-0">
+                <div class="font-semibold text-slate-900 truncate">${escapeHtml(h.title || 'Đề luyện tập')}</div>
+                <div class="text-[11px] text-slate-500">${dateStr} • ${h.mode === 'exam' ? 'Thi thật' : 'Luyện tập'} • ${mins}p${secs}s${hasSnap ? ' • Nhấn để xem kết quả' : ''}</div>
+              </div>
+              <div class="text-right shrink-0">
+                <div class="font-extrabold text-indigo-600">${Number(h.score10).toFixed(2).replace('.', ',')}/10</div>
+                <div class="text-[11px] text-slate-500">Đúng ${h.firstCorrect}/${h.total} • Sai ${h.wrong}</div>
+              </div>
+            </button>
+            <button type="button" data-hist-del="${escapeHtml(h.id || '')}" title="Xóa lượt này" class="w-7 h-7 rounded-lg hover:bg-red-100 text-slate-400 hover:text-red-600 flex items-center justify-center shrink-0 transition">
+              <i data-lucide="x" class="w-3.5 h-3.5"></i>
+            </button>
+          </div>
         `;
       }).join('');
     }
@@ -2528,38 +2809,38 @@ Câu 3: Kết quả của 3 : 2 viết dưới dạng số thập phân (dùng d
           openHistoryAttempt(btn.dataset.histId);
         });
       });
+      container.querySelectorAll('[data-hist-del]').forEach(btn => {
+        btn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          deleteSingleHistoryAttempt(btn.dataset.histDel);
+        });
+      });
     }
 
     function renderHistoryList() {
       const allHist = loadHistory();
-      const box = document.getElementById('historyList');
-      if (box) {
-        box.innerHTML = buildHistoryItemsHtml(allHist);
-        bindHistoryItemClicks(box);
-      }
-
       const modalBox = document.getElementById('historyModalList');
       const modalTitle = document.getElementById('historyModalTitle');
       const showAllBtn = document.getElementById('historyModalShowAllBtn');
-      const filteredHist = historyModalFilterTitle
-        ? allHist.filter(h => String(h.title || '').trim() === String(historyModalFilterTitle).trim())
+      const filteredHist = historyModalFilterQuiz
+        ? allHist.filter(h => matchesQuizHistory(h, historyModalFilterQuiz.id, historyModalFilterQuiz.title))
         : allHist;
       if (modalBox) {
         modalBox.innerHTML = buildHistoryItemsHtml(filteredHist);
         bindHistoryItemClicks(modalBox);
       }
       if (modalTitle) {
-        modalTitle.textContent = historyModalFilterTitle
-          ? `Lịch sử: ${historyModalFilterTitle}`
+        modalTitle.textContent = historyModalFilterQuiz
+          ? `Lịch sử: ${historyModalFilterQuiz.title || 'Đề luyện tập'}`
           : 'Lịch sử các lần luyện tập';
       }
       if (showAllBtn) {
-        showAllBtn.classList.toggle('hidden', !historyModalFilterTitle);
+        showAllBtn.classList.toggle('hidden', !historyModalFilterQuiz);
       }
 
       const toggleTxt = document.getElementById('resultsHistoryToggleText');
       if (toggleTxt) toggleTxt.textContent = `Lịch sử (${allHist.length})`;
-      const attemptCount = countQuizAttempts(state.quiz && state.quiz.title);
+      const attemptCount = countQuizAttempts(state.quiz && state.quiz.title, state.quizId);
       const attemptBadge = document.getElementById('finalAttemptBadge');
       const attemptTxt = document.getElementById('finalAttemptBadgeText');
       if (attemptBadge && attemptTxt) {
@@ -2570,6 +2851,7 @@ Câu 3: Kết quả của 3 : 2 viết dưới dạng số thập phân (dùng d
           attemptBadge.classList.add('hidden');
         }
       }
+      lucide.createIcons();
     }
 
     function clearAllHistoryAndRefresh() {
@@ -2579,27 +2861,21 @@ Câu 3: Kết quả của 3 : 2 viết dưới dạng số thập phân (dùng d
       showMiniToast('Đã xóa lịch sử luyện tập');
     }
 
-    document.getElementById('clearHistoryBtn').addEventListener('click', clearAllHistoryAndRefresh);
     document.getElementById('clearHistoryModalBtn').addEventListener('click', clearAllHistoryAndRefresh);
     document.getElementById('historyModalShowAllBtn').addEventListener('click', () => {
-      historyModalFilterTitle = null;
+      historyModalFilterQuiz = null;
       renderHistoryList();
     });
 
     document.getElementById('resultsHistoryToggleBtn').addEventListener('click', () => {
-      const card = document.getElementById('historyCard');
-      if (!card) return;
-      const willShow = card.classList.contains('hidden');
-      card.classList.toggle('hidden', !willShow);
-      if (willShow) {
-        renderHistoryList();
-        card.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-      }
+      historyModalFilterQuiz = null;
+      renderHistoryList();
+      document.getElementById('historyModal').classList.remove('hidden');
       lucide.createIcons();
     });
 
     document.getElementById('libHistoryBtn').addEventListener('click', () => {
-      historyModalFilterTitle = null;
+      historyModalFilterQuiz = null;
       renderHistoryList();
       document.getElementById('historyModal').classList.remove('hidden');
       lucide.createIcons();
@@ -2611,12 +2887,8 @@ Câu 3: Kết quả của 3 : 2 viết dưới dạng số thập phân (dùng d
     document.querySelectorAll('.review-filter-btn').forEach(btn => {
       btn.addEventListener('click', () => {
         state.reviewFilter = btn.dataset.filter;
-        document.querySelectorAll('.review-filter-btn').forEach(b => {
-          const active = b.dataset.filter === state.reviewFilter;
-          b.className = active
-            ? 'review-filter-btn px-2.5 py-1.5 rounded-lg font-semibold bg-indigo-600 text-white'
-            : 'review-filter-btn px-2.5 py-1.5 rounded-lg font-semibold text-slate-600 hover:bg-slate-100';
-        });
+        reviewVisibleLimit = REVIEW_PAGE_SIZE;
+        syncReviewFilterButtons();
         renderResults();
       });
     });
@@ -2645,6 +2917,8 @@ Câu 3: Kết quả của 3 : 2 viết dưới dạng số thập phân (dùng d
           };
         }
       });
+      state.attemptRecorded = false;
+      state.sessionStartTimestamp = Date.now();
       state.currentIndex = wrongIdx;
       switchView('practice');
     });
@@ -4294,21 +4568,26 @@ Câu 3: Kết quả của phép tính 3 : 2 viết dưới dạng số thập ph
       }
       if (!state.quizId) state.quizId = 'lib_' + Date.now();
       const lib = await idbLoadLibrary();
-      const qs = state.quiz.questions;
+      const baseQs = (Array.isArray(state.originalQuestions) && state.originalQuestions.length > 0)
+        ? state.originalQuestions
+        : state.quiz.questions;
+      const fullQuizCopy = JSON.parse(JSON.stringify(state.quiz));
+      fullQuizCopy.questions = JSON.parse(JSON.stringify(baseQs));
       const entry = {
         id: state.quizId,
         title: state.quiz.title || 'Đề chưa đặt tên',
         updatedAt: new Date().toISOString(),
-        questionCount: qs.length,
-        mcCount: qs.filter(q => q.type === 'mc').length,
-        tfCount: qs.filter(q => q.type === 'tf').length,
-        saCount: qs.filter(q => q.type === 'sa').length,
-        quiz: JSON.parse(JSON.stringify(state.quiz)),
-        originalQuestions: state.originalQuestions ? JSON.parse(JSON.stringify(state.originalQuestions)) : JSON.parse(JSON.stringify(qs))
+        questionCount: baseQs.length,
+        mcCount: baseQs.filter(q => q.type === 'mc').length,
+        tfCount: baseQs.filter(q => q.type === 'tf').length,
+        saCount: baseQs.filter(q => q.type === 'sa').length,
+        quiz: fullQuizCopy,
+        originalQuestions: JSON.parse(JSON.stringify(baseQs))
       };
       const existingIdx = lib.findIndex(it => it.id === state.quizId);
       if (existingIdx >= 0) {
         entry.important = !!lib[existingIdx].important;
+        entry.isShared = !!lib[existingIdx].isShared;
         lib[existingIdx] = entry;
       } else {
         lib.unshift(entry);
@@ -4328,14 +4607,47 @@ Câu 3: Kết quả của phép tính 3 : 2 viết dưới dạng số thập ph
       for (const sid of Array.from(selectedLibraryIds)) {
         if (!validIds.has(sid)) selectedLibraryIds.delete(sid);
       }
+      // Update chronic review count button
+      const wrongStatsAll = loadWrongStats();
+      const chronicBtnTxt = document.getElementById('libChronicReviewText');
+      if (chronicBtnTxt) {
+        const seenKeys = new Set();
+        let chronicCount = 0;
+        lib.forEach(it => {
+          const qs = it.originalQuestions || (it.quiz && it.quiz.questions) || [];
+          qs.forEach(q => {
+            const k = getQuestionKey(q);
+            if (!seenKeys.has(k) && (wrongStatsAll[k] || 0) >= 2) {
+              seenKeys.add(k);
+              chronicCount++;
+            }
+          });
+        });
+        chronicBtnTxt.textContent = chronicCount > 0 ? `Ôn câu hay sai (${chronicCount})` : 'Ôn câu hay sai';
+      }
+
+      const searchBar = document.getElementById('libSearchFilterBar');
+      if (searchBar) searchBar.classList.toggle('hidden', !lib.length);
       const selectAllRow = document.getElementById('libSelectAllRow');
-      if (selectAllRow) selectAllRow.classList.toggle('hidden', !lib.length);
-      updateLibraryBulkDeleteUI(lib.length);
       if (!lib.length) {
+        if (selectAllRow) selectAllRow.classList.add('hidden');
+        updateLibraryBulkDeleteUI(0);
         box.innerHTML = '<div class="bg-white rounded-2xl p-6 text-center text-sm text-slate-500 border border-slate-100 azota-shadow">Thư viện đang trống. Nhấn <strong>Lưu đề đang mở</strong> để lưu bộ đề hiện tại vào đây.</div>';
+        lucide.createIcons();
         return;
       }
-      const sortedLib = [...lib].sort((a, b) => {
+
+      const filteredLib = getFilteredLibraryItems(lib);
+      if (selectAllRow) selectAllRow.classList.toggle('hidden', !filteredLib.length);
+      updateLibraryBulkDeleteUI(filteredLib.length);
+
+      if (!filteredLib.length) {
+        box.innerHTML = '<div class="bg-white rounded-2xl p-6 text-center text-sm text-slate-500 border border-slate-100 azota-shadow">Không tìm thấy bộ đề nào khớp với bộ lọc hiện tại.</div>';
+        lucide.createIcons();
+        return;
+      }
+
+      const sortedLib = [...filteredLib].sort((a, b) => {
         const diff = (b.important ? 1 : 0) - (a.important ? 1 : 0);
         if (diff !== 0) return diff;
         return new Date(b.updatedAt || 0) - new Date(a.updatedAt || 0);
@@ -4360,7 +4672,7 @@ Câu 3: Kết quả của phép tính 3 : 2 viết dưới dạng số thập ph
               ${item.isShared ? '<span class="px-2 py-0.5 rounded-md text-[10px] font-bold bg-sky-50 text-sky-700 border border-sky-200">Đề chung</span>' : ''}
               ${isCurrent ? '<span class="px-2 py-0.5 rounded-md text-[10px] font-bold bg-indigo-50 text-indigo-700 border border-indigo-200">Đang mở</span>' : ''}
             </div>
-            <p class="text-xs text-slate-500 mt-1">${item.questionCount} câu (${item.mcCount || 0} TN • ${item.tfCount || 0} Đ/S • ${item.saCount || 0} TLN) • <span class="font-semibold ${countQuizAttempts(item.title) > 0 ? 'text-indigo-600' : 'text-slate-400'}">Đã làm ${countQuizAttempts(item.title)} lần</span> • Cập nhật: ${timeStr}</p>
+            <p class="text-xs text-slate-500 mt-1">${item.questionCount} câu (${item.mcCount || 0} TN • ${item.tfCount || 0} Đ/S • ${item.saCount || 0} TLN) • <span class="font-semibold ${countQuizAttempts(item.title, item.id) > 0 ? 'text-indigo-600' : 'text-slate-400'}">Đã làm ${countQuizAttempts(item.title, item.id)} lần</span>${getQuizBestScore(item.title, item.id) !== null ? ` • <span class="font-semibold text-emerald-600">Cao nhất: ${getQuizBestScore(item.title, item.id).toFixed(2).replace('.', ',')}/10</span>` : ''} • Cập nhật: ${timeStr}</p>
           </div>
           <div class="flex flex-wrap items-center gap-2 shrink-0">
             <button type="button" data-action="open" class="px-3 py-1.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-semibold transition">Làm bài</button>
@@ -4379,7 +4691,7 @@ Câu 3: Kết quả của phép tính 3 : 2 viết dưới dạng số thập ph
           updateLibraryBulkDeleteUI(lib.length);
         });
         card.querySelector('[data-action="history"]').addEventListener('click', () => {
-          historyModalFilterTitle = item.title;
+          historyModalFilterQuiz = { id: item.id, title: item.title };
           renderHistoryList();
           document.getElementById('historyModal').classList.remove('hidden');
           lucide.createIcons();
@@ -4459,12 +4771,66 @@ Câu 3: Kết quả của phép tính 3 : 2 viết dưới dạng số thập ph
       }
     }
 
+    let libSearchQuery = '';
+    let libActiveFilter = 'all';
+
+    document.getElementById('libSearchInput').addEventListener('input', (e) => {
+      libSearchQuery = e.target.value || '';
+      renderLibrary();
+    });
+
+    document.querySelectorAll('.lib-filter-chip').forEach(btn => {
+      btn.addEventListener('click', () => {
+        libActiveFilter = btn.dataset.libFilter || 'all';
+        document.querySelectorAll('.lib-filter-chip').forEach(b => b.classList.toggle('active', b === btn));
+        renderLibrary();
+      });
+    });
+
+    document.getElementById('libChronicReviewBtn').addEventListener('click', async () => {
+      const lib = await idbLoadLibrary();
+      const wrongStatsAll = loadWrongStats();
+      const seenKeys = new Set();
+      const matched = [];
+      lib.forEach(it => {
+        const qs = it.originalQuestions || (it.quiz && it.quiz.questions) || [];
+        qs.forEach(q => {
+          const k = getQuestionKey(q);
+          if (!seenKeys.has(k) && (wrongStatsAll[k] || 0) >= 2) {
+            seenKeys.add(k);
+            matched.push(JSON.parse(JSON.stringify(q)));
+          }
+        });
+      });
+      if (!matched.length) {
+        showMiniToast('Chưa có câu nào sai từ 2 lần trở lên (Sai kinh niên) trong thư viện.');
+        return;
+      }
+      state.quizId = null;
+      state.quiz = { title: 'Ôn tập câu hay sai', questions: matched };
+      state.originalQuestions = JSON.parse(JSON.stringify(matched));
+      state.shuffleMode = 'none';
+      openSetupModalsForQuiz(state.quiz.title, matched);
+    });
+
+    function getFilteredLibraryItems(lib) {
+      const qText = String(libSearchQuery || '').trim().toLowerCase();
+      return lib.filter(item => {
+        if (libActiveFilter === 'important' && !item.important) return false;
+        if (libActiveFilter === 'shared' && !item.isShared) return false;
+        if (libActiveFilter === 'private' && item.isShared) return false;
+        if (qText && !String(item.title || '').toLowerCase().includes(qText)) return false;
+        return true;
+      });
+    }
+
     document.getElementById('libSelectAllCheckbox').addEventListener('change', async (e) => {
       const lib = await idbLoadLibrary();
+      const visible = getFilteredLibraryItems(lib);
       if (e.target.checked) {
-        lib.forEach(x => selectedLibraryIds.add(x.id));
+        visible.forEach(x => selectedLibraryIds.add(x.id));
       } else {
-        selectedLibraryIds.clear();
+        visible.forEach(x => selectedLibraryIds.delete(x.id));
       }
       renderLibrary();
     });
@@ -4838,6 +5204,7 @@ Câu 3: Kết quả của phép tính 3 : 2 viết dưới dạng số thập ph
         state.tfScoringMode = savedSession.tfScoringMode || 'ladder';
         state.flagged = savedSession.flagged || {};
         state.timerEndTimestamp = savedSession.timerEndTimestamp || null;
+        state.timerPausedRemainingSec = typeof savedSession.timerPausedRemainingSec === 'number' ? savedSession.timerPausedRemainingSec : null;
         state.timerDurationSec = savedSession.timerDurationSec || 0;
         state.sessionStartTimestamp = savedSession.sessionStartTimestamp || Date.now();
         state.attemptRecorded = !!savedSession.attemptRecorded;
