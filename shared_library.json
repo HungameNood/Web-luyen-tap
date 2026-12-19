@@ -1,5 +1,1885 @@
 [
   {
+    "id": "lib_1797589220003",
+    "title": "Lịch sử CK1",
+    "updatedAt": "2026-12-19T13:56:48.637Z",
+    "questionCount": 48,
+    "mcCount": 40,
+    "tfCount": 8,
+    "saCount": 0,
+    "quiz": {
+      "title": "Lịch sử CK1",
+      "questions": [
+        {
+          "id": "q_1",
+          "origNum": 1,
+          "type": "mc",
+          "text": "Đại hội đại biểu lần thứ II của Đảng Cộng sản Đông Dương (2-1951) xác định cách mạng Việt Nam có nhiệm vụ nào sau đây?",
+          "options": [
+            "Đưa Đảng ra hoạt động công khai.",
+            "Gây dựng cơ sở cho chủ nghĩa xã hội.",
+            "Mở chiến dịch Biên giới thu đông.",
+            "Mở rộng, củng cố căn cứ địa Việt Bắc."
+          ],
+          "answer": 0,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_2",
+          "origNum": 2,
+          "type": "mc",
+          "text": "Đầu tháng 3-1951, Mặt trận Việt Minh và Hội Liên Việt hợp nhất thành",
+          "options": [
+            "Mặt trận Dân tộc giải phóng miền Nam Việt Nam.",
+            "Mặt trận Việt Minh.",
+            "Mặt trận Liên Việt.",
+            "Mặt trận Tổ quốc Việt Nam."
+          ],
+          "answer": 2,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_3",
+          "origNum": 3,
+          "type": "mc",
+          "text": "Trong chiến tranh xâm lược Việt Nam (1945 - 1954), thực dân Pháp buộc phải chuyển sang đánh lâu dài sau sự kiện nào?",
+          "options": [
+            "Chiến dịch Việt Bắc thu - đông năm 1947.",
+            "Chiến dịch Tây Bắc năm 1952.",
+            "Chiến dịch Biên giới thu - đông năm 1950.",
+            "Chiến dịch Thượng Lào năm 1953."
+          ],
+          "answer": 0,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_4",
+          "origNum": 4,
+          "type": "mc",
+          "text": "Thắng lợi của nhân dân Việt Nam trong cuộc kháng chiến chống thực dân Pháp (1945 - 1954) được đánh dấu bằng việc ký kết hiệp định nào sau đây?",
+          "options": [
+            "Hiệp định Giơ-ne-vơ.",
+            "Hiệp định Sơ bộ.",
+            "Hiệp định Viêng Chăn.",
+            "Hiệp định Pari."
+          ],
+          "answer": 0,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_5",
+          "origNum": 5,
+          "type": "mc",
+          "text": "Năm 1947, quân dân Việt Nam giành được thắng lợi trong chiến dịch",
+          "options": [
+            "Huế - Đà Nẵng.",
+            "Biên giới thu - đông.",
+            "Việt Bắc thu - đông.",
+            "Đường 14 - Phước Long."
+          ],
+          "answer": 2,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_6",
+          "origNum": 6,
+          "type": "mc",
+          "text": "Người đại diện Chính phủ Việt Nam Dân chủ Cộng hòa kí với đại diện Chính phủ Pháp bản Hiệp định Sơ bộ (6-3-1946) là",
+          "options": [
+            "Hồ Chí Minh.",
+            "Nguyễn Thị Bình.",
+            "Phạm Văn Đồng.",
+            "Trường Chinh."
+          ],
+          "answer": 0,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_7",
+          "origNum": 7,
+          "type": "mc",
+          "text": "Trong cuộc kháng chiến chống thực dân Pháp (1945 - 1954), quân đội Việt Nam đã giành được thế chủ động trên chiến trường chính (Bắc Bộ) với thắng lợi nào sau đây?",
+          "options": [
+            "Chiến dịch Việt Bắc năm 1947.",
+            "Cuộc Tiến công Đông - Xuân 1953 - 1954.",
+            "Chiến dịch Biên giới năm 1950.",
+            "Chiến dịch Điện Biên Phủ năm 1954."
+          ],
+          "answer": 2,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_8",
+          "origNum": 8,
+          "type": "mc",
+          "text": "Năm 1954, quân dân Việt Nam giành thắng lợi trong chiến dịch",
+          "options": [
+            "Đường 14 - Phước Long.",
+            "Huế - Đà Nẵng.",
+            "Hồ Chí Minh.",
+            "Điện Biên Phủ."
+          ],
+          "answer": 3,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_9",
+          "origNum": 9,
+          "type": "mc",
+          "text": "Tháng 6 - 1950, Đảng Cộng sản Đông Dương quyết định mở chiến dịch nào sau đây?",
+          "options": [
+            "Biên giới thu - đông.",
+            "Việt Bắc thu - đông.",
+            "Điện Biên Phủ.",
+            "Hồ Chí Minh."
+          ],
+          "answer": 0,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_10",
+          "origNum": 10,
+          "type": "mc",
+          "text": "Tháng 10 - 1947, thực dân Pháp mở cuộc tấn công lên",
+          "options": [
+            "Việt Bắc.",
+            "Hà Nội.",
+            "Tây Nguyên.",
+            "Đà Nẵng."
+          ],
+          "answer": 0,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_11",
+          "origNum": 11,
+          "type": "mc",
+          "text": "Cuộc chiến đấu của quân dân Việt Nam trong các đô thị phía Bắc vĩ tuyến 16 (1946 - 1947) có ý nghĩa nào sau đây?",
+          "options": [
+            "Giành được quyền chủ động trên chiến trường chính Bắc Bộ.",
+            "Kết thúc thời kì quân dân Việt Nam chiến đấu trong vòng vây.",
+            "Buộc Pháp từ bỏ âm mưu chiến lược \"đánh nhanh thắng nhanh\".",
+            "Tạo điều kiện cho cả nước bước vào kháng chiến lâu dài."
+          ],
+          "answer": 3,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_12",
+          "origNum": 12,
+          "type": "mc",
+          "text": "Đối với Việt Nam, Hiệp định Giơ-ne-vơ về Đông Dương có tác dụng nào sau đây?",
+          "options": [
+            "Kết thúc tiến trình đấu tranh giải phóng dân tộc.",
+            "Buộc can thiệp Mỹ phải rút hết quân viễn chinh.",
+            "Đưa đất nước vào thời kỳ hòa bình, thống nhất.",
+            "Bảo vệ, phát huy thành quả của thắng lợi quân sự."
+          ],
+          "answer": 3,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_13",
+          "origNum": 13,
+          "type": "mc",
+          "text": "Thắng lợi nào sau đây đánh dấu bước phát triển của cuộc kháng chiến chống Pháp (1945-1954) ở Việt Nam từ thế phòng ngự sang thế tiến công? Bài 8. Cuộc kháng chiến chống Mỹ, cứu nước (1954 – 1975)",
+          "options": [
+            "Chiến dịch Việt Bắc thu - đông 1947.",
+            "Chiến dịch Biên giới thu - đông 1950.",
+            "Chiến dịch Điện Biên Phủ 1954.",
+            "Các cuộc chiến đấu ở các đô thị phía Bắc vĩ tuyến 16."
+          ],
+          "answer": 1,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_14",
+          "origNum": 14,
+          "type": "mc",
+          "text": "Từ trong phong trào Đồng khởi ở miền Nam Việt Nam (1959 - 1960), mặt trận nào sau đây đã ra đời?",
+          "options": [
+            "Việt Nam Độc lập Đồng minh (Việt Minh).",
+            "Mặt trận Thống nhất dân chủ Đông Dương.",
+            "Mặt trận Dân tộc giải phóng miền Nam Việt Nam.",
+            "Mặt trận Thống nhất nhân dân phản đế Đông Dương."
+          ],
+          "answer": 2,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_15",
+          "origNum": 15,
+          "type": "mc",
+          "text": "Phong trào Đồng khởi là chiến thắng tiêu biểu của cách mạng miền Nam Việt Nam trong cuộc kháng chiến chống",
+          "options": [
+            "phe Đồng minh.",
+            "phát xít Nhật.",
+            "thực dân Pháp.",
+            "đế quốc Mỹ."
+          ],
+          "answer": 3,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_16",
+          "origNum": 16,
+          "type": "mc",
+          "text": "Chiến dịch nào sau đây mở màn cho Tổng tiến công và nổi dậy mùa Xuân năm 1975?",
+          "options": [
+            "Hồ Chí Minh.",
+            "Điện Biên Phủ.",
+            "Tây Nguyên.",
+            "Huế - Đà Nẵng."
+          ],
+          "answer": 2,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_17",
+          "origNum": 17,
+          "type": "mc",
+          "text": "Đại hội đại biểu toàn quốc lần thứ III của Đảng (1960) xác định cách mạng miền Bắc đóng vai trò nào sau đây đối với cách mạng cả nước?",
+          "options": [
+            "Quyết định trực tiếp.",
+            "Quyết định cơ bản.",
+            "Quyết định nhất.",
+            "Quyết định quan trọng."
+          ],
+          "answer": 2,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_18",
+          "origNum": 18,
+          "type": "mc",
+          "text": "Trong những năm 1961-1965, Mỹ tiến hành chiến lược chiến tranh nào ở miền Nam Việt Nam?",
+          "options": [
+            "Việt Nam hóa chiến tranh.",
+            "Chiến tranh đặc biệt.",
+            "Đông Dương hóa chiến tranh.",
+            "Chiến tranh cục bộ."
+          ],
+          "answer": 1,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_19",
+          "origNum": 19,
+          "type": "mc",
+          "text": "Trong những năm 1954 - 1958, nhân dân miền Nam Việt Nam thực hiện nhiệm vụ",
+          "options": [
+            "hoàn thành cải cách ruộng đất, khôi phục kinh tế.",
+            "đấu tranh đòi Mỹ - Diệm thi hành Hiệp định Giơ-ne-vơ.",
+            "chống chiến lược \"Việt Nam hóa chiến tranh\" của Mỹ.",
+            "đẩy mạnh công nghiệp hóa, hiện đại hóa đất nước."
+          ],
+          "answer": 1,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_20",
+          "origNum": 20,
+          "type": "mc",
+          "text": "Trong giai đoạn chống chiến lược \"Chiến tranh cục bộ\" của Mỹ (1965–1968), quân dân miền Nam Việt Nam giành được chiến thắng nào sau đây?",
+          "options": [
+            "Đồng Xoài.",
+            "Vạn Tường.",
+            "Ấp Bắc.",
+            "Bình Giã."
+          ],
+          "answer": 1,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_21",
+          "origNum": 21,
+          "type": "mc",
+          "text": "Thắng lợi của Chiến dịch Hồ Chí Minh (1975) đã mang lại kết quả trực tiếp nào sau đây?",
+          "options": [
+            "Hoàn thành cuộc cách mạng dân tộc dân chủ nhân dân.",
+            "Buộc Mỹ phải tuyên bố chấm dứt chiến tranh tại Việt Nam.",
+            "Xóa bỏ hoàn toàn sự chia cắt đất nước từ sau hiệp định Giơ-ne-vơ kí kết",
+            "Đánh bại hoàn toàn chiến lược \"Việt Nam hóa chiến tranh\"."
+          ],
+          "answer": 0,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_22",
+          "origNum": 22,
+          "type": "mc",
+          "text": "Nghệ thuật quân sự nổi bật và xuyên suốt trong cuộc kháng chiến chống Mỹ của nhân dân dân Việt Nam (1954-1975) là",
+          "options": [
+            "tiến hành chiến tranh nhân dân.",
+            "kết hợp quân sự với ngoại giao.",
+            "chủ trương lấy ít địch nhiều.",
+            "thực hiện vừa đánh, vừa đàm."
+          ],
+          "answer": 0,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_23",
+          "origNum": 23,
+          "type": "mc",
+          "text": "Thắng lợi của phong trào Đồng khởi (1959-1960) ở miền Nam Việt Nam đã",
+          "options": [
+            "mở ra cục diện \"vừa đánh vừa đàm\".",
+            "giải phóng hoàn toàn miền Nam.",
+            "buộc Mỹ chấp nhận kí Hiệp định Pa-ri.",
+            "mở ra vùng giải phóng rộng lớn."
+          ],
+          "answer": 3,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_24",
+          "origNum": 24,
+          "type": "mc",
+          "text": "Tuyến đường vận chuyển chiến lược Bắc - Nam trong cuộc kháng chiến chống Mỹ, cứu nước của nhân dân Việt Nam (1954 - 1975) là biểu hiện sinh động của sự kết hợp giữa",
+          "options": [
+            "dựng nước và giữ nước.",
+            "chính trị và quân sự.",
+            "dân tộc và thời đại.",
+            "hậu phương và tiền tuyến."
+          ],
+          "answer": 3,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_25",
+          "origNum": 25,
+          "type": "mc",
+          "text": "Hội nghị lần thứ 15 Ban Chấp hành Trung ương Đảng Lao động Việt Nam (1- 1959) quyết định để nhân dân miền Nam sử dụng bạo lực cách mạng là vì",
+          "options": [
+            "lực lượng vũ trang cách mạng miền Nam đã phát triển.",
+            "Mĩ và chính quyền Sài Gòn phá hoại Hiệp định Gionevo.",
+            "ta không thể tiếp tục sử dụng biện pháp hoà bình được nữa.",
+            "miền Nam đã có lực lượng chính trị và lực lượng vũ trang lớn mạnh."
+          ],
+          "answer": 2,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_26",
+          "origNum": 26,
+          "type": "mc",
+          "text": "Đặc điểm tình hình nước ta sau Hiệp định Giơnevơ năm 1954 là",
+          "options": [
+            "Mĩ thay chân Pháp, thành lập chính quyền tay sai ở miền Nam.",
+            "miền Nam trở thành thuộc địa kiểu mới, căn cứ quân sự của Mĩ.",
+            "miền Bắc được giải phóng, đi lên Chủ nghĩa xã hội.",
+            "đất nước bị chia cắt thành 2 miền, với 2 chế độ chính trị-xã hội khác nhau."
+          ],
+          "answer": 3,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_27",
+          "origNum": 27,
+          "type": "mc",
+          "text": "Đối với Việt Nam, thắng lợi của cuộc kháng chiến chống Mỹ, cứu nước (1954 - 1975) có ý nghĩa lịch sử nào sau đây? Bài 9. Cuộc đấu tranh bảo vệ Tổ quốc từ sau tháng 4 – 1975 đến nay",
+          "options": [
+            "Mở ra kỉ nguyên độc lập, thống nhất, cả nước đi lên chủ nghĩa xã hội.",
+            "Góp phần chiến thắng chủ nghĩa phát xít trên phạm vi toàn thế giới.",
+            "Cổ vũ phong trào đấu tranh giải phóng dân tộc ở châu Á và châu Phi.",
+            "Xóa bỏ hoàn toàn những tàn dư của chế độ phong kiến ở Việt Nam."
+          ],
+          "answer": 0,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_28",
+          "origNum": 28,
+          "type": "mc",
+          "text": "Cuộc chiến đấu ở biên giới Tây Nam của quân dân Việt Nam (1977 - 1979) nhằm mục đích nào sau đây?",
+          "options": [
+            "Đánh đuổi phát xít Nhật.",
+            "Lật đổ chế độ phong kiến.",
+            "Bảo vệ vững chắc Tổ quốc.",
+            "Giành độc lập dân tộc."
+          ],
+          "answer": 2,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_29",
+          "origNum": 29,
+          "type": "mc",
+          "text": "Để bảo vệ chủ quyền trên biển hiện nay, Chính phủ Việt Nam có chủ trương nào sau đây?",
+          "options": [
+            "Sửa lại Công ước quốc tế về Luật biển.",
+            "Tranh thủ ủng hộ quốc tế.",
+            "Đưa toàn bộ ngư dân ra các đảo.",
+            "Liên minh với các nước Đông Dương."
+          ],
+          "answer": 1,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_30",
+          "origNum": 30,
+          "type": "mc",
+          "text": "Sau năm 1975, một trong những hoạt động để bảo vệ chủ quyền quốc gia ở Biển Đông của Việt Nam là",
+          "options": [
+            "phê chuẩn Công ước của Liên hợp quốc về Luật Biển năm 1982 (UNCLOS).",
+            "giải quyết mọi tranh chấp trong khuôn khổ Diễn đàn Biển ASEAN (AMF).",
+            "cùng các nước Đông Nam Á thiết lập khối phòng thủ chung khu vực.",
+            "thành lập Tòa án Công lí quốc tế để răn đe ý đồ xâm phạm Biển Đông."
+          ],
+          "answer": 0,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_31",
+          "origNum": 31,
+          "type": "mc",
+          "text": "Chủ trương nhất quán của nước Cộng hòa xã hội chủ nghĩa Việt Nam trong việc giải quyết các tranh chấp ở Biển Đông hiện nay là sử dụng biện pháp",
+          "options": [
+            "biểu tình có vũ trang.",
+            "vũ lực.",
+            "hòa bình.",
+            "bạo lực cách mạng."
+          ],
+          "answer": 2,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_32",
+          "origNum": 32,
+          "type": "mc",
+          "text": "Sau khi giải phóng miền Nam (1975), nhân dân Việt Nam tiếp tục chiến đấu chống lại sự xâm phạm chủ quyền lãnh thổ của tập đoàn Pôn Pốt ở vùng biên giới",
+          "options": [
+            "Tây Bắc.",
+            "Đông Nam.",
+            "Tây Nam.",
+            "Đông Bắc."
+          ],
+          "answer": 2,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_33",
+          "origNum": 33,
+          "type": "mc",
+          "text": "Trong những năm 1975 – 1989, Việt Nam liên tục tiến hành các cuộc đấu tranh bảo vệ Tổ quốc ở vùng biên giới và",
+          "options": [
+            "tham gia vào các tổ chức kinh tế, văn hóa quốc tế.",
+            "thực thi các điều khoản của Hiệp định Giơ-ne-vơ.",
+            "bảo vệ chủ quyền, lợi ích hợp pháp ở biển Đông.",
+            "xây dựng thành công mô hình kinh tế thị trường."
+          ],
+          "answer": 2,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_34",
+          "origNum": 34,
+          "type": "mc",
+          "text": "Năm 2012, Việt Nam đã ban hành văn bản nào để tạo cơ sở bảo vệ vững chắc chủ quyền biển đảo của Tổ quốc?",
+          "options": [
+            "Luật hàng hải Việt Nam.",
+            "Hiến pháp Việt Nam mới.",
+            "Luật Biên giới quốc gia.",
+            "Luật Biển Việt Nam."
+          ],
+          "answer": 3,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_35",
+          "origNum": 35,
+          "type": "mc",
+          "text": "Trong việc thực thi chủ quyền trên Biển Đông, năm 2007, Chính phủ Việt Nam quyết định thành lập",
+          "options": [
+            "Mặt trận Việt Minh.",
+            "chiến khu Việt Bắc.",
+            "thị trấn Trường Sa.",
+            "Mặt trận Liên Việt."
+          ],
+          "answer": 2,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_36",
+          "origNum": 36,
+          "type": "mc",
+          "text": "Một trong những nguyên tắc của Việt Nam trong quá trình bảo vệ chủ quyền quốc gia ở Biển Đông là",
+          "options": [
+            "ban hành Tuyên bố về ứng xử của các bên ở Biển Đông.",
+            "bảo vệ vững chắc độc lập, chủ quyền và lợi ích quốc gia.",
+            "thành lập các xã đảo trực thuộc huyện đảo Trường Sa.",
+            "thiết kế các mô hình phát triển kinh tế-xã hội ở các xã đảo."
+          ],
+          "answer": 1,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_37",
+          "origNum": 37,
+          "type": "mc",
+          "text": "Trong việc thực thi chủ quyền trên biển, đảo và quần đảo, năm 1982, Chính phủ Việt Nam thành lập huyện đảo Hoàng Sa trực thuộc tỉnh nào sau đây?",
+          "options": [
+            "Quảng Nam-Đà Nẵng.",
+            "Thừa Thiên-Huế.",
+            "Hải Phòng.",
+            "Cần Thơ."
+          ],
+          "answer": 0,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_38",
+          "origNum": 38,
+          "type": "mc",
+          "text": "Trong công cuộc bảo vệ Tổ quốc hiện nay, khối đại đoàn kết dân tộc có tầm quan trọng như thế nào?",
+          "options": [
+            "Góp phần bảo vệ vững chắc chủ quyền của đất nước.",
+            "Bước đầu xây dựng cơ sở vật chất của chủ nghĩa xã hội.",
+            "Tạo điều kiện cho công cuộc thống nhất đất nước.",
+            "Góp phần làm suy yếu chủ nghĩa thực dân kiểu cũ."
+          ],
+          "answer": 0,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_39",
+          "origNum": 39,
+          "type": "mc",
+          "text": "Cuộc đấu tranh bảo vệ Tổ quốc từ sau tháng 4 - 1975 của nhân dân Việt Nam có ý nghĩa quốc tế nào sau đây?",
+          "options": [
+            "Bảo vệ độc lập, chủ quyền và toàn vẹn lãnh thổ của Tổ quốc.",
+            "Khẳng định ý chí độc lập, tự chủ và tinh thần đoàn kết dân tộc.",
+            "Góp phần bảo vệ hòa bình, ổn định ở khu vực Đông Nam Á.",
+            "Hoàn thành công cuộc thống nhất đất nước về mặt nhà nước."
+          ],
+          "answer": 2,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_40",
+          "origNum": 40,
+          "type": "mc",
+          "text": "Nội dung nào sau đây phản ánh ý nghĩa thắng lợi trong sự nghiệp đấu tranh bảo vệ Tổ quốc của nhân dân Việt Nam từ sau tháng 4 - 1975 đến nay?",
+          "options": [
+            "Bảo vệ vững chắc thành trì chủ nghĩa xã hội ở Đông Nam Á.",
+            "Mở ra kỉ nguyên độc lập, thống nhất đi lên chủ nghĩa xã hội.",
+            "Hoàn thành thống nhất đất nước về mặt nhà nước.",
+            "Bảo vệ vững chắc Tổ quốc Việt Nam xã hội chủ nghĩa."
+          ],
+          "answer": 3,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_41",
+          "origNum": 1,
+          "type": "tf",
+          "text": "Đọc đoạn tư liệu sau đây: \"Trong những ngày đầu của cuộc kháng chiến toàn quốc, quân và dân ta đã anh dũng chiến đấu trong các thành phố và thị xã phía Bắc vĩ tuyến 16, thực hiện chủ trương giam chân địch trong đô thị, bảo vệ và tạo điều kiện cho cơ quan đầu não của Đảng và Chính phủ rút lên căn cứ an toàn, đồng thời làm thất bại âm mưu “đánh nhanh, thắng nhanh” của thực dân Pháp.\" (Viện Lịch sử Quân sự Việt Nam, Lịch sử cuộc kháng chiến chống thực dân Pháp (1945 –1954), NXB Quân đội nhân dân, 2010, tr. 122–123).",
+          "options": [],
+          "answer": null,
+          "subItems": [
+            "Cuộc chiến đấu trong các đô thị phía Bắc vĩ tuyến 16 (1946 - 1947) của quân dân Việt Nam nhằm giam chân quân Pháp, tạo điều kiện cho Trung ương Đảng, Chính phủ và lực lượng vũ trang rút lên căn cứ an toàn.",
+            "Cuộc chiến đấu trong các đô thị phía Bắc vĩ tuyến 16 (1946 -1947) đã trực tiếp đánh bại kế hoạch \"đánh nhanh thắng nhanh\" của thực dân Pháp.",
+            "Cuộc chiến đấu trong các đô thị phía Bắc vĩ tuyến 16 (1946 -1947) đã phản ánh đô thị là không gian tác chiến chủ yếu và phù hợp với cuộc kháng chiến chống Pháp của quân dân Việt Nam.",
+            "Cuộc chiến đấu trong các đô thị phía Bắc vĩ tuyến 16 (1946 -1947) đã chuyển cách mạng Việt Nam từ thế phòng ngự sang thế chủ động tiến công trên phạm vi toàn quốc."
+          ],
+          "answers": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_42",
+          "origNum": 2,
+          "type": "tf",
+          "text": "Cho bảng thông tin sau:\n[[TABLE:0]]",
+          "options": [],
+          "answer": null,
+          "subItems": [
+            "Chiến dịch Việt Bắc thu – đông (1947), chiến dịch Biên giới thu – đông (1950) đều tạo thuận lợi cho Việt Nam trên bàn đàm phán với Chính phủ Pháp.",
+            "Chiến dịch Điện Biên Phủ (1954) đã kết thúc hoàn toàn cuộc kháng chiến chống Pháp của nhân dân Việt Nam.",
+            "Chiến dịch Việt Bắc thu – đông (1947), Biên giới thu – đông (1950) và Điện Biên Phủ (1954) cho thấy từng bước trưởng thành của lực lượng vũ trang nhân dân Việt Nam.",
+            "Chiến dịch Biên giới thu – đông (1950) thắng lợi đã củng cố hậu phương quốc tế, mở ra bước phát triển mới trong cuộc kháng chiến chống Pháp của nhân dân Việt Nam."
+          ],
+          "answers": [
+            false,
+            false,
+            true,
+            true
+          ],
+          "answerText": "",
+          "images": [],
+          "tables": [
+            [
+              [
+                "Tên chiến dịch",
+                "Thời gian",
+                "Cách đánh",
+                "Kết quả"
+              ],
+              [
+                "Việt Bắc thu – đông (1947)",
+                "Từ 7–10–1947 đến 19–12–1947",
+                "Kết hợp du kích chiến với vận động chiến; chủ động bao vây, chia cắt, bẻ gãy từng gọng kìm của địch.",
+                "Đánh bại cuộc tiến công quy mô lớn của Pháp lên Việt Bắc; bảo vệ an toàn cơ quan đầu não kháng chiến."
+              ],
+              [
+                "Biên giới thu – đông (1950)",
+                "Từ 16–9–1950 đến 22–10–1950",
+                "Sử dụng bộ đội chủ lực tiến công quy mô lớn, đánh điểm – diệt viện.",
+                "Khai thông biên giới Việt – Trung, mở rộng căn cứ địa Việt Bắc."
+              ],
+              [
+                "Điện Biên Phủ (1954)",
+                "Từ 13–3–1954 đến 7–5–1954",
+                "Đánh chắc, tiến chắc; tiến hành vây lấn, chia cắt, tiêu diệt từng cụm cứ điểm; kết hợp bộ binh – pháo binh – công binh.",
+                "Loại khỏi vòng chiến đấu toàn bộ quân Pháp ở tập đoàn cứ điểm Điện Biên Phủ, đập tan hình thức tổ chức phòng ngự cao nhất, mạnh nhất của Pháp trên chiến trường Đông Dương."
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "q_43",
+          "origNum": 3,
+          "type": "tf",
+          "text": "Cho đoạn tư liệu sau đây: \"Từ đêm 30, rạng sáng ngày 31-1-1968, quân dân ta đồng loạt tiến công và nổi dậy trên toàn miền Nam Việt Nam. Cuộc Tổng tiến công và nổi dậy vào dịp Tết Mậu Thân 1968 đã tác động mạnh đến nước Mĩ: Ngày 31-3-1968, Tổng thống Mĩ L. Giôn-xon phải tuyên bố: 1- Đơn phương ngừng đánh phá miền Bắc từ vĩ tuyến 20 trở ra; 2- Không ra tranh cử Tổng thống Mĩ nhiệm kì hai; 3- Nhận đàm phán với ta [Việt Nam] tại Hội nghị Pari\". (Ban chỉ đạo Tổng kết chiến tranh trực thuộc Bộ Chính trị, Chiến tranh cách mạng Việt Nam 1945-1975 - Thắng lợi và bài học, NXB Chính trị quốc gia, Hà Nội, 2000, tr. 159-160)",
+          "options": [],
+          "answer": null,
+          "subItems": [
+            "Cuộc Tổng tiến công và nổi dậy Xuân Mậu Thân 1968 diễn ra khi nhân dân miền Nam Việt Nam đang đấu tranh chống chiến lược \"Chiến tranh đặc biệt\" của Mĩ.",
+            "Là đòn đánh bất ngờ, cuộc tiến công và nổi dậy đồng loạt của quân dân miền Nam Việt Nam từ đêm 30, rạng sáng ngày 31-1-1968 đã đập tan ý chí xâm lược của Mĩ.",
+            "Cuộc Tổng tiến công và nổi dậy Xuân Mậu Thân 1968 mở ra khả năng kết thúc cuộc kháng chiến chống Mĩ cứu nước bằng một giải pháp ngoại giao.",
+            "Với cuộc Tổng tiến công và nổi dậy Xuân Mậu Thân 1968 của quân dân miền Nam Việt Nam đã góp phần bảo vệ công cuộc xây dựng chủ nghĩa xã hội ở miền Bắc."
+          ],
+          "answers": [
+            false,
+            false,
+            true,
+            true
+          ],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_44",
+          "origNum": 4,
+          "type": "tf",
+          "text": "Cho đoạn tư liệu sau đây: \"Việc ký kết Hiệp định Paris là thắng lợi tổng hợp của cuộc đấu tranh trên các mặt trận quân sự, chính trị và ngoại giao. Với hiệp định, đế quốc Mỹ buộc phải chấm dứt chiến tranh, rút khỏi Việt Nam và Đông Dương, chấm dứt dính líu quân sự. Nguy mất chỗ dựa, bị suy yếu và lún sâu vào khủng hoảng. Mỹ phải lùi về chiến lược, rút lui về quân sự khỏi Đông Dương và tránh một Việt Nam thứ hai\". (Nguyễn Đình Bin (Chủ biên), Ngoại giao Việt Nam 1945-2000, NXB Chính trị quốc gia Sự thật, Hà Nội, 2015, tr.266)",
+          "options": [],
+          "answer": null,
+          "subItems": [
+            "Thắng lợi của đấu tranh ngoại giao phải dựa trên thực lực của toàn dân tộc là một trong những bài học kinh nghiệm được rút ra từ việc ký kết Hiệp định Paris (1973).",
+            "Việc ký kết Hiệp định Paris (1973) đã đánh dấu sự thắng lợi của cuộc kháng chiến chống Mỹ, cứu nước của nhân dân Việt Nam.",
+            "Đoạn tư liệu khẳng định Hiệp định Paris (1973) được ký kết là thắng lợi của sự kết hợp giữa đấu tranh quân sự, chính trị và ngoại giao của nhân dân Việt Nam trong kháng chiến chống Mỹ, cứu nước.",
+            "Hiệp định Paris (1973) là văn bản pháp lí quốc tế đầu tiên ghi nhận các quyền dân tộc cơ bản của Việt Nam, được các nước tham dự hội nghị cam kết tôn trọng."
+          ],
+          "answers": [
+            true,
+            false,
+            true,
+            false
+          ],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_45",
+          "origNum": 5,
+          "type": "tf",
+          "text": "Cho đoạn tư liệu sau đây: “Dù cuộc chiến phải lâu dài, gian khổ, song nhân dân miền Nam nhất định sẽ giành được thắng lợi cuối cùng vì có chính nghĩa. Thắng lợi vì triệu người một lòng, đoàn kết chặt chẽ trong Mặt trận Giải phóng miền Nam, kiên quyết chiến đấu vì độc lập, tự do, vì thống nhất Tổ quốc. Thắng lợi vì có các nước anh em trong phe xã hội chủ nghĩa ủng hộ và được nhân dân yêu chuộng hoà bình và công lí trên thế giới (kể cả nhân dân Mĩ) đồng tình”. (Hồ Chí Minh, Hồ Chí Minh toàn tập, Tập 14, NXB Chính trị quốc gia - Sự thật, Hà Nội, 2011, tr.315, 318-319)",
+          "options": [],
+          "answer": null,
+          "subItems": [
+            "Thắng lợi của cuộc kháng chiến chống Mỹ, cứu nước khẳng định đường lối lãnh đạo của Đảng Lao động Việt Nam là đúng đắn, sáng tạo.",
+            "Cuộc kháng chiến chống Mỹ, cứu nước của nhân dân Việt Nam đã nhận được sự giúp đỡ của Trung Quốc, Liên Xô và các nước xã hội chủ nghĩa.",
+            "Thắng lợi của cuộc kháng chiến chống Mỹ, cứu nước đã đánh dấu sự thất bại của chủ nghĩa thực dân kiểu mới trên toàn cầu.",
+            "Đoạn tư liệu trên đề cập đến thắng lợi của cuộc kháng chiến chống Mỹ, cứu nước."
+          ],
+          "answers": [
+            true,
+            true,
+            false,
+            true
+          ],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_46",
+          "origNum": 6,
+          "type": "tf",
+          "text": "Đọc đoạn tư liệu sau đây: “Năm tháng sẽ trôi qua, nhưng thắng lợi của nhân dân ta trong sự nghiệp kháng chiến chống Mỹ, cứu nước mãi mãi được ghi vào lịch sử dân tộc ta như một trong những trang chói lọi nhất, một biểu tượng sáng ngời về sự toàn thắng của chủ nghĩa anh hùng cách mạng và trí tuệ con người, và đi vào lịch sử thế giới như một chiến công vĩ đại của thế kỉ XX, một sự kiện có tầm quan trọng quốc tế to lớn và có thời đại sâu sắc”. (Đảng Cộng sản Việt Nam, Báo cáo chính trị của Ban Chấp hành Trung ương tại Đại hội đại biểu toàn quốc lần thứ VI, trích trong: Văn kiện Đảng, Toàn tập, Tập 37, NXB Chính trị quốc gia, Hà Nội, 2004, tr.457).",
+          "options": [],
+          "answer": null,
+          "subItems": [
+            "Cuộc chiến tranh Mỹ xâm lược Việt Nam (1954-1975) là cuộc chiến tranh cục bộ lớn nhất và duy nhất diễn ra trong thời kỳ Chiến tranh lạnh.",
+            "Thắng lợi của cuộc kháng chiến chống Mỹ, cứu nước đã đánh dấu hoàn thành cuộc cách mạng dân tộc dân chủ nhân dân ở Việt Nam trên phạm vi cả nước.",
+            "Cuộc kháng chiến chống Mỹ, cứu nước của nhân dân Việt Nam thắng lợi đã góp phần làm sụp đổ hoàn toàn hệ thống thuộc địa trên thế giới.",
+            "Cuộc kháng chiến chống Mỹ, cứu nước của nhân dân ta là một sự kiện có tầm quan trọng quốc tế to lớn vì đã góp phần làm thất bại âm mưu của Mỹ trong chiến lược toàn cầu."
+          ],
+          "answers": [
+            false,
+            true,
+            false,
+            true
+          ],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_47",
+          "origNum": 7,
+          "type": "tf",
+          "text": "Đọc đoạn tư liệu sau đây: \"Trước mỗi lần thử thách của lịch sử, cả dân tộc Việt Nam đều lớn mạnh lên, phát huy cao độ lòng dũng cảm, trí thông minh và tài năng sáng tạo trong sản xuất và chiến đấu. Tăng cường lực lượng vật chất và tinh thần để chiến thắng quân thù. Mỗi bản làng, xí nghiệp, hợp tác xã, thị xã, quận, huyện là một pháo đài kiên cường chống giặc. Mỗi tỉnh, thành là một chiến trường, cả nước là một chiến trường. Bất cứ người nào trên đất nước ta đều là những Chi Lăng, Đống Đa, sông biển ta đều là những Bạch Đằng, Hàm Tử\" (Lời kêu gọi của Ban Chấp hành Trung ương Đảng Cộng sản Việt Nam, ngày 04-3-1979)",
+          "options": [],
+          "answer": null,
+          "subItems": [
+            "Chi Lăng, Đống Đa là tên những vị anh hùng dân tộc nổi tiếng của Việt Nam.",
+            "Để chiến đấu chống ngoại xâm, cần xây dựng nhiều thành lũy, pháo đài kiên cố.",
+            "Chiến tranh nhân dân ở Việt Nam lấy sức mạnh cả dân tộc làm yếu tố quyết định.",
+            "Tư liệu trên nói về vai trò của cuộc kháng chiến toàn dân, chiến tranh nhân dân."
+          ],
+          "answers": [
+            false,
+            false,
+            true,
+            true
+          ],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_48",
+          "origNum": 8,
+          "type": "tf",
+          "text": "Đọc đoạn tư liệu sau đây: Tinh thần yêu nước cũng giống như một cái thứ của quý. Có khi được trưng bày trong tủ kính, trong bình pha lê, rõ ràng, dễ thấy. Nhưng cũng có khi cất giấu kín đáo trong rương, trong hòm. Bổn phận của chúng ta là làm cho những thứ của quý kín đáo ấy đều được đưa ra trưng bày. Nghĩa là phải ra sức giải thích, tuyên truyền tổ chức, lãnh đạo, làm cho tinh thần yêu nước của tất cả mọi người đều được thực hành vào công việc yêu nước, công việc kháng chiến. (Theo Hồ Chí Minh: toàn tập, tập 7, NXB Chính trị quốc gia, 2011, tr.38 -39)",
+          "options": [],
+          "answer": null,
+          "subItems": [
+            "Tư liệu trên nói về tinh thần đoàn kết, thông minh của dân tộc Việt Nam",
+            "Tư liệu trên cho thấy tinh thần yêu nước nếu được tổ chức, lãnh đạo sẽ được phát huy hiệu quả",
+            "Tư liệu trên cho thấy tinh thần yêu nước chỉ được phát huy hiệu quả khi có chiến tranh xảy ra",
+            "Tư liệu trên cho thấy tinh thần yêu nước là yếu tố duy nhất quyết định thắng lợi trong kháng chiến"
+          ],
+          "answers": [
+            false,
+            true,
+            false,
+            false
+          ],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        }
+      ]
+    },
+    "originalQuestions": [
+      {
+        "id": "q_1",
+        "origNum": 1,
+        "type": "mc",
+        "text": "Đại hội đại biểu lần thứ II của Đảng Cộng sản Đông Dương (2-1951) xác định cách mạng Việt Nam có nhiệm vụ nào sau đây?",
+        "options": [
+          "Đưa Đảng ra hoạt động công khai.",
+          "Gây dựng cơ sở cho chủ nghĩa xã hội.",
+          "Mở chiến dịch Biên giới thu đông.",
+          "Mở rộng, củng cố căn cứ địa Việt Bắc."
+        ],
+        "answer": 0,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_2",
+        "origNum": 2,
+        "type": "mc",
+        "text": "Đầu tháng 3-1951, Mặt trận Việt Minh và Hội Liên Việt hợp nhất thành",
+        "options": [
+          "Mặt trận Dân tộc giải phóng miền Nam Việt Nam.",
+          "Mặt trận Việt Minh.",
+          "Mặt trận Liên Việt.",
+          "Mặt trận Tổ quốc Việt Nam."
+        ],
+        "answer": 2,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_3",
+        "origNum": 3,
+        "type": "mc",
+        "text": "Trong chiến tranh xâm lược Việt Nam (1945 - 1954), thực dân Pháp buộc phải chuyển sang đánh lâu dài sau sự kiện nào?",
+        "options": [
+          "Chiến dịch Việt Bắc thu - đông năm 1947.",
+          "Chiến dịch Tây Bắc năm 1952.",
+          "Chiến dịch Biên giới thu - đông năm 1950.",
+          "Chiến dịch Thượng Lào năm 1953."
+        ],
+        "answer": 0,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_4",
+        "origNum": 4,
+        "type": "mc",
+        "text": "Thắng lợi của nhân dân Việt Nam trong cuộc kháng chiến chống thực dân Pháp (1945 - 1954) được đánh dấu bằng việc ký kết hiệp định nào sau đây?",
+        "options": [
+          "Hiệp định Giơ-ne-vơ.",
+          "Hiệp định Sơ bộ.",
+          "Hiệp định Viêng Chăn.",
+          "Hiệp định Pari."
+        ],
+        "answer": 0,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_5",
+        "origNum": 5,
+        "type": "mc",
+        "text": "Năm 1947, quân dân Việt Nam giành được thắng lợi trong chiến dịch",
+        "options": [
+          "Huế - Đà Nẵng.",
+          "Biên giới thu - đông.",
+          "Việt Bắc thu - đông.",
+          "Đường 14 - Phước Long."
+        ],
+        "answer": 2,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_6",
+        "origNum": 6,
+        "type": "mc",
+        "text": "Người đại diện Chính phủ Việt Nam Dân chủ Cộng hòa kí với đại diện Chính phủ Pháp bản Hiệp định Sơ bộ (6-3-1946) là",
+        "options": [
+          "Hồ Chí Minh.",
+          "Nguyễn Thị Bình.",
+          "Phạm Văn Đồng.",
+          "Trường Chinh."
+        ],
+        "answer": 0,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_7",
+        "origNum": 7,
+        "type": "mc",
+        "text": "Trong cuộc kháng chiến chống thực dân Pháp (1945 - 1954), quân đội Việt Nam đã giành được thế chủ động trên chiến trường chính (Bắc Bộ) với thắng lợi nào sau đây?",
+        "options": [
+          "Chiến dịch Việt Bắc năm 1947.",
+          "Cuộc Tiến công Đông - Xuân 1953 - 1954.",
+          "Chiến dịch Biên giới năm 1950.",
+          "Chiến dịch Điện Biên Phủ năm 1954."
+        ],
+        "answer": 2,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_8",
+        "origNum": 8,
+        "type": "mc",
+        "text": "Năm 1954, quân dân Việt Nam giành thắng lợi trong chiến dịch",
+        "options": [
+          "Đường 14 - Phước Long.",
+          "Huế - Đà Nẵng.",
+          "Hồ Chí Minh.",
+          "Điện Biên Phủ."
+        ],
+        "answer": 3,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_9",
+        "origNum": 9,
+        "type": "mc",
+        "text": "Tháng 6 - 1950, Đảng Cộng sản Đông Dương quyết định mở chiến dịch nào sau đây?",
+        "options": [
+          "Biên giới thu - đông.",
+          "Việt Bắc thu - đông.",
+          "Điện Biên Phủ.",
+          "Hồ Chí Minh."
+        ],
+        "answer": 0,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_10",
+        "origNum": 10,
+        "type": "mc",
+        "text": "Tháng 10 - 1947, thực dân Pháp mở cuộc tấn công lên",
+        "options": [
+          "Việt Bắc.",
+          "Hà Nội.",
+          "Tây Nguyên.",
+          "Đà Nẵng."
+        ],
+        "answer": 0,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_11",
+        "origNum": 11,
+        "type": "mc",
+        "text": "Cuộc chiến đấu của quân dân Việt Nam trong các đô thị phía Bắc vĩ tuyến 16 (1946 - 1947) có ý nghĩa nào sau đây?",
+        "options": [
+          "Giành được quyền chủ động trên chiến trường chính Bắc Bộ.",
+          "Kết thúc thời kì quân dân Việt Nam chiến đấu trong vòng vây.",
+          "Buộc Pháp từ bỏ âm mưu chiến lược \"đánh nhanh thắng nhanh\".",
+          "Tạo điều kiện cho cả nước bước vào kháng chiến lâu dài."
+        ],
+        "answer": 3,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_12",
+        "origNum": 12,
+        "type": "mc",
+        "text": "Đối với Việt Nam, Hiệp định Giơ-ne-vơ về Đông Dương có tác dụng nào sau đây?",
+        "options": [
+          "Kết thúc tiến trình đấu tranh giải phóng dân tộc.",
+          "Buộc can thiệp Mỹ phải rút hết quân viễn chinh.",
+          "Đưa đất nước vào thời kỳ hòa bình, thống nhất.",
+          "Bảo vệ, phát huy thành quả của thắng lợi quân sự."
+        ],
+        "answer": 3,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_13",
+        "origNum": 13,
+        "type": "mc",
+        "text": "Thắng lợi nào sau đây đánh dấu bước phát triển của cuộc kháng chiến chống Pháp (1945-1954) ở Việt Nam từ thế phòng ngự sang thế tiến công? Bài 8. Cuộc kháng chiến chống Mỹ, cứu nước (1954 – 1975)",
+        "options": [
+          "Chiến dịch Việt Bắc thu - đông 1947.",
+          "Chiến dịch Biên giới thu - đông 1950.",
+          "Chiến dịch Điện Biên Phủ 1954.",
+          "Các cuộc chiến đấu ở các đô thị phía Bắc vĩ tuyến 16."
+        ],
+        "answer": 1,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_14",
+        "origNum": 14,
+        "type": "mc",
+        "text": "Từ trong phong trào Đồng khởi ở miền Nam Việt Nam (1959 - 1960), mặt trận nào sau đây đã ra đời?",
+        "options": [
+          "Việt Nam Độc lập Đồng minh (Việt Minh).",
+          "Mặt trận Thống nhất dân chủ Đông Dương.",
+          "Mặt trận Dân tộc giải phóng miền Nam Việt Nam.",
+          "Mặt trận Thống nhất nhân dân phản đế Đông Dương."
+        ],
+        "answer": 2,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_15",
+        "origNum": 15,
+        "type": "mc",
+        "text": "Phong trào Đồng khởi là chiến thắng tiêu biểu của cách mạng miền Nam Việt Nam trong cuộc kháng chiến chống",
+        "options": [
+          "phe Đồng minh.",
+          "phát xít Nhật.",
+          "thực dân Pháp.",
+          "đế quốc Mỹ."
+        ],
+        "answer": 3,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_16",
+        "origNum": 16,
+        "type": "mc",
+        "text": "Chiến dịch nào sau đây mở màn cho Tổng tiến công và nổi dậy mùa Xuân năm 1975?",
+        "options": [
+          "Hồ Chí Minh.",
+          "Điện Biên Phủ.",
+          "Tây Nguyên.",
+          "Huế - Đà Nẵng."
+        ],
+        "answer": 2,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_17",
+        "origNum": 17,
+        "type": "mc",
+        "text": "Đại hội đại biểu toàn quốc lần thứ III của Đảng (1960) xác định cách mạng miền Bắc đóng vai trò nào sau đây đối với cách mạng cả nước?",
+        "options": [
+          "Quyết định trực tiếp.",
+          "Quyết định cơ bản.",
+          "Quyết định nhất.",
+          "Quyết định quan trọng."
+        ],
+        "answer": 2,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_18",
+        "origNum": 18,
+        "type": "mc",
+        "text": "Trong những năm 1961-1965, Mỹ tiến hành chiến lược chiến tranh nào ở miền Nam Việt Nam?",
+        "options": [
+          "Việt Nam hóa chiến tranh.",
+          "Chiến tranh đặc biệt.",
+          "Đông Dương hóa chiến tranh.",
+          "Chiến tranh cục bộ."
+        ],
+        "answer": 1,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_19",
+        "origNum": 19,
+        "type": "mc",
+        "text": "Trong những năm 1954 - 1958, nhân dân miền Nam Việt Nam thực hiện nhiệm vụ",
+        "options": [
+          "hoàn thành cải cách ruộng đất, khôi phục kinh tế.",
+          "đấu tranh đòi Mỹ - Diệm thi hành Hiệp định Giơ-ne-vơ.",
+          "chống chiến lược \"Việt Nam hóa chiến tranh\" của Mỹ.",
+          "đẩy mạnh công nghiệp hóa, hiện đại hóa đất nước."
+        ],
+        "answer": 1,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_20",
+        "origNum": 20,
+        "type": "mc",
+        "text": "Trong giai đoạn chống chiến lược \"Chiến tranh cục bộ\" của Mỹ (1965–1968), quân dân miền Nam Việt Nam giành được chiến thắng nào sau đây?",
+        "options": [
+          "Đồng Xoài.",
+          "Vạn Tường.",
+          "Ấp Bắc.",
+          "Bình Giã."
+        ],
+        "answer": 1,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_21",
+        "origNum": 21,
+        "type": "mc",
+        "text": "Thắng lợi của Chiến dịch Hồ Chí Minh (1975) đã mang lại kết quả trực tiếp nào sau đây?",
+        "options": [
+          "Hoàn thành cuộc cách mạng dân tộc dân chủ nhân dân.",
+          "Buộc Mỹ phải tuyên bố chấm dứt chiến tranh tại Việt Nam.",
+          "Xóa bỏ hoàn toàn sự chia cắt đất nước từ sau hiệp định Giơ-ne-vơ kí kết",
+          "Đánh bại hoàn toàn chiến lược \"Việt Nam hóa chiến tranh\"."
+        ],
+        "answer": 0,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_22",
+        "origNum": 22,
+        "type": "mc",
+        "text": "Nghệ thuật quân sự nổi bật và xuyên suốt trong cuộc kháng chiến chống Mỹ của nhân dân dân Việt Nam (1954-1975) là",
+        "options": [
+          "tiến hành chiến tranh nhân dân.",
+          "kết hợp quân sự với ngoại giao.",
+          "chủ trương lấy ít địch nhiều.",
+          "thực hiện vừa đánh, vừa đàm."
+        ],
+        "answer": 0,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_23",
+        "origNum": 23,
+        "type": "mc",
+        "text": "Thắng lợi của phong trào Đồng khởi (1959-1960) ở miền Nam Việt Nam đã",
+        "options": [
+          "mở ra cục diện \"vừa đánh vừa đàm\".",
+          "giải phóng hoàn toàn miền Nam.",
+          "buộc Mỹ chấp nhận kí Hiệp định Pa-ri.",
+          "mở ra vùng giải phóng rộng lớn."
+        ],
+        "answer": 3,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_24",
+        "origNum": 24,
+        "type": "mc",
+        "text": "Tuyến đường vận chuyển chiến lược Bắc - Nam trong cuộc kháng chiến chống Mỹ, cứu nước của nhân dân Việt Nam (1954 - 1975) là biểu hiện sinh động của sự kết hợp giữa",
+        "options": [
+          "dựng nước và giữ nước.",
+          "chính trị và quân sự.",
+          "dân tộc và thời đại.",
+          "hậu phương và tiền tuyến."
+        ],
+        "answer": 3,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_25",
+        "origNum": 25,
+        "type": "mc",
+        "text": "Hội nghị lần thứ 15 Ban Chấp hành Trung ương Đảng Lao động Việt Nam (1- 1959) quyết định để nhân dân miền Nam sử dụng bạo lực cách mạng là vì",
+        "options": [
+          "lực lượng vũ trang cách mạng miền Nam đã phát triển.",
+          "Mĩ và chính quyền Sài Gòn phá hoại Hiệp định Gionevo.",
+          "ta không thể tiếp tục sử dụng biện pháp hoà bình được nữa.",
+          "miền Nam đã có lực lượng chính trị và lực lượng vũ trang lớn mạnh."
+        ],
+        "answer": 2,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_26",
+        "origNum": 26,
+        "type": "mc",
+        "text": "Đặc điểm tình hình nước ta sau Hiệp định Giơnevơ năm 1954 là",
+        "options": [
+          "Mĩ thay chân Pháp, thành lập chính quyền tay sai ở miền Nam.",
+          "miền Nam trở thành thuộc địa kiểu mới, căn cứ quân sự của Mĩ.",
+          "miền Bắc được giải phóng, đi lên Chủ nghĩa xã hội.",
+          "đất nước bị chia cắt thành 2 miền, với 2 chế độ chính trị-xã hội khác nhau."
+        ],
+        "answer": 3,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_27",
+        "origNum": 27,
+        "type": "mc",
+        "text": "Đối với Việt Nam, thắng lợi của cuộc kháng chiến chống Mỹ, cứu nước (1954 - 1975) có ý nghĩa lịch sử nào sau đây? Bài 9. Cuộc đấu tranh bảo vệ Tổ quốc từ sau tháng 4 – 1975 đến nay",
+        "options": [
+          "Mở ra kỉ nguyên độc lập, thống nhất, cả nước đi lên chủ nghĩa xã hội.",
+          "Góp phần chiến thắng chủ nghĩa phát xít trên phạm vi toàn thế giới.",
+          "Cổ vũ phong trào đấu tranh giải phóng dân tộc ở châu Á và châu Phi.",
+          "Xóa bỏ hoàn toàn những tàn dư của chế độ phong kiến ở Việt Nam."
+        ],
+        "answer": 0,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_28",
+        "origNum": 28,
+        "type": "mc",
+        "text": "Cuộc chiến đấu ở biên giới Tây Nam của quân dân Việt Nam (1977 - 1979) nhằm mục đích nào sau đây?",
+        "options": [
+          "Đánh đuổi phát xít Nhật.",
+          "Lật đổ chế độ phong kiến.",
+          "Bảo vệ vững chắc Tổ quốc.",
+          "Giành độc lập dân tộc."
+        ],
+        "answer": 2,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_29",
+        "origNum": 29,
+        "type": "mc",
+        "text": "Để bảo vệ chủ quyền trên biển hiện nay, Chính phủ Việt Nam có chủ trương nào sau đây?",
+        "options": [
+          "Sửa lại Công ước quốc tế về Luật biển.",
+          "Tranh thủ ủng hộ quốc tế.",
+          "Đưa toàn bộ ngư dân ra các đảo.",
+          "Liên minh với các nước Đông Dương."
+        ],
+        "answer": 1,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_30",
+        "origNum": 30,
+        "type": "mc",
+        "text": "Sau năm 1975, một trong những hoạt động để bảo vệ chủ quyền quốc gia ở Biển Đông của Việt Nam là",
+        "options": [
+          "phê chuẩn Công ước của Liên hợp quốc về Luật Biển năm 1982 (UNCLOS).",
+          "giải quyết mọi tranh chấp trong khuôn khổ Diễn đàn Biển ASEAN (AMF).",
+          "cùng các nước Đông Nam Á thiết lập khối phòng thủ chung khu vực.",
+          "thành lập Tòa án Công lí quốc tế để răn đe ý đồ xâm phạm Biển Đông."
+        ],
+        "answer": 0,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_31",
+        "origNum": 31,
+        "type": "mc",
+        "text": "Chủ trương nhất quán của nước Cộng hòa xã hội chủ nghĩa Việt Nam trong việc giải quyết các tranh chấp ở Biển Đông hiện nay là sử dụng biện pháp",
+        "options": [
+          "biểu tình có vũ trang.",
+          "vũ lực.",
+          "hòa bình.",
+          "bạo lực cách mạng."
+        ],
+        "answer": 2,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_32",
+        "origNum": 32,
+        "type": "mc",
+        "text": "Sau khi giải phóng miền Nam (1975), nhân dân Việt Nam tiếp tục chiến đấu chống lại sự xâm phạm chủ quyền lãnh thổ của tập đoàn Pôn Pốt ở vùng biên giới",
+        "options": [
+          "Tây Bắc.",
+          "Đông Nam.",
+          "Tây Nam.",
+          "Đông Bắc."
+        ],
+        "answer": 2,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_33",
+        "origNum": 33,
+        "type": "mc",
+        "text": "Trong những năm 1975 – 1989, Việt Nam liên tục tiến hành các cuộc đấu tranh bảo vệ Tổ quốc ở vùng biên giới và",
+        "options": [
+          "tham gia vào các tổ chức kinh tế, văn hóa quốc tế.",
+          "thực thi các điều khoản của Hiệp định Giơ-ne-vơ.",
+          "bảo vệ chủ quyền, lợi ích hợp pháp ở biển Đông.",
+          "xây dựng thành công mô hình kinh tế thị trường."
+        ],
+        "answer": 2,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_34",
+        "origNum": 34,
+        "type": "mc",
+        "text": "Năm 2012, Việt Nam đã ban hành văn bản nào để tạo cơ sở bảo vệ vững chắc chủ quyền biển đảo của Tổ quốc?",
+        "options": [
+          "Luật hàng hải Việt Nam.",
+          "Hiến pháp Việt Nam mới.",
+          "Luật Biên giới quốc gia.",
+          "Luật Biển Việt Nam."
+        ],
+        "answer": 3,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_35",
+        "origNum": 35,
+        "type": "mc",
+        "text": "Trong việc thực thi chủ quyền trên Biển Đông, năm 2007, Chính phủ Việt Nam quyết định thành lập",
+        "options": [
+          "Mặt trận Việt Minh.",
+          "chiến khu Việt Bắc.",
+          "thị trấn Trường Sa.",
+          "Mặt trận Liên Việt."
+        ],
+        "answer": 2,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_36",
+        "origNum": 36,
+        "type": "mc",
+        "text": "Một trong những nguyên tắc của Việt Nam trong quá trình bảo vệ chủ quyền quốc gia ở Biển Đông là",
+        "options": [
+          "ban hành Tuyên bố về ứng xử của các bên ở Biển Đông.",
+          "bảo vệ vững chắc độc lập, chủ quyền và lợi ích quốc gia.",
+          "thành lập các xã đảo trực thuộc huyện đảo Trường Sa.",
+          "thiết kế các mô hình phát triển kinh tế-xã hội ở các xã đảo."
+        ],
+        "answer": 1,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_37",
+        "origNum": 37,
+        "type": "mc",
+        "text": "Trong việc thực thi chủ quyền trên biển, đảo và quần đảo, năm 1982, Chính phủ Việt Nam thành lập huyện đảo Hoàng Sa trực thuộc tỉnh nào sau đây?",
+        "options": [
+          "Quảng Nam-Đà Nẵng.",
+          "Thừa Thiên-Huế.",
+          "Hải Phòng.",
+          "Cần Thơ."
+        ],
+        "answer": 0,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_38",
+        "origNum": 38,
+        "type": "mc",
+        "text": "Trong công cuộc bảo vệ Tổ quốc hiện nay, khối đại đoàn kết dân tộc có tầm quan trọng như thế nào?",
+        "options": [
+          "Góp phần bảo vệ vững chắc chủ quyền của đất nước.",
+          "Bước đầu xây dựng cơ sở vật chất của chủ nghĩa xã hội.",
+          "Tạo điều kiện cho công cuộc thống nhất đất nước.",
+          "Góp phần làm suy yếu chủ nghĩa thực dân kiểu cũ."
+        ],
+        "answer": 0,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_39",
+        "origNum": 39,
+        "type": "mc",
+        "text": "Cuộc đấu tranh bảo vệ Tổ quốc từ sau tháng 4 - 1975 của nhân dân Việt Nam có ý nghĩa quốc tế nào sau đây?",
+        "options": [
+          "Bảo vệ độc lập, chủ quyền và toàn vẹn lãnh thổ của Tổ quốc.",
+          "Khẳng định ý chí độc lập, tự chủ và tinh thần đoàn kết dân tộc.",
+          "Góp phần bảo vệ hòa bình, ổn định ở khu vực Đông Nam Á.",
+          "Hoàn thành công cuộc thống nhất đất nước về mặt nhà nước."
+        ],
+        "answer": 2,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_40",
+        "origNum": 40,
+        "type": "mc",
+        "text": "Nội dung nào sau đây phản ánh ý nghĩa thắng lợi trong sự nghiệp đấu tranh bảo vệ Tổ quốc của nhân dân Việt Nam từ sau tháng 4 - 1975 đến nay?",
+        "options": [
+          "Bảo vệ vững chắc thành trì chủ nghĩa xã hội ở Đông Nam Á.",
+          "Mở ra kỉ nguyên độc lập, thống nhất đi lên chủ nghĩa xã hội.",
+          "Hoàn thành thống nhất đất nước về mặt nhà nước.",
+          "Bảo vệ vững chắc Tổ quốc Việt Nam xã hội chủ nghĩa."
+        ],
+        "answer": 3,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_41",
+        "origNum": 1,
+        "type": "tf",
+        "text": "Đọc đoạn tư liệu sau đây: \"Trong những ngày đầu của cuộc kháng chiến toàn quốc, quân và dân ta đã anh dũng chiến đấu trong các thành phố và thị xã phía Bắc vĩ tuyến 16, thực hiện chủ trương giam chân địch trong đô thị, bảo vệ và tạo điều kiện cho cơ quan đầu não của Đảng và Chính phủ rút lên căn cứ an toàn, đồng thời làm thất bại âm mưu “đánh nhanh, thắng nhanh” của thực dân Pháp.\" (Viện Lịch sử Quân sự Việt Nam, Lịch sử cuộc kháng chiến chống thực dân Pháp (1945 –1954), NXB Quân đội nhân dân, 2010, tr. 122–123).",
+        "options": [],
+        "answer": null,
+        "subItems": [
+          "Cuộc chiến đấu trong các đô thị phía Bắc vĩ tuyến 16 (1946 - 1947) của quân dân Việt Nam nhằm giam chân quân Pháp, tạo điều kiện cho Trung ương Đảng, Chính phủ và lực lượng vũ trang rút lên căn cứ an toàn.",
+          "Cuộc chiến đấu trong các đô thị phía Bắc vĩ tuyến 16 (1946 -1947) đã trực tiếp đánh bại kế hoạch \"đánh nhanh thắng nhanh\" của thực dân Pháp.",
+          "Cuộc chiến đấu trong các đô thị phía Bắc vĩ tuyến 16 (1946 -1947) đã phản ánh đô thị là không gian tác chiến chủ yếu và phù hợp với cuộc kháng chiến chống Pháp của quân dân Việt Nam.",
+          "Cuộc chiến đấu trong các đô thị phía Bắc vĩ tuyến 16 (1946 -1947) đã chuyển cách mạng Việt Nam từ thế phòng ngự sang thế chủ động tiến công trên phạm vi toàn quốc."
+        ],
+        "answers": [
+          true,
+          false,
+          false,
+          false
+        ],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_42",
+        "origNum": 2,
+        "type": "tf",
+        "text": "Cho bảng thông tin sau:\n[[TABLE:0]]",
+        "options": [],
+        "answer": null,
+        "subItems": [
+          "Chiến dịch Việt Bắc thu – đông (1947), chiến dịch Biên giới thu – đông (1950) đều tạo thuận lợi cho Việt Nam trên bàn đàm phán với Chính phủ Pháp.",
+          "Chiến dịch Điện Biên Phủ (1954) đã kết thúc hoàn toàn cuộc kháng chiến chống Pháp của nhân dân Việt Nam.",
+          "Chiến dịch Việt Bắc thu – đông (1947), Biên giới thu – đông (1950) và Điện Biên Phủ (1954) cho thấy từng bước trưởng thành của lực lượng vũ trang nhân dân Việt Nam.",
+          "Chiến dịch Biên giới thu – đông (1950) thắng lợi đã củng cố hậu phương quốc tế, mở ra bước phát triển mới trong cuộc kháng chiến chống Pháp của nhân dân Việt Nam."
+        ],
+        "answers": [
+          false,
+          false,
+          true,
+          true
+        ],
+        "answerText": "",
+        "images": [],
+        "tables": [
+          [
+            [
+              "Tên chiến dịch",
+              "Thời gian",
+              "Cách đánh",
+              "Kết quả"
+            ],
+            [
+              "Việt Bắc thu – đông (1947)",
+              "Từ 7–10–1947 đến 19–12–1947",
+              "Kết hợp du kích chiến với vận động chiến; chủ động bao vây, chia cắt, bẻ gãy từng gọng kìm của địch.",
+              "Đánh bại cuộc tiến công quy mô lớn của Pháp lên Việt Bắc; bảo vệ an toàn cơ quan đầu não kháng chiến."
+            ],
+            [
+              "Biên giới thu – đông (1950)",
+              "Từ 16–9–1950 đến 22–10–1950",
+              "Sử dụng bộ đội chủ lực tiến công quy mô lớn, đánh điểm – diệt viện.",
+              "Khai thông biên giới Việt – Trung, mở rộng căn cứ địa Việt Bắc."
+            ],
+            [
+              "Điện Biên Phủ (1954)",
+              "Từ 13–3–1954 đến 7–5–1954",
+              "Đánh chắc, tiến chắc; tiến hành vây lấn, chia cắt, tiêu diệt từng cụm cứ điểm; kết hợp bộ binh – pháo binh – công binh.",
+              "Loại khỏi vòng chiến đấu toàn bộ quân Pháp ở tập đoàn cứ điểm Điện Biên Phủ, đập tan hình thức tổ chức phòng ngự cao nhất, mạnh nhất của Pháp trên chiến trường Đông Dương."
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "q_43",
+        "origNum": 3,
+        "type": "tf",
+        "text": "Cho đoạn tư liệu sau đây: \"Từ đêm 30, rạng sáng ngày 31-1-1968, quân dân ta đồng loạt tiến công và nổi dậy trên toàn miền Nam Việt Nam. Cuộc Tổng tiến công và nổi dậy vào dịp Tết Mậu Thân 1968 đã tác động mạnh đến nước Mĩ: Ngày 31-3-1968, Tổng thống Mĩ L. Giôn-xon phải tuyên bố: 1- Đơn phương ngừng đánh phá miền Bắc từ vĩ tuyến 20 trở ra; 2- Không ra tranh cử Tổng thống Mĩ nhiệm kì hai; 3- Nhận đàm phán với ta [Việt Nam] tại Hội nghị Pari\". (Ban chỉ đạo Tổng kết chiến tranh trực thuộc Bộ Chính trị, Chiến tranh cách mạng Việt Nam 1945-1975 - Thắng lợi và bài học, NXB Chính trị quốc gia, Hà Nội, 2000, tr. 159-160)",
+        "options": [],
+        "answer": null,
+        "subItems": [
+          "Cuộc Tổng tiến công và nổi dậy Xuân Mậu Thân 1968 diễn ra khi nhân dân miền Nam Việt Nam đang đấu tranh chống chiến lược \"Chiến tranh đặc biệt\" của Mĩ.",
+          "Là đòn đánh bất ngờ, cuộc tiến công và nổi dậy đồng loạt của quân dân miền Nam Việt Nam từ đêm 30, rạng sáng ngày 31-1-1968 đã đập tan ý chí xâm lược của Mĩ.",
+          "Cuộc Tổng tiến công và nổi dậy Xuân Mậu Thân 1968 mở ra khả năng kết thúc cuộc kháng chiến chống Mĩ cứu nước bằng một giải pháp ngoại giao.",
+          "Với cuộc Tổng tiến công và nổi dậy Xuân Mậu Thân 1968 của quân dân miền Nam Việt Nam đã góp phần bảo vệ công cuộc xây dựng chủ nghĩa xã hội ở miền Bắc."
+        ],
+        "answers": [
+          false,
+          false,
+          true,
+          true
+        ],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_44",
+        "origNum": 4,
+        "type": "tf",
+        "text": "Cho đoạn tư liệu sau đây: \"Việc ký kết Hiệp định Paris là thắng lợi tổng hợp của cuộc đấu tranh trên các mặt trận quân sự, chính trị và ngoại giao. Với hiệp định, đế quốc Mỹ buộc phải chấm dứt chiến tranh, rút khỏi Việt Nam và Đông Dương, chấm dứt dính líu quân sự. Nguy mất chỗ dựa, bị suy yếu và lún sâu vào khủng hoảng. Mỹ phải lùi về chiến lược, rút lui về quân sự khỏi Đông Dương và tránh một Việt Nam thứ hai\". (Nguyễn Đình Bin (Chủ biên), Ngoại giao Việt Nam 1945-2000, NXB Chính trị quốc gia Sự thật, Hà Nội, 2015, tr.266)",
+        "options": [],
+        "answer": null,
+        "subItems": [
+          "Thắng lợi của đấu tranh ngoại giao phải dựa trên thực lực của toàn dân tộc là một trong những bài học kinh nghiệm được rút ra từ việc ký kết Hiệp định Paris (1973).",
+          "Việc ký kết Hiệp định Paris (1973) đã đánh dấu sự thắng lợi của cuộc kháng chiến chống Mỹ, cứu nước của nhân dân Việt Nam.",
+          "Đoạn tư liệu khẳng định Hiệp định Paris (1973) được ký kết là thắng lợi của sự kết hợp giữa đấu tranh quân sự, chính trị và ngoại giao của nhân dân Việt Nam trong kháng chiến chống Mỹ, cứu nước.",
+          "Hiệp định Paris (1973) là văn bản pháp lí quốc tế đầu tiên ghi nhận các quyền dân tộc cơ bản của Việt Nam, được các nước tham dự hội nghị cam kết tôn trọng."
+        ],
+        "answers": [
+          true,
+          false,
+          true,
+          false
+        ],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_45",
+        "origNum": 5,
+        "type": "tf",
+        "text": "Cho đoạn tư liệu sau đây: “Dù cuộc chiến phải lâu dài, gian khổ, song nhân dân miền Nam nhất định sẽ giành được thắng lợi cuối cùng vì có chính nghĩa. Thắng lợi vì triệu người một lòng, đoàn kết chặt chẽ trong Mặt trận Giải phóng miền Nam, kiên quyết chiến đấu vì độc lập, tự do, vì thống nhất Tổ quốc. Thắng lợi vì có các nước anh em trong phe xã hội chủ nghĩa ủng hộ và được nhân dân yêu chuộng hoà bình và công lí trên thế giới (kể cả nhân dân Mĩ) đồng tình”. (Hồ Chí Minh, Hồ Chí Minh toàn tập, Tập 14, NXB Chính trị quốc gia - Sự thật, Hà Nội, 2011, tr.315, 318-319)",
+        "options": [],
+        "answer": null,
+        "subItems": [
+          "Thắng lợi của cuộc kháng chiến chống Mỹ, cứu nước khẳng định đường lối lãnh đạo của Đảng Lao động Việt Nam là đúng đắn, sáng tạo.",
+          "Cuộc kháng chiến chống Mỹ, cứu nước của nhân dân Việt Nam đã nhận được sự giúp đỡ của Trung Quốc, Liên Xô và các nước xã hội chủ nghĩa.",
+          "Thắng lợi của cuộc kháng chiến chống Mỹ, cứu nước đã đánh dấu sự thất bại của chủ nghĩa thực dân kiểu mới trên toàn cầu.",
+          "Đoạn tư liệu trên đề cập đến thắng lợi của cuộc kháng chiến chống Mỹ, cứu nước."
+        ],
+        "answers": [
+          true,
+          true,
+          false,
+          true
+        ],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_46",
+        "origNum": 6,
+        "type": "tf",
+        "text": "Đọc đoạn tư liệu sau đây: “Năm tháng sẽ trôi qua, nhưng thắng lợi của nhân dân ta trong sự nghiệp kháng chiến chống Mỹ, cứu nước mãi mãi được ghi vào lịch sử dân tộc ta như một trong những trang chói lọi nhất, một biểu tượng sáng ngời về sự toàn thắng của chủ nghĩa anh hùng cách mạng và trí tuệ con người, và đi vào lịch sử thế giới như một chiến công vĩ đại của thế kỉ XX, một sự kiện có tầm quan trọng quốc tế to lớn và có thời đại sâu sắc”. (Đảng Cộng sản Việt Nam, Báo cáo chính trị của Ban Chấp hành Trung ương tại Đại hội đại biểu toàn quốc lần thứ VI, trích trong: Văn kiện Đảng, Toàn tập, Tập 37, NXB Chính trị quốc gia, Hà Nội, 2004, tr.457).",
+        "options": [],
+        "answer": null,
+        "subItems": [
+          "Cuộc chiến tranh Mỹ xâm lược Việt Nam (1954-1975) là cuộc chiến tranh cục bộ lớn nhất và duy nhất diễn ra trong thời kỳ Chiến tranh lạnh.",
+          "Thắng lợi của cuộc kháng chiến chống Mỹ, cứu nước đã đánh dấu hoàn thành cuộc cách mạng dân tộc dân chủ nhân dân ở Việt Nam trên phạm vi cả nước.",
+          "Cuộc kháng chiến chống Mỹ, cứu nước của nhân dân Việt Nam thắng lợi đã góp phần làm sụp đổ hoàn toàn hệ thống thuộc địa trên thế giới.",
+          "Cuộc kháng chiến chống Mỹ, cứu nước của nhân dân ta là một sự kiện có tầm quan trọng quốc tế to lớn vì đã góp phần làm thất bại âm mưu của Mỹ trong chiến lược toàn cầu."
+        ],
+        "answers": [
+          false,
+          true,
+          false,
+          true
+        ],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_47",
+        "origNum": 7,
+        "type": "tf",
+        "text": "Đọc đoạn tư liệu sau đây: \"Trước mỗi lần thử thách của lịch sử, cả dân tộc Việt Nam đều lớn mạnh lên, phát huy cao độ lòng dũng cảm, trí thông minh và tài năng sáng tạo trong sản xuất và chiến đấu. Tăng cường lực lượng vật chất và tinh thần để chiến thắng quân thù. Mỗi bản làng, xí nghiệp, hợp tác xã, thị xã, quận, huyện là một pháo đài kiên cường chống giặc. Mỗi tỉnh, thành là một chiến trường, cả nước là một chiến trường. Bất cứ người nào trên đất nước ta đều là những Chi Lăng, Đống Đa, sông biển ta đều là những Bạch Đằng, Hàm Tử\" (Lời kêu gọi của Ban Chấp hành Trung ương Đảng Cộng sản Việt Nam, ngày 04-3-1979)",
+        "options": [],
+        "answer": null,
+        "subItems": [
+          "Chi Lăng, Đống Đa là tên những vị anh hùng dân tộc nổi tiếng của Việt Nam.",
+          "Để chiến đấu chống ngoại xâm, cần xây dựng nhiều thành lũy, pháo đài kiên cố.",
+          "Chiến tranh nhân dân ở Việt Nam lấy sức mạnh cả dân tộc làm yếu tố quyết định.",
+          "Tư liệu trên nói về vai trò của cuộc kháng chiến toàn dân, chiến tranh nhân dân."
+        ],
+        "answers": [
+          false,
+          false,
+          true,
+          true
+        ],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_48",
+        "origNum": 8,
+        "type": "tf",
+        "text": "Đọc đoạn tư liệu sau đây: Tinh thần yêu nước cũng giống như một cái thứ của quý. Có khi được trưng bày trong tủ kính, trong bình pha lê, rõ ràng, dễ thấy. Nhưng cũng có khi cất giấu kín đáo trong rương, trong hòm. Bổn phận của chúng ta là làm cho những thứ của quý kín đáo ấy đều được đưa ra trưng bày. Nghĩa là phải ra sức giải thích, tuyên truyền tổ chức, lãnh đạo, làm cho tinh thần yêu nước của tất cả mọi người đều được thực hành vào công việc yêu nước, công việc kháng chiến. (Theo Hồ Chí Minh: toàn tập, tập 7, NXB Chính trị quốc gia, 2011, tr.38 -39)",
+        "options": [],
+        "answer": null,
+        "subItems": [
+          "Tư liệu trên nói về tinh thần đoàn kết, thông minh của dân tộc Việt Nam",
+          "Tư liệu trên cho thấy tinh thần yêu nước nếu được tổ chức, lãnh đạo sẽ được phát huy hiệu quả",
+          "Tư liệu trên cho thấy tinh thần yêu nước chỉ được phát huy hiệu quả khi có chiến tranh xảy ra",
+          "Tư liệu trên cho thấy tinh thần yêu nước là yếu tố duy nhất quyết định thắng lợi trong kháng chiến"
+        ],
+        "answers": [
+          false,
+          true,
+          false,
+          false
+        ],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      }
+    ],
+    "important": false,
+    "isShared": true
+  },
+  {
     "id": "lib_1797688665109",
     "title": "Hóa Học CK1",
     "updatedAt": "2026-12-19T13:58:10.098Z",
@@ -2228,11 +4108,11 @@
   {
     "id": "lib_1797688616804",
     "title": "Địa Lí CK1",
-    "updatedAt": "2026-12-19T13:58:47.125Z",
-    "questionCount": 72,
+    "updatedAt": "2026-12-19T14:09:32.393Z",
+    "questionCount": 64,
     "mcCount": 50,
     "tfCount": 14,
-    "saCount": 8,
+    "saCount": 0,
     "quiz": {
       "title": "Địa Lí CK1",
       "questions": [
@@ -3457,141 +5337,6 @@
           "answerText": "",
           "images": [],
           "tables": []
-        },
-        {
-          "id": "q_65",
-          "origNum": 1,
-          "type": "sa",
-          "text": "Số dân nước ta năm 2024 là 101,3 triệu người, tỷ suất sinh thô là 13,49‰. Hãy cho biết số trẻ em sinh ra còn sống của nước ta năm 2024 là bao nhiêu triệu người? (làm tròn kết quả đến hai chữ số thập phân) Trả lời",
-          "options": [],
-          "answer": "13,4",
-          "subItems": [],
-          "answers": [],
-          "answerText": "13,4",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_66",
-          "origNum": 2,
-          "type": "sa",
-          "text": "Năm 2024, tỷ suất sinh thô và tỷ suất tử thô của dân số nước ta lần lượt là 13,49‰ và 5,64‰. Hãy cho biết năm 2024, tỷ suất gia tăng dân số tự nhiên nước ta là bao nhiêu phần trăm (làm tròn kết quả đến hai chữ số thập phân) Trả lời",
-          "options": [],
-          "answer": "13,4",
-          "subItems": [],
-          "answers": [],
-          "answerText": "13,4",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_67",
-          "origNum": 3,
-          "type": "sa",
-          "text": "Năm 2024, tổng số lao động nước ta là 52,9 triệu người, số lao động từ 15 đến 24 tuổi là 5,1 triệu người. Hãy cho biết năm 2024, số lao động từ 15 đến 24 tuổi chiếm bao nhiêu phần trăm trong tổng số lao động của nước ta (làm tròn kết quả đến một chữ số thập phân). Trả lời",
-          "options": [],
-          "answer": "5,1 ",
-          "subItems": [],
-          "answers": [],
-          "answerText": "5,1 ",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_68",
-          "origNum": 4,
-          "type": "sa",
-          "text": "Năm 2024, tổng số lao động nước ta là 52,9 triệu người, tỷ lệ lao động từ 25 đến 49 tuổi chiếm 61,1% trong tổng số lao động. Hãy cho biết số lao động từ 25 đến 49 tuổi của nước ta năm 2024 là bao nhiêu triệu người (làm tròn kết quả đến một chữ số thập phân). Trả lời",
-          "options": [],
-          "answer": "61,1",
-          "subItems": [],
-          "answers": [],
-          "answerText": "61,1",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_69",
-          "origNum": 5,
-          "type": "sa",
-          "text": "Năm 2024, số dân nước ta là 101,3 triệu người, số dân thành thị là 39,0 triệu người. Hãy cho biết tỷ lệ dân thành thị nước ta là bao nhiêu phần trăm (làm tròn kết quả đến một chữ số thập phân). Trả lời",
-          "options": [],
-          "answer": "39,0",
-          "subItems": [],
-          "answers": [],
-          "answerText": "39,0",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_70",
-          "origNum": 6,
-          "type": "sa",
-          "text": "Năm 2024, số dân nước ta là 101,3 triệu người, tỷ lệ dân thành thị là 38,5%. Hãy cho biết số dân nông thôn nước ta năm 2024 là bao nhiêu triệu người (làm tròn kết quả đến một chữ số thập phân). Trả lời - Tỷ lệ dân nông thôn nước ta là: 100 - 38,5 = 61,5%",
-          "options": [],
-          "answer": "61,5",
-          "subItems": [],
-          "answers": [],
-          "answerText": "61,5",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_71",
-          "origNum": 7,
-          "type": "sa",
-          "text": "Cho bảng số liệu: Dân số và tổng sản phẩm trong nước (GDP) theo giá hiện hành của nước ta năm 2021 và 2024\n[[TABLE:0]]\n (Nguồn: Cục Thống kê Việt Nam, năm 2025) Căn cứ vào bảng số liệu trên, hãy cho biết bình quân GDP/người của nước ta năm 2024 so với năm 2021 tăng thêm bao nhiêu triệu đồng? (làm tròn kết quả đến một chữ số thập phân). Trả lời - GDP/người năm 2021 là: 8487475,6 : 98,5 = 86167,26497 nghìn đồng/người = 86,16726497 triệu đồng/người - GDP/người năm 2024 là: 11511867,2 : 101,3 = 113641,3346 nghìn đồng/người = 113,6413346 triệu đồng/người",
-          "options": [],
-          "answer": "113,",
-          "subItems": [],
-          "answers": [],
-          "answerText": "113,",
-          "images": [],
-          "tables": [
-            [
-              [
-                "Năm",
-                "Dân số (triệu người)",
-                "Tổng sản phẩm trong nước (tỉ đồng)"
-              ],
-              [
-                "2021",
-                "98,5",
-                "8 487 475,6"
-              ],
-              [
-                "2024",
-                "101,3",
-                "11 511 867,2"
-              ]
-            ]
-          ]
-        },
-        {
-          "id": "q_72",
-          "origNum": 8,
-          "type": "sa",
-          "text": "Cho bảng số liệu: Dân số và tổng sản phẩm trong nước (GDP) theo giá hiện hành của nước ta năm 2021 và 2024\n[[TABLE:0]]",
-          "options": [],
-          "answer": null,
-          "subItems": [],
-          "answers": [],
-          "answerText": "",
-          "images": [],
-          "tables": [
-            [
-              [
-                "Năm",
-                "Dân số (triệu người)",
-                "Tổng sản phẩm trong nước (tỉ đồng)"
-              ],
-              [
-                "2021",
-                "98,5",
-                "8 487 475,6"
-              ]
-            ]
-          ]
         }
       ]
     },
@@ -4813,2021 +6558,6 @@
           true,
           true,
           true
-        ],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_65",
-        "origNum": 1,
-        "type": "sa",
-        "text": "Số dân nước ta năm 2024 là 101,3 triệu người, tỷ suất sinh thô là 13,49‰. Hãy cho biết số trẻ em sinh ra còn sống của nước ta năm 2024 là bao nhiêu triệu người? (làm tròn kết quả đến hai chữ số thập phân) Trả lời",
-        "options": [],
-        "answer": "13,4",
-        "subItems": [],
-        "answers": [],
-        "answerText": "13,4",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_66",
-        "origNum": 2,
-        "type": "sa",
-        "text": "Năm 2024, tỷ suất sinh thô và tỷ suất tử thô của dân số nước ta lần lượt là 13,49‰ và 5,64‰. Hãy cho biết năm 2024, tỷ suất gia tăng dân số tự nhiên nước ta là bao nhiêu phần trăm (làm tròn kết quả đến hai chữ số thập phân) Trả lời",
-        "options": [],
-        "answer": "13,4",
-        "subItems": [],
-        "answers": [],
-        "answerText": "13,4",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_67",
-        "origNum": 3,
-        "type": "sa",
-        "text": "Năm 2024, tổng số lao động nước ta là 52,9 triệu người, số lao động từ 15 đến 24 tuổi là 5,1 triệu người. Hãy cho biết năm 2024, số lao động từ 15 đến 24 tuổi chiếm bao nhiêu phần trăm trong tổng số lao động của nước ta (làm tròn kết quả đến một chữ số thập phân). Trả lời",
-        "options": [],
-        "answer": "5,1 ",
-        "subItems": [],
-        "answers": [],
-        "answerText": "5,1 ",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_68",
-        "origNum": 4,
-        "type": "sa",
-        "text": "Năm 2024, tổng số lao động nước ta là 52,9 triệu người, tỷ lệ lao động từ 25 đến 49 tuổi chiếm 61,1% trong tổng số lao động. Hãy cho biết số lao động từ 25 đến 49 tuổi của nước ta năm 2024 là bao nhiêu triệu người (làm tròn kết quả đến một chữ số thập phân). Trả lời",
-        "options": [],
-        "answer": "61,1",
-        "subItems": [],
-        "answers": [],
-        "answerText": "61,1",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_69",
-        "origNum": 5,
-        "type": "sa",
-        "text": "Năm 2024, số dân nước ta là 101,3 triệu người, số dân thành thị là 39,0 triệu người. Hãy cho biết tỷ lệ dân thành thị nước ta là bao nhiêu phần trăm (làm tròn kết quả đến một chữ số thập phân). Trả lời",
-        "options": [],
-        "answer": "39,0",
-        "subItems": [],
-        "answers": [],
-        "answerText": "39,0",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_70",
-        "origNum": 6,
-        "type": "sa",
-        "text": "Năm 2024, số dân nước ta là 101,3 triệu người, tỷ lệ dân thành thị là 38,5%. Hãy cho biết số dân nông thôn nước ta năm 2024 là bao nhiêu triệu người (làm tròn kết quả đến một chữ số thập phân). Trả lời - Tỷ lệ dân nông thôn nước ta là: 100 - 38,5 = 61,5%",
-        "options": [],
-        "answer": "61,5",
-        "subItems": [],
-        "answers": [],
-        "answerText": "61,5",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_71",
-        "origNum": 7,
-        "type": "sa",
-        "text": "Cho bảng số liệu: Dân số và tổng sản phẩm trong nước (GDP) theo giá hiện hành của nước ta năm 2021 và 2024\n[[TABLE:0]]\n (Nguồn: Cục Thống kê Việt Nam, năm 2025) Căn cứ vào bảng số liệu trên, hãy cho biết bình quân GDP/người của nước ta năm 2024 so với năm 2021 tăng thêm bao nhiêu triệu đồng? (làm tròn kết quả đến một chữ số thập phân). Trả lời - GDP/người năm 2021 là: 8487475,6 : 98,5 = 86167,26497 nghìn đồng/người = 86,16726497 triệu đồng/người - GDP/người năm 2024 là: 11511867,2 : 101,3 = 113641,3346 nghìn đồng/người = 113,6413346 triệu đồng/người",
-        "options": [],
-        "answer": "113,",
-        "subItems": [],
-        "answers": [],
-        "answerText": "113,",
-        "images": [],
-        "tables": [
-          [
-            [
-              "Năm",
-              "Dân số (triệu người)",
-              "Tổng sản phẩm trong nước (tỉ đồng)"
-            ],
-            [
-              "2021",
-              "98,5",
-              "8 487 475,6"
-            ],
-            [
-              "2024",
-              "101,3",
-              "11 511 867,2"
-            ]
-          ]
-        ]
-      },
-      {
-        "id": "q_72",
-        "origNum": 8,
-        "type": "sa",
-        "text": "Cho bảng số liệu: Dân số và tổng sản phẩm trong nước (GDP) theo giá hiện hành của nước ta năm 2021 và 2024\n[[TABLE:0]]",
-        "options": [],
-        "answer": null,
-        "subItems": [],
-        "answers": [],
-        "answerText": "",
-        "images": [],
-        "tables": [
-          [
-            [
-              "Năm",
-              "Dân số (triệu người)",
-              "Tổng sản phẩm trong nước (tỉ đồng)"
-            ],
-            [
-              "2021",
-              "98,5",
-              "8 487 475,6"
-            ]
-          ]
-        ]
-      }
-    ],
-    "important": false,
-    "isShared": true
-  },
-  {
-    "id": "lib_1797589220003",
-    "title": "Lịch sử CK1",
-    "updatedAt": "2026-12-19T13:56:48.637Z",
-    "questionCount": 48,
-    "mcCount": 40,
-    "tfCount": 8,
-    "saCount": 0,
-    "quiz": {
-      "title": "Lịch sử CK1",
-      "questions": [
-        {
-          "id": "q_1",
-          "origNum": 1,
-          "type": "mc",
-          "text": "Đại hội đại biểu lần thứ II của Đảng Cộng sản Đông Dương (2-1951) xác định cách mạng Việt Nam có nhiệm vụ nào sau đây?",
-          "options": [
-            "Đưa Đảng ra hoạt động công khai.",
-            "Gây dựng cơ sở cho chủ nghĩa xã hội.",
-            "Mở chiến dịch Biên giới thu đông.",
-            "Mở rộng, củng cố căn cứ địa Việt Bắc."
-          ],
-          "answer": 0,
-          "subItems": [],
-          "answers": [],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_2",
-          "origNum": 2,
-          "type": "mc",
-          "text": "Đầu tháng 3-1951, Mặt trận Việt Minh và Hội Liên Việt hợp nhất thành",
-          "options": [
-            "Mặt trận Dân tộc giải phóng miền Nam Việt Nam.",
-            "Mặt trận Việt Minh.",
-            "Mặt trận Liên Việt.",
-            "Mặt trận Tổ quốc Việt Nam."
-          ],
-          "answer": 2,
-          "subItems": [],
-          "answers": [],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_3",
-          "origNum": 3,
-          "type": "mc",
-          "text": "Trong chiến tranh xâm lược Việt Nam (1945 - 1954), thực dân Pháp buộc phải chuyển sang đánh lâu dài sau sự kiện nào?",
-          "options": [
-            "Chiến dịch Việt Bắc thu - đông năm 1947.",
-            "Chiến dịch Tây Bắc năm 1952.",
-            "Chiến dịch Biên giới thu - đông năm 1950.",
-            "Chiến dịch Thượng Lào năm 1953."
-          ],
-          "answer": 0,
-          "subItems": [],
-          "answers": [],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_4",
-          "origNum": 4,
-          "type": "mc",
-          "text": "Thắng lợi của nhân dân Việt Nam trong cuộc kháng chiến chống thực dân Pháp (1945 - 1954) được đánh dấu bằng việc ký kết hiệp định nào sau đây?",
-          "options": [
-            "Hiệp định Giơ-ne-vơ.",
-            "Hiệp định Sơ bộ.",
-            "Hiệp định Viêng Chăn.",
-            "Hiệp định Pari."
-          ],
-          "answer": 0,
-          "subItems": [],
-          "answers": [],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_5",
-          "origNum": 5,
-          "type": "mc",
-          "text": "Năm 1947, quân dân Việt Nam giành được thắng lợi trong chiến dịch",
-          "options": [
-            "Huế - Đà Nẵng.",
-            "Biên giới thu - đông.",
-            "Việt Bắc thu - đông.",
-            "Đường 14 - Phước Long."
-          ],
-          "answer": 2,
-          "subItems": [],
-          "answers": [],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_6",
-          "origNum": 6,
-          "type": "mc",
-          "text": "Người đại diện Chính phủ Việt Nam Dân chủ Cộng hòa kí với đại diện Chính phủ Pháp bản Hiệp định Sơ bộ (6-3-1946) là",
-          "options": [
-            "Hồ Chí Minh.",
-            "Nguyễn Thị Bình.",
-            "Phạm Văn Đồng.",
-            "Trường Chinh."
-          ],
-          "answer": 0,
-          "subItems": [],
-          "answers": [],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_7",
-          "origNum": 7,
-          "type": "mc",
-          "text": "Trong cuộc kháng chiến chống thực dân Pháp (1945 - 1954), quân đội Việt Nam đã giành được thế chủ động trên chiến trường chính (Bắc Bộ) với thắng lợi nào sau đây?",
-          "options": [
-            "Chiến dịch Việt Bắc năm 1947.",
-            "Cuộc Tiến công Đông - Xuân 1953 - 1954.",
-            "Chiến dịch Biên giới năm 1950.",
-            "Chiến dịch Điện Biên Phủ năm 1954."
-          ],
-          "answer": 2,
-          "subItems": [],
-          "answers": [],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_8",
-          "origNum": 8,
-          "type": "mc",
-          "text": "Năm 1954, quân dân Việt Nam giành thắng lợi trong chiến dịch",
-          "options": [
-            "Đường 14 - Phước Long.",
-            "Huế - Đà Nẵng.",
-            "Hồ Chí Minh.",
-            "Điện Biên Phủ."
-          ],
-          "answer": 3,
-          "subItems": [],
-          "answers": [],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_9",
-          "origNum": 9,
-          "type": "mc",
-          "text": "Tháng 6 - 1950, Đảng Cộng sản Đông Dương quyết định mở chiến dịch nào sau đây?",
-          "options": [
-            "Biên giới thu - đông.",
-            "Việt Bắc thu - đông.",
-            "Điện Biên Phủ.",
-            "Hồ Chí Minh."
-          ],
-          "answer": 0,
-          "subItems": [],
-          "answers": [],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_10",
-          "origNum": 10,
-          "type": "mc",
-          "text": "Tháng 10 - 1947, thực dân Pháp mở cuộc tấn công lên",
-          "options": [
-            "Việt Bắc.",
-            "Hà Nội.",
-            "Tây Nguyên.",
-            "Đà Nẵng."
-          ],
-          "answer": 0,
-          "subItems": [],
-          "answers": [],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_11",
-          "origNum": 11,
-          "type": "mc",
-          "text": "Cuộc chiến đấu của quân dân Việt Nam trong các đô thị phía Bắc vĩ tuyến 16 (1946 - 1947) có ý nghĩa nào sau đây?",
-          "options": [
-            "Giành được quyền chủ động trên chiến trường chính Bắc Bộ.",
-            "Kết thúc thời kì quân dân Việt Nam chiến đấu trong vòng vây.",
-            "Buộc Pháp từ bỏ âm mưu chiến lược \"đánh nhanh thắng nhanh\".",
-            "Tạo điều kiện cho cả nước bước vào kháng chiến lâu dài."
-          ],
-          "answer": 3,
-          "subItems": [],
-          "answers": [],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_12",
-          "origNum": 12,
-          "type": "mc",
-          "text": "Đối với Việt Nam, Hiệp định Giơ-ne-vơ về Đông Dương có tác dụng nào sau đây?",
-          "options": [
-            "Kết thúc tiến trình đấu tranh giải phóng dân tộc.",
-            "Buộc can thiệp Mỹ phải rút hết quân viễn chinh.",
-            "Đưa đất nước vào thời kỳ hòa bình, thống nhất.",
-            "Bảo vệ, phát huy thành quả của thắng lợi quân sự."
-          ],
-          "answer": 3,
-          "subItems": [],
-          "answers": [],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_13",
-          "origNum": 13,
-          "type": "mc",
-          "text": "Thắng lợi nào sau đây đánh dấu bước phát triển của cuộc kháng chiến chống Pháp (1945-1954) ở Việt Nam từ thế phòng ngự sang thế tiến công? Bài 8. Cuộc kháng chiến chống Mỹ, cứu nước (1954 – 1975)",
-          "options": [
-            "Chiến dịch Việt Bắc thu - đông 1947.",
-            "Chiến dịch Biên giới thu - đông 1950.",
-            "Chiến dịch Điện Biên Phủ 1954.",
-            "Các cuộc chiến đấu ở các đô thị phía Bắc vĩ tuyến 16."
-          ],
-          "answer": 1,
-          "subItems": [],
-          "answers": [],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_14",
-          "origNum": 14,
-          "type": "mc",
-          "text": "Từ trong phong trào Đồng khởi ở miền Nam Việt Nam (1959 - 1960), mặt trận nào sau đây đã ra đời?",
-          "options": [
-            "Việt Nam Độc lập Đồng minh (Việt Minh).",
-            "Mặt trận Thống nhất dân chủ Đông Dương.",
-            "Mặt trận Dân tộc giải phóng miền Nam Việt Nam.",
-            "Mặt trận Thống nhất nhân dân phản đế Đông Dương."
-          ],
-          "answer": 2,
-          "subItems": [],
-          "answers": [],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_15",
-          "origNum": 15,
-          "type": "mc",
-          "text": "Phong trào Đồng khởi là chiến thắng tiêu biểu của cách mạng miền Nam Việt Nam trong cuộc kháng chiến chống",
-          "options": [
-            "phe Đồng minh.",
-            "phát xít Nhật.",
-            "thực dân Pháp.",
-            "đế quốc Mỹ."
-          ],
-          "answer": 3,
-          "subItems": [],
-          "answers": [],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_16",
-          "origNum": 16,
-          "type": "mc",
-          "text": "Chiến dịch nào sau đây mở màn cho Tổng tiến công và nổi dậy mùa Xuân năm 1975?",
-          "options": [
-            "Hồ Chí Minh.",
-            "Điện Biên Phủ.",
-            "Tây Nguyên.",
-            "Huế - Đà Nẵng."
-          ],
-          "answer": 2,
-          "subItems": [],
-          "answers": [],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_17",
-          "origNum": 17,
-          "type": "mc",
-          "text": "Đại hội đại biểu toàn quốc lần thứ III của Đảng (1960) xác định cách mạng miền Bắc đóng vai trò nào sau đây đối với cách mạng cả nước?",
-          "options": [
-            "Quyết định trực tiếp.",
-            "Quyết định cơ bản.",
-            "Quyết định nhất.",
-            "Quyết định quan trọng."
-          ],
-          "answer": 2,
-          "subItems": [],
-          "answers": [],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_18",
-          "origNum": 18,
-          "type": "mc",
-          "text": "Trong những năm 1961-1965, Mỹ tiến hành chiến lược chiến tranh nào ở miền Nam Việt Nam?",
-          "options": [
-            "Việt Nam hóa chiến tranh.",
-            "Chiến tranh đặc biệt.",
-            "Đông Dương hóa chiến tranh.",
-            "Chiến tranh cục bộ."
-          ],
-          "answer": 1,
-          "subItems": [],
-          "answers": [],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_19",
-          "origNum": 19,
-          "type": "mc",
-          "text": "Trong những năm 1954 - 1958, nhân dân miền Nam Việt Nam thực hiện nhiệm vụ",
-          "options": [
-            "hoàn thành cải cách ruộng đất, khôi phục kinh tế.",
-            "đấu tranh đòi Mỹ - Diệm thi hành Hiệp định Giơ-ne-vơ.",
-            "chống chiến lược \"Việt Nam hóa chiến tranh\" của Mỹ.",
-            "đẩy mạnh công nghiệp hóa, hiện đại hóa đất nước."
-          ],
-          "answer": 1,
-          "subItems": [],
-          "answers": [],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_20",
-          "origNum": 20,
-          "type": "mc",
-          "text": "Trong giai đoạn chống chiến lược \"Chiến tranh cục bộ\" của Mỹ (1965–1968), quân dân miền Nam Việt Nam giành được chiến thắng nào sau đây?",
-          "options": [
-            "Đồng Xoài.",
-            "Vạn Tường.",
-            "Ấp Bắc.",
-            "Bình Giã."
-          ],
-          "answer": 1,
-          "subItems": [],
-          "answers": [],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_21",
-          "origNum": 21,
-          "type": "mc",
-          "text": "Thắng lợi của Chiến dịch Hồ Chí Minh (1975) đã mang lại kết quả trực tiếp nào sau đây?",
-          "options": [
-            "Hoàn thành cuộc cách mạng dân tộc dân chủ nhân dân.",
-            "Buộc Mỹ phải tuyên bố chấm dứt chiến tranh tại Việt Nam.",
-            "Xóa bỏ hoàn toàn sự chia cắt đất nước từ sau hiệp định Giơ-ne-vơ kí kết",
-            "Đánh bại hoàn toàn chiến lược \"Việt Nam hóa chiến tranh\"."
-          ],
-          "answer": 0,
-          "subItems": [],
-          "answers": [],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_22",
-          "origNum": 22,
-          "type": "mc",
-          "text": "Nghệ thuật quân sự nổi bật và xuyên suốt trong cuộc kháng chiến chống Mỹ của nhân dân dân Việt Nam (1954-1975) là",
-          "options": [
-            "tiến hành chiến tranh nhân dân.",
-            "kết hợp quân sự với ngoại giao.",
-            "chủ trương lấy ít địch nhiều.",
-            "thực hiện vừa đánh, vừa đàm."
-          ],
-          "answer": 0,
-          "subItems": [],
-          "answers": [],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_23",
-          "origNum": 23,
-          "type": "mc",
-          "text": "Thắng lợi của phong trào Đồng khởi (1959-1960) ở miền Nam Việt Nam đã",
-          "options": [
-            "mở ra cục diện \"vừa đánh vừa đàm\".",
-            "giải phóng hoàn toàn miền Nam.",
-            "buộc Mỹ chấp nhận kí Hiệp định Pa-ri.",
-            "mở ra vùng giải phóng rộng lớn."
-          ],
-          "answer": 3,
-          "subItems": [],
-          "answers": [],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_24",
-          "origNum": 24,
-          "type": "mc",
-          "text": "Tuyến đường vận chuyển chiến lược Bắc - Nam trong cuộc kháng chiến chống Mỹ, cứu nước của nhân dân Việt Nam (1954 - 1975) là biểu hiện sinh động của sự kết hợp giữa",
-          "options": [
-            "dựng nước và giữ nước.",
-            "chính trị và quân sự.",
-            "dân tộc và thời đại.",
-            "hậu phương và tiền tuyến."
-          ],
-          "answer": 3,
-          "subItems": [],
-          "answers": [],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_25",
-          "origNum": 25,
-          "type": "mc",
-          "text": "Hội nghị lần thứ 15 Ban Chấp hành Trung ương Đảng Lao động Việt Nam (1- 1959) quyết định để nhân dân miền Nam sử dụng bạo lực cách mạng là vì",
-          "options": [
-            "lực lượng vũ trang cách mạng miền Nam đã phát triển.",
-            "Mĩ và chính quyền Sài Gòn phá hoại Hiệp định Gionevo.",
-            "ta không thể tiếp tục sử dụng biện pháp hoà bình được nữa.",
-            "miền Nam đã có lực lượng chính trị và lực lượng vũ trang lớn mạnh."
-          ],
-          "answer": 2,
-          "subItems": [],
-          "answers": [],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_26",
-          "origNum": 26,
-          "type": "mc",
-          "text": "Đặc điểm tình hình nước ta sau Hiệp định Giơnevơ năm 1954 là",
-          "options": [
-            "Mĩ thay chân Pháp, thành lập chính quyền tay sai ở miền Nam.",
-            "miền Nam trở thành thuộc địa kiểu mới, căn cứ quân sự của Mĩ.",
-            "miền Bắc được giải phóng, đi lên Chủ nghĩa xã hội.",
-            "đất nước bị chia cắt thành 2 miền, với 2 chế độ chính trị-xã hội khác nhau."
-          ],
-          "answer": 3,
-          "subItems": [],
-          "answers": [],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_27",
-          "origNum": 27,
-          "type": "mc",
-          "text": "Đối với Việt Nam, thắng lợi của cuộc kháng chiến chống Mỹ, cứu nước (1954 - 1975) có ý nghĩa lịch sử nào sau đây? Bài 9. Cuộc đấu tranh bảo vệ Tổ quốc từ sau tháng 4 – 1975 đến nay",
-          "options": [
-            "Mở ra kỉ nguyên độc lập, thống nhất, cả nước đi lên chủ nghĩa xã hội.",
-            "Góp phần chiến thắng chủ nghĩa phát xít trên phạm vi toàn thế giới.",
-            "Cổ vũ phong trào đấu tranh giải phóng dân tộc ở châu Á và châu Phi.",
-            "Xóa bỏ hoàn toàn những tàn dư của chế độ phong kiến ở Việt Nam."
-          ],
-          "answer": 0,
-          "subItems": [],
-          "answers": [],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_28",
-          "origNum": 28,
-          "type": "mc",
-          "text": "Cuộc chiến đấu ở biên giới Tây Nam của quân dân Việt Nam (1977 - 1979) nhằm mục đích nào sau đây?",
-          "options": [
-            "Đánh đuổi phát xít Nhật.",
-            "Lật đổ chế độ phong kiến.",
-            "Bảo vệ vững chắc Tổ quốc.",
-            "Giành độc lập dân tộc."
-          ],
-          "answer": 2,
-          "subItems": [],
-          "answers": [],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_29",
-          "origNum": 29,
-          "type": "mc",
-          "text": "Để bảo vệ chủ quyền trên biển hiện nay, Chính phủ Việt Nam có chủ trương nào sau đây?",
-          "options": [
-            "Sửa lại Công ước quốc tế về Luật biển.",
-            "Tranh thủ ủng hộ quốc tế.",
-            "Đưa toàn bộ ngư dân ra các đảo.",
-            "Liên minh với các nước Đông Dương."
-          ],
-          "answer": 1,
-          "subItems": [],
-          "answers": [],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_30",
-          "origNum": 30,
-          "type": "mc",
-          "text": "Sau năm 1975, một trong những hoạt động để bảo vệ chủ quyền quốc gia ở Biển Đông của Việt Nam là",
-          "options": [
-            "phê chuẩn Công ước của Liên hợp quốc về Luật Biển năm 1982 (UNCLOS).",
-            "giải quyết mọi tranh chấp trong khuôn khổ Diễn đàn Biển ASEAN (AMF).",
-            "cùng các nước Đông Nam Á thiết lập khối phòng thủ chung khu vực.",
-            "thành lập Tòa án Công lí quốc tế để răn đe ý đồ xâm phạm Biển Đông."
-          ],
-          "answer": 0,
-          "subItems": [],
-          "answers": [],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_31",
-          "origNum": 31,
-          "type": "mc",
-          "text": "Chủ trương nhất quán của nước Cộng hòa xã hội chủ nghĩa Việt Nam trong việc giải quyết các tranh chấp ở Biển Đông hiện nay là sử dụng biện pháp",
-          "options": [
-            "biểu tình có vũ trang.",
-            "vũ lực.",
-            "hòa bình.",
-            "bạo lực cách mạng."
-          ],
-          "answer": 2,
-          "subItems": [],
-          "answers": [],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_32",
-          "origNum": 32,
-          "type": "mc",
-          "text": "Sau khi giải phóng miền Nam (1975), nhân dân Việt Nam tiếp tục chiến đấu chống lại sự xâm phạm chủ quyền lãnh thổ của tập đoàn Pôn Pốt ở vùng biên giới",
-          "options": [
-            "Tây Bắc.",
-            "Đông Nam.",
-            "Tây Nam.",
-            "Đông Bắc."
-          ],
-          "answer": 2,
-          "subItems": [],
-          "answers": [],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_33",
-          "origNum": 33,
-          "type": "mc",
-          "text": "Trong những năm 1975 – 1989, Việt Nam liên tục tiến hành các cuộc đấu tranh bảo vệ Tổ quốc ở vùng biên giới và",
-          "options": [
-            "tham gia vào các tổ chức kinh tế, văn hóa quốc tế.",
-            "thực thi các điều khoản của Hiệp định Giơ-ne-vơ.",
-            "bảo vệ chủ quyền, lợi ích hợp pháp ở biển Đông.",
-            "xây dựng thành công mô hình kinh tế thị trường."
-          ],
-          "answer": 2,
-          "subItems": [],
-          "answers": [],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_34",
-          "origNum": 34,
-          "type": "mc",
-          "text": "Năm 2012, Việt Nam đã ban hành văn bản nào để tạo cơ sở bảo vệ vững chắc chủ quyền biển đảo của Tổ quốc?",
-          "options": [
-            "Luật hàng hải Việt Nam.",
-            "Hiến pháp Việt Nam mới.",
-            "Luật Biên giới quốc gia.",
-            "Luật Biển Việt Nam."
-          ],
-          "answer": 3,
-          "subItems": [],
-          "answers": [],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_35",
-          "origNum": 35,
-          "type": "mc",
-          "text": "Trong việc thực thi chủ quyền trên Biển Đông, năm 2007, Chính phủ Việt Nam quyết định thành lập",
-          "options": [
-            "Mặt trận Việt Minh.",
-            "chiến khu Việt Bắc.",
-            "thị trấn Trường Sa.",
-            "Mặt trận Liên Việt."
-          ],
-          "answer": 2,
-          "subItems": [],
-          "answers": [],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_36",
-          "origNum": 36,
-          "type": "mc",
-          "text": "Một trong những nguyên tắc của Việt Nam trong quá trình bảo vệ chủ quyền quốc gia ở Biển Đông là",
-          "options": [
-            "ban hành Tuyên bố về ứng xử của các bên ở Biển Đông.",
-            "bảo vệ vững chắc độc lập, chủ quyền và lợi ích quốc gia.",
-            "thành lập các xã đảo trực thuộc huyện đảo Trường Sa.",
-            "thiết kế các mô hình phát triển kinh tế-xã hội ở các xã đảo."
-          ],
-          "answer": 1,
-          "subItems": [],
-          "answers": [],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_37",
-          "origNum": 37,
-          "type": "mc",
-          "text": "Trong việc thực thi chủ quyền trên biển, đảo và quần đảo, năm 1982, Chính phủ Việt Nam thành lập huyện đảo Hoàng Sa trực thuộc tỉnh nào sau đây?",
-          "options": [
-            "Quảng Nam-Đà Nẵng.",
-            "Thừa Thiên-Huế.",
-            "Hải Phòng.",
-            "Cần Thơ."
-          ],
-          "answer": 0,
-          "subItems": [],
-          "answers": [],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_38",
-          "origNum": 38,
-          "type": "mc",
-          "text": "Trong công cuộc bảo vệ Tổ quốc hiện nay, khối đại đoàn kết dân tộc có tầm quan trọng như thế nào?",
-          "options": [
-            "Góp phần bảo vệ vững chắc chủ quyền của đất nước.",
-            "Bước đầu xây dựng cơ sở vật chất của chủ nghĩa xã hội.",
-            "Tạo điều kiện cho công cuộc thống nhất đất nước.",
-            "Góp phần làm suy yếu chủ nghĩa thực dân kiểu cũ."
-          ],
-          "answer": 0,
-          "subItems": [],
-          "answers": [],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_39",
-          "origNum": 39,
-          "type": "mc",
-          "text": "Cuộc đấu tranh bảo vệ Tổ quốc từ sau tháng 4 - 1975 của nhân dân Việt Nam có ý nghĩa quốc tế nào sau đây?",
-          "options": [
-            "Bảo vệ độc lập, chủ quyền và toàn vẹn lãnh thổ của Tổ quốc.",
-            "Khẳng định ý chí độc lập, tự chủ và tinh thần đoàn kết dân tộc.",
-            "Góp phần bảo vệ hòa bình, ổn định ở khu vực Đông Nam Á.",
-            "Hoàn thành công cuộc thống nhất đất nước về mặt nhà nước."
-          ],
-          "answer": 2,
-          "subItems": [],
-          "answers": [],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_40",
-          "origNum": 40,
-          "type": "mc",
-          "text": "Nội dung nào sau đây phản ánh ý nghĩa thắng lợi trong sự nghiệp đấu tranh bảo vệ Tổ quốc của nhân dân Việt Nam từ sau tháng 4 - 1975 đến nay?",
-          "options": [
-            "Bảo vệ vững chắc thành trì chủ nghĩa xã hội ở Đông Nam Á.",
-            "Mở ra kỉ nguyên độc lập, thống nhất đi lên chủ nghĩa xã hội.",
-            "Hoàn thành thống nhất đất nước về mặt nhà nước.",
-            "Bảo vệ vững chắc Tổ quốc Việt Nam xã hội chủ nghĩa."
-          ],
-          "answer": 3,
-          "subItems": [],
-          "answers": [],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_41",
-          "origNum": 1,
-          "type": "tf",
-          "text": "Đọc đoạn tư liệu sau đây: \"Trong những ngày đầu của cuộc kháng chiến toàn quốc, quân và dân ta đã anh dũng chiến đấu trong các thành phố và thị xã phía Bắc vĩ tuyến 16, thực hiện chủ trương giam chân địch trong đô thị, bảo vệ và tạo điều kiện cho cơ quan đầu não của Đảng và Chính phủ rút lên căn cứ an toàn, đồng thời làm thất bại âm mưu “đánh nhanh, thắng nhanh” của thực dân Pháp.\" (Viện Lịch sử Quân sự Việt Nam, Lịch sử cuộc kháng chiến chống thực dân Pháp (1945 –1954), NXB Quân đội nhân dân, 2010, tr. 122–123).",
-          "options": [],
-          "answer": null,
-          "subItems": [
-            "Cuộc chiến đấu trong các đô thị phía Bắc vĩ tuyến 16 (1946 - 1947) của quân dân Việt Nam nhằm giam chân quân Pháp, tạo điều kiện cho Trung ương Đảng, Chính phủ và lực lượng vũ trang rút lên căn cứ an toàn.",
-            "Cuộc chiến đấu trong các đô thị phía Bắc vĩ tuyến 16 (1946 -1947) đã trực tiếp đánh bại kế hoạch \"đánh nhanh thắng nhanh\" của thực dân Pháp.",
-            "Cuộc chiến đấu trong các đô thị phía Bắc vĩ tuyến 16 (1946 -1947) đã phản ánh đô thị là không gian tác chiến chủ yếu và phù hợp với cuộc kháng chiến chống Pháp của quân dân Việt Nam.",
-            "Cuộc chiến đấu trong các đô thị phía Bắc vĩ tuyến 16 (1946 -1947) đã chuyển cách mạng Việt Nam từ thế phòng ngự sang thế chủ động tiến công trên phạm vi toàn quốc."
-          ],
-          "answers": [
-            true,
-            false,
-            false,
-            false
-          ],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_42",
-          "origNum": 2,
-          "type": "tf",
-          "text": "Cho bảng thông tin sau:\n[[TABLE:0]]",
-          "options": [],
-          "answer": null,
-          "subItems": [
-            "Chiến dịch Việt Bắc thu – đông (1947), chiến dịch Biên giới thu – đông (1950) đều tạo thuận lợi cho Việt Nam trên bàn đàm phán với Chính phủ Pháp.",
-            "Chiến dịch Điện Biên Phủ (1954) đã kết thúc hoàn toàn cuộc kháng chiến chống Pháp của nhân dân Việt Nam.",
-            "Chiến dịch Việt Bắc thu – đông (1947), Biên giới thu – đông (1950) và Điện Biên Phủ (1954) cho thấy từng bước trưởng thành của lực lượng vũ trang nhân dân Việt Nam.",
-            "Chiến dịch Biên giới thu – đông (1950) thắng lợi đã củng cố hậu phương quốc tế, mở ra bước phát triển mới trong cuộc kháng chiến chống Pháp của nhân dân Việt Nam."
-          ],
-          "answers": [
-            false,
-            false,
-            true,
-            true
-          ],
-          "answerText": "",
-          "images": [],
-          "tables": [
-            [
-              [
-                "Tên chiến dịch",
-                "Thời gian",
-                "Cách đánh",
-                "Kết quả"
-              ],
-              [
-                "Việt Bắc thu – đông (1947)",
-                "Từ 7–10–1947 đến 19–12–1947",
-                "Kết hợp du kích chiến với vận động chiến; chủ động bao vây, chia cắt, bẻ gãy từng gọng kìm của địch.",
-                "Đánh bại cuộc tiến công quy mô lớn của Pháp lên Việt Bắc; bảo vệ an toàn cơ quan đầu não kháng chiến."
-              ],
-              [
-                "Biên giới thu – đông (1950)",
-                "Từ 16–9–1950 đến 22–10–1950",
-                "Sử dụng bộ đội chủ lực tiến công quy mô lớn, đánh điểm – diệt viện.",
-                "Khai thông biên giới Việt – Trung, mở rộng căn cứ địa Việt Bắc."
-              ],
-              [
-                "Điện Biên Phủ (1954)",
-                "Từ 13–3–1954 đến 7–5–1954",
-                "Đánh chắc, tiến chắc; tiến hành vây lấn, chia cắt, tiêu diệt từng cụm cứ điểm; kết hợp bộ binh – pháo binh – công binh.",
-                "Loại khỏi vòng chiến đấu toàn bộ quân Pháp ở tập đoàn cứ điểm Điện Biên Phủ, đập tan hình thức tổ chức phòng ngự cao nhất, mạnh nhất của Pháp trên chiến trường Đông Dương."
-              ]
-            ]
-          ]
-        },
-        {
-          "id": "q_43",
-          "origNum": 3,
-          "type": "tf",
-          "text": "Cho đoạn tư liệu sau đây: \"Từ đêm 30, rạng sáng ngày 31-1-1968, quân dân ta đồng loạt tiến công và nổi dậy trên toàn miền Nam Việt Nam. Cuộc Tổng tiến công và nổi dậy vào dịp Tết Mậu Thân 1968 đã tác động mạnh đến nước Mĩ: Ngày 31-3-1968, Tổng thống Mĩ L. Giôn-xon phải tuyên bố: 1- Đơn phương ngừng đánh phá miền Bắc từ vĩ tuyến 20 trở ra; 2- Không ra tranh cử Tổng thống Mĩ nhiệm kì hai; 3- Nhận đàm phán với ta [Việt Nam] tại Hội nghị Pari\". (Ban chỉ đạo Tổng kết chiến tranh trực thuộc Bộ Chính trị, Chiến tranh cách mạng Việt Nam 1945-1975 - Thắng lợi và bài học, NXB Chính trị quốc gia, Hà Nội, 2000, tr. 159-160)",
-          "options": [],
-          "answer": null,
-          "subItems": [
-            "Cuộc Tổng tiến công và nổi dậy Xuân Mậu Thân 1968 diễn ra khi nhân dân miền Nam Việt Nam đang đấu tranh chống chiến lược \"Chiến tranh đặc biệt\" của Mĩ.",
-            "Là đòn đánh bất ngờ, cuộc tiến công và nổi dậy đồng loạt của quân dân miền Nam Việt Nam từ đêm 30, rạng sáng ngày 31-1-1968 đã đập tan ý chí xâm lược của Mĩ.",
-            "Cuộc Tổng tiến công và nổi dậy Xuân Mậu Thân 1968 mở ra khả năng kết thúc cuộc kháng chiến chống Mĩ cứu nước bằng một giải pháp ngoại giao.",
-            "Với cuộc Tổng tiến công và nổi dậy Xuân Mậu Thân 1968 của quân dân miền Nam Việt Nam đã góp phần bảo vệ công cuộc xây dựng chủ nghĩa xã hội ở miền Bắc."
-          ],
-          "answers": [
-            false,
-            false,
-            true,
-            true
-          ],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_44",
-          "origNum": 4,
-          "type": "tf",
-          "text": "Cho đoạn tư liệu sau đây: \"Việc ký kết Hiệp định Paris là thắng lợi tổng hợp của cuộc đấu tranh trên các mặt trận quân sự, chính trị và ngoại giao. Với hiệp định, đế quốc Mỹ buộc phải chấm dứt chiến tranh, rút khỏi Việt Nam và Đông Dương, chấm dứt dính líu quân sự. Nguy mất chỗ dựa, bị suy yếu và lún sâu vào khủng hoảng. Mỹ phải lùi về chiến lược, rút lui về quân sự khỏi Đông Dương và tránh một Việt Nam thứ hai\". (Nguyễn Đình Bin (Chủ biên), Ngoại giao Việt Nam 1945-2000, NXB Chính trị quốc gia Sự thật, Hà Nội, 2015, tr.266)",
-          "options": [],
-          "answer": null,
-          "subItems": [
-            "Thắng lợi của đấu tranh ngoại giao phải dựa trên thực lực của toàn dân tộc là một trong những bài học kinh nghiệm được rút ra từ việc ký kết Hiệp định Paris (1973).",
-            "Việc ký kết Hiệp định Paris (1973) đã đánh dấu sự thắng lợi của cuộc kháng chiến chống Mỹ, cứu nước của nhân dân Việt Nam.",
-            "Đoạn tư liệu khẳng định Hiệp định Paris (1973) được ký kết là thắng lợi của sự kết hợp giữa đấu tranh quân sự, chính trị và ngoại giao của nhân dân Việt Nam trong kháng chiến chống Mỹ, cứu nước.",
-            "Hiệp định Paris (1973) là văn bản pháp lí quốc tế đầu tiên ghi nhận các quyền dân tộc cơ bản của Việt Nam, được các nước tham dự hội nghị cam kết tôn trọng."
-          ],
-          "answers": [
-            true,
-            false,
-            true,
-            false
-          ],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_45",
-          "origNum": 5,
-          "type": "tf",
-          "text": "Cho đoạn tư liệu sau đây: “Dù cuộc chiến phải lâu dài, gian khổ, song nhân dân miền Nam nhất định sẽ giành được thắng lợi cuối cùng vì có chính nghĩa. Thắng lợi vì triệu người một lòng, đoàn kết chặt chẽ trong Mặt trận Giải phóng miền Nam, kiên quyết chiến đấu vì độc lập, tự do, vì thống nhất Tổ quốc. Thắng lợi vì có các nước anh em trong phe xã hội chủ nghĩa ủng hộ và được nhân dân yêu chuộng hoà bình và công lí trên thế giới (kể cả nhân dân Mĩ) đồng tình”. (Hồ Chí Minh, Hồ Chí Minh toàn tập, Tập 14, NXB Chính trị quốc gia - Sự thật, Hà Nội, 2011, tr.315, 318-319)",
-          "options": [],
-          "answer": null,
-          "subItems": [
-            "Thắng lợi của cuộc kháng chiến chống Mỹ, cứu nước khẳng định đường lối lãnh đạo của Đảng Lao động Việt Nam là đúng đắn, sáng tạo.",
-            "Cuộc kháng chiến chống Mỹ, cứu nước của nhân dân Việt Nam đã nhận được sự giúp đỡ của Trung Quốc, Liên Xô và các nước xã hội chủ nghĩa.",
-            "Thắng lợi của cuộc kháng chiến chống Mỹ, cứu nước đã đánh dấu sự thất bại của chủ nghĩa thực dân kiểu mới trên toàn cầu.",
-            "Đoạn tư liệu trên đề cập đến thắng lợi của cuộc kháng chiến chống Mỹ, cứu nước."
-          ],
-          "answers": [
-            true,
-            true,
-            false,
-            true
-          ],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_46",
-          "origNum": 6,
-          "type": "tf",
-          "text": "Đọc đoạn tư liệu sau đây: “Năm tháng sẽ trôi qua, nhưng thắng lợi của nhân dân ta trong sự nghiệp kháng chiến chống Mỹ, cứu nước mãi mãi được ghi vào lịch sử dân tộc ta như một trong những trang chói lọi nhất, một biểu tượng sáng ngời về sự toàn thắng của chủ nghĩa anh hùng cách mạng và trí tuệ con người, và đi vào lịch sử thế giới như một chiến công vĩ đại của thế kỉ XX, một sự kiện có tầm quan trọng quốc tế to lớn và có thời đại sâu sắc”. (Đảng Cộng sản Việt Nam, Báo cáo chính trị của Ban Chấp hành Trung ương tại Đại hội đại biểu toàn quốc lần thứ VI, trích trong: Văn kiện Đảng, Toàn tập, Tập 37, NXB Chính trị quốc gia, Hà Nội, 2004, tr.457).",
-          "options": [],
-          "answer": null,
-          "subItems": [
-            "Cuộc chiến tranh Mỹ xâm lược Việt Nam (1954-1975) là cuộc chiến tranh cục bộ lớn nhất và duy nhất diễn ra trong thời kỳ Chiến tranh lạnh.",
-            "Thắng lợi của cuộc kháng chiến chống Mỹ, cứu nước đã đánh dấu hoàn thành cuộc cách mạng dân tộc dân chủ nhân dân ở Việt Nam trên phạm vi cả nước.",
-            "Cuộc kháng chiến chống Mỹ, cứu nước của nhân dân Việt Nam thắng lợi đã góp phần làm sụp đổ hoàn toàn hệ thống thuộc địa trên thế giới.",
-            "Cuộc kháng chiến chống Mỹ, cứu nước của nhân dân ta là một sự kiện có tầm quan trọng quốc tế to lớn vì đã góp phần làm thất bại âm mưu của Mỹ trong chiến lược toàn cầu."
-          ],
-          "answers": [
-            false,
-            true,
-            false,
-            true
-          ],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_47",
-          "origNum": 7,
-          "type": "tf",
-          "text": "Đọc đoạn tư liệu sau đây: \"Trước mỗi lần thử thách của lịch sử, cả dân tộc Việt Nam đều lớn mạnh lên, phát huy cao độ lòng dũng cảm, trí thông minh và tài năng sáng tạo trong sản xuất và chiến đấu. Tăng cường lực lượng vật chất và tinh thần để chiến thắng quân thù. Mỗi bản làng, xí nghiệp, hợp tác xã, thị xã, quận, huyện là một pháo đài kiên cường chống giặc. Mỗi tỉnh, thành là một chiến trường, cả nước là một chiến trường. Bất cứ người nào trên đất nước ta đều là những Chi Lăng, Đống Đa, sông biển ta đều là những Bạch Đằng, Hàm Tử\" (Lời kêu gọi của Ban Chấp hành Trung ương Đảng Cộng sản Việt Nam, ngày 04-3-1979)",
-          "options": [],
-          "answer": null,
-          "subItems": [
-            "Chi Lăng, Đống Đa là tên những vị anh hùng dân tộc nổi tiếng của Việt Nam.",
-            "Để chiến đấu chống ngoại xâm, cần xây dựng nhiều thành lũy, pháo đài kiên cố.",
-            "Chiến tranh nhân dân ở Việt Nam lấy sức mạnh cả dân tộc làm yếu tố quyết định.",
-            "Tư liệu trên nói về vai trò của cuộc kháng chiến toàn dân, chiến tranh nhân dân."
-          ],
-          "answers": [
-            false,
-            false,
-            true,
-            true
-          ],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_48",
-          "origNum": 8,
-          "type": "tf",
-          "text": "Đọc đoạn tư liệu sau đây: Tinh thần yêu nước cũng giống như một cái thứ của quý. Có khi được trưng bày trong tủ kính, trong bình pha lê, rõ ràng, dễ thấy. Nhưng cũng có khi cất giấu kín đáo trong rương, trong hòm. Bổn phận của chúng ta là làm cho những thứ của quý kín đáo ấy đều được đưa ra trưng bày. Nghĩa là phải ra sức giải thích, tuyên truyền tổ chức, lãnh đạo, làm cho tinh thần yêu nước của tất cả mọi người đều được thực hành vào công việc yêu nước, công việc kháng chiến. (Theo Hồ Chí Minh: toàn tập, tập 7, NXB Chính trị quốc gia, 2011, tr.38 -39)",
-          "options": [],
-          "answer": null,
-          "subItems": [
-            "Tư liệu trên nói về tinh thần đoàn kết, thông minh của dân tộc Việt Nam",
-            "Tư liệu trên cho thấy tinh thần yêu nước nếu được tổ chức, lãnh đạo sẽ được phát huy hiệu quả",
-            "Tư liệu trên cho thấy tinh thần yêu nước chỉ được phát huy hiệu quả khi có chiến tranh xảy ra",
-            "Tư liệu trên cho thấy tinh thần yêu nước là yếu tố duy nhất quyết định thắng lợi trong kháng chiến"
-          ],
-          "answers": [
-            false,
-            true,
-            false,
-            false
-          ],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        }
-      ]
-    },
-    "originalQuestions": [
-      {
-        "id": "q_1",
-        "origNum": 1,
-        "type": "mc",
-        "text": "Đại hội đại biểu lần thứ II của Đảng Cộng sản Đông Dương (2-1951) xác định cách mạng Việt Nam có nhiệm vụ nào sau đây?",
-        "options": [
-          "Đưa Đảng ra hoạt động công khai.",
-          "Gây dựng cơ sở cho chủ nghĩa xã hội.",
-          "Mở chiến dịch Biên giới thu đông.",
-          "Mở rộng, củng cố căn cứ địa Việt Bắc."
-        ],
-        "answer": 0,
-        "subItems": [],
-        "answers": [],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_2",
-        "origNum": 2,
-        "type": "mc",
-        "text": "Đầu tháng 3-1951, Mặt trận Việt Minh và Hội Liên Việt hợp nhất thành",
-        "options": [
-          "Mặt trận Dân tộc giải phóng miền Nam Việt Nam.",
-          "Mặt trận Việt Minh.",
-          "Mặt trận Liên Việt.",
-          "Mặt trận Tổ quốc Việt Nam."
-        ],
-        "answer": 2,
-        "subItems": [],
-        "answers": [],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_3",
-        "origNum": 3,
-        "type": "mc",
-        "text": "Trong chiến tranh xâm lược Việt Nam (1945 - 1954), thực dân Pháp buộc phải chuyển sang đánh lâu dài sau sự kiện nào?",
-        "options": [
-          "Chiến dịch Việt Bắc thu - đông năm 1947.",
-          "Chiến dịch Tây Bắc năm 1952.",
-          "Chiến dịch Biên giới thu - đông năm 1950.",
-          "Chiến dịch Thượng Lào năm 1953."
-        ],
-        "answer": 0,
-        "subItems": [],
-        "answers": [],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_4",
-        "origNum": 4,
-        "type": "mc",
-        "text": "Thắng lợi của nhân dân Việt Nam trong cuộc kháng chiến chống thực dân Pháp (1945 - 1954) được đánh dấu bằng việc ký kết hiệp định nào sau đây?",
-        "options": [
-          "Hiệp định Giơ-ne-vơ.",
-          "Hiệp định Sơ bộ.",
-          "Hiệp định Viêng Chăn.",
-          "Hiệp định Pari."
-        ],
-        "answer": 0,
-        "subItems": [],
-        "answers": [],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_5",
-        "origNum": 5,
-        "type": "mc",
-        "text": "Năm 1947, quân dân Việt Nam giành được thắng lợi trong chiến dịch",
-        "options": [
-          "Huế - Đà Nẵng.",
-          "Biên giới thu - đông.",
-          "Việt Bắc thu - đông.",
-          "Đường 14 - Phước Long."
-        ],
-        "answer": 2,
-        "subItems": [],
-        "answers": [],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_6",
-        "origNum": 6,
-        "type": "mc",
-        "text": "Người đại diện Chính phủ Việt Nam Dân chủ Cộng hòa kí với đại diện Chính phủ Pháp bản Hiệp định Sơ bộ (6-3-1946) là",
-        "options": [
-          "Hồ Chí Minh.",
-          "Nguyễn Thị Bình.",
-          "Phạm Văn Đồng.",
-          "Trường Chinh."
-        ],
-        "answer": 0,
-        "subItems": [],
-        "answers": [],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_7",
-        "origNum": 7,
-        "type": "mc",
-        "text": "Trong cuộc kháng chiến chống thực dân Pháp (1945 - 1954), quân đội Việt Nam đã giành được thế chủ động trên chiến trường chính (Bắc Bộ) với thắng lợi nào sau đây?",
-        "options": [
-          "Chiến dịch Việt Bắc năm 1947.",
-          "Cuộc Tiến công Đông - Xuân 1953 - 1954.",
-          "Chiến dịch Biên giới năm 1950.",
-          "Chiến dịch Điện Biên Phủ năm 1954."
-        ],
-        "answer": 2,
-        "subItems": [],
-        "answers": [],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_8",
-        "origNum": 8,
-        "type": "mc",
-        "text": "Năm 1954, quân dân Việt Nam giành thắng lợi trong chiến dịch",
-        "options": [
-          "Đường 14 - Phước Long.",
-          "Huế - Đà Nẵng.",
-          "Hồ Chí Minh.",
-          "Điện Biên Phủ."
-        ],
-        "answer": 3,
-        "subItems": [],
-        "answers": [],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_9",
-        "origNum": 9,
-        "type": "mc",
-        "text": "Tháng 6 - 1950, Đảng Cộng sản Đông Dương quyết định mở chiến dịch nào sau đây?",
-        "options": [
-          "Biên giới thu - đông.",
-          "Việt Bắc thu - đông.",
-          "Điện Biên Phủ.",
-          "Hồ Chí Minh."
-        ],
-        "answer": 0,
-        "subItems": [],
-        "answers": [],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_10",
-        "origNum": 10,
-        "type": "mc",
-        "text": "Tháng 10 - 1947, thực dân Pháp mở cuộc tấn công lên",
-        "options": [
-          "Việt Bắc.",
-          "Hà Nội.",
-          "Tây Nguyên.",
-          "Đà Nẵng."
-        ],
-        "answer": 0,
-        "subItems": [],
-        "answers": [],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_11",
-        "origNum": 11,
-        "type": "mc",
-        "text": "Cuộc chiến đấu của quân dân Việt Nam trong các đô thị phía Bắc vĩ tuyến 16 (1946 - 1947) có ý nghĩa nào sau đây?",
-        "options": [
-          "Giành được quyền chủ động trên chiến trường chính Bắc Bộ.",
-          "Kết thúc thời kì quân dân Việt Nam chiến đấu trong vòng vây.",
-          "Buộc Pháp từ bỏ âm mưu chiến lược \"đánh nhanh thắng nhanh\".",
-          "Tạo điều kiện cho cả nước bước vào kháng chiến lâu dài."
-        ],
-        "answer": 3,
-        "subItems": [],
-        "answers": [],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_12",
-        "origNum": 12,
-        "type": "mc",
-        "text": "Đối với Việt Nam, Hiệp định Giơ-ne-vơ về Đông Dương có tác dụng nào sau đây?",
-        "options": [
-          "Kết thúc tiến trình đấu tranh giải phóng dân tộc.",
-          "Buộc can thiệp Mỹ phải rút hết quân viễn chinh.",
-          "Đưa đất nước vào thời kỳ hòa bình, thống nhất.",
-          "Bảo vệ, phát huy thành quả của thắng lợi quân sự."
-        ],
-        "answer": 3,
-        "subItems": [],
-        "answers": [],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_13",
-        "origNum": 13,
-        "type": "mc",
-        "text": "Thắng lợi nào sau đây đánh dấu bước phát triển của cuộc kháng chiến chống Pháp (1945-1954) ở Việt Nam từ thế phòng ngự sang thế tiến công? Bài 8. Cuộc kháng chiến chống Mỹ, cứu nước (1954 – 1975)",
-        "options": [
-          "Chiến dịch Việt Bắc thu - đông 1947.",
-          "Chiến dịch Biên giới thu - đông 1950.",
-          "Chiến dịch Điện Biên Phủ 1954.",
-          "Các cuộc chiến đấu ở các đô thị phía Bắc vĩ tuyến 16."
-        ],
-        "answer": 1,
-        "subItems": [],
-        "answers": [],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_14",
-        "origNum": 14,
-        "type": "mc",
-        "text": "Từ trong phong trào Đồng khởi ở miền Nam Việt Nam (1959 - 1960), mặt trận nào sau đây đã ra đời?",
-        "options": [
-          "Việt Nam Độc lập Đồng minh (Việt Minh).",
-          "Mặt trận Thống nhất dân chủ Đông Dương.",
-          "Mặt trận Dân tộc giải phóng miền Nam Việt Nam.",
-          "Mặt trận Thống nhất nhân dân phản đế Đông Dương."
-        ],
-        "answer": 2,
-        "subItems": [],
-        "answers": [],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_15",
-        "origNum": 15,
-        "type": "mc",
-        "text": "Phong trào Đồng khởi là chiến thắng tiêu biểu của cách mạng miền Nam Việt Nam trong cuộc kháng chiến chống",
-        "options": [
-          "phe Đồng minh.",
-          "phát xít Nhật.",
-          "thực dân Pháp.",
-          "đế quốc Mỹ."
-        ],
-        "answer": 3,
-        "subItems": [],
-        "answers": [],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_16",
-        "origNum": 16,
-        "type": "mc",
-        "text": "Chiến dịch nào sau đây mở màn cho Tổng tiến công và nổi dậy mùa Xuân năm 1975?",
-        "options": [
-          "Hồ Chí Minh.",
-          "Điện Biên Phủ.",
-          "Tây Nguyên.",
-          "Huế - Đà Nẵng."
-        ],
-        "answer": 2,
-        "subItems": [],
-        "answers": [],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_17",
-        "origNum": 17,
-        "type": "mc",
-        "text": "Đại hội đại biểu toàn quốc lần thứ III của Đảng (1960) xác định cách mạng miền Bắc đóng vai trò nào sau đây đối với cách mạng cả nước?",
-        "options": [
-          "Quyết định trực tiếp.",
-          "Quyết định cơ bản.",
-          "Quyết định nhất.",
-          "Quyết định quan trọng."
-        ],
-        "answer": 2,
-        "subItems": [],
-        "answers": [],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_18",
-        "origNum": 18,
-        "type": "mc",
-        "text": "Trong những năm 1961-1965, Mỹ tiến hành chiến lược chiến tranh nào ở miền Nam Việt Nam?",
-        "options": [
-          "Việt Nam hóa chiến tranh.",
-          "Chiến tranh đặc biệt.",
-          "Đông Dương hóa chiến tranh.",
-          "Chiến tranh cục bộ."
-        ],
-        "answer": 1,
-        "subItems": [],
-        "answers": [],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_19",
-        "origNum": 19,
-        "type": "mc",
-        "text": "Trong những năm 1954 - 1958, nhân dân miền Nam Việt Nam thực hiện nhiệm vụ",
-        "options": [
-          "hoàn thành cải cách ruộng đất, khôi phục kinh tế.",
-          "đấu tranh đòi Mỹ - Diệm thi hành Hiệp định Giơ-ne-vơ.",
-          "chống chiến lược \"Việt Nam hóa chiến tranh\" của Mỹ.",
-          "đẩy mạnh công nghiệp hóa, hiện đại hóa đất nước."
-        ],
-        "answer": 1,
-        "subItems": [],
-        "answers": [],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_20",
-        "origNum": 20,
-        "type": "mc",
-        "text": "Trong giai đoạn chống chiến lược \"Chiến tranh cục bộ\" của Mỹ (1965–1968), quân dân miền Nam Việt Nam giành được chiến thắng nào sau đây?",
-        "options": [
-          "Đồng Xoài.",
-          "Vạn Tường.",
-          "Ấp Bắc.",
-          "Bình Giã."
-        ],
-        "answer": 1,
-        "subItems": [],
-        "answers": [],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_21",
-        "origNum": 21,
-        "type": "mc",
-        "text": "Thắng lợi của Chiến dịch Hồ Chí Minh (1975) đã mang lại kết quả trực tiếp nào sau đây?",
-        "options": [
-          "Hoàn thành cuộc cách mạng dân tộc dân chủ nhân dân.",
-          "Buộc Mỹ phải tuyên bố chấm dứt chiến tranh tại Việt Nam.",
-          "Xóa bỏ hoàn toàn sự chia cắt đất nước từ sau hiệp định Giơ-ne-vơ kí kết",
-          "Đánh bại hoàn toàn chiến lược \"Việt Nam hóa chiến tranh\"."
-        ],
-        "answer": 0,
-        "subItems": [],
-        "answers": [],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_22",
-        "origNum": 22,
-        "type": "mc",
-        "text": "Nghệ thuật quân sự nổi bật và xuyên suốt trong cuộc kháng chiến chống Mỹ của nhân dân dân Việt Nam (1954-1975) là",
-        "options": [
-          "tiến hành chiến tranh nhân dân.",
-          "kết hợp quân sự với ngoại giao.",
-          "chủ trương lấy ít địch nhiều.",
-          "thực hiện vừa đánh, vừa đàm."
-        ],
-        "answer": 0,
-        "subItems": [],
-        "answers": [],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_23",
-        "origNum": 23,
-        "type": "mc",
-        "text": "Thắng lợi của phong trào Đồng khởi (1959-1960) ở miền Nam Việt Nam đã",
-        "options": [
-          "mở ra cục diện \"vừa đánh vừa đàm\".",
-          "giải phóng hoàn toàn miền Nam.",
-          "buộc Mỹ chấp nhận kí Hiệp định Pa-ri.",
-          "mở ra vùng giải phóng rộng lớn."
-        ],
-        "answer": 3,
-        "subItems": [],
-        "answers": [],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_24",
-        "origNum": 24,
-        "type": "mc",
-        "text": "Tuyến đường vận chuyển chiến lược Bắc - Nam trong cuộc kháng chiến chống Mỹ, cứu nước của nhân dân Việt Nam (1954 - 1975) là biểu hiện sinh động của sự kết hợp giữa",
-        "options": [
-          "dựng nước và giữ nước.",
-          "chính trị và quân sự.",
-          "dân tộc và thời đại.",
-          "hậu phương và tiền tuyến."
-        ],
-        "answer": 3,
-        "subItems": [],
-        "answers": [],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_25",
-        "origNum": 25,
-        "type": "mc",
-        "text": "Hội nghị lần thứ 15 Ban Chấp hành Trung ương Đảng Lao động Việt Nam (1- 1959) quyết định để nhân dân miền Nam sử dụng bạo lực cách mạng là vì",
-        "options": [
-          "lực lượng vũ trang cách mạng miền Nam đã phát triển.",
-          "Mĩ và chính quyền Sài Gòn phá hoại Hiệp định Gionevo.",
-          "ta không thể tiếp tục sử dụng biện pháp hoà bình được nữa.",
-          "miền Nam đã có lực lượng chính trị và lực lượng vũ trang lớn mạnh."
-        ],
-        "answer": 2,
-        "subItems": [],
-        "answers": [],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_26",
-        "origNum": 26,
-        "type": "mc",
-        "text": "Đặc điểm tình hình nước ta sau Hiệp định Giơnevơ năm 1954 là",
-        "options": [
-          "Mĩ thay chân Pháp, thành lập chính quyền tay sai ở miền Nam.",
-          "miền Nam trở thành thuộc địa kiểu mới, căn cứ quân sự của Mĩ.",
-          "miền Bắc được giải phóng, đi lên Chủ nghĩa xã hội.",
-          "đất nước bị chia cắt thành 2 miền, với 2 chế độ chính trị-xã hội khác nhau."
-        ],
-        "answer": 3,
-        "subItems": [],
-        "answers": [],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_27",
-        "origNum": 27,
-        "type": "mc",
-        "text": "Đối với Việt Nam, thắng lợi của cuộc kháng chiến chống Mỹ, cứu nước (1954 - 1975) có ý nghĩa lịch sử nào sau đây? Bài 9. Cuộc đấu tranh bảo vệ Tổ quốc từ sau tháng 4 – 1975 đến nay",
-        "options": [
-          "Mở ra kỉ nguyên độc lập, thống nhất, cả nước đi lên chủ nghĩa xã hội.",
-          "Góp phần chiến thắng chủ nghĩa phát xít trên phạm vi toàn thế giới.",
-          "Cổ vũ phong trào đấu tranh giải phóng dân tộc ở châu Á và châu Phi.",
-          "Xóa bỏ hoàn toàn những tàn dư của chế độ phong kiến ở Việt Nam."
-        ],
-        "answer": 0,
-        "subItems": [],
-        "answers": [],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_28",
-        "origNum": 28,
-        "type": "mc",
-        "text": "Cuộc chiến đấu ở biên giới Tây Nam của quân dân Việt Nam (1977 - 1979) nhằm mục đích nào sau đây?",
-        "options": [
-          "Đánh đuổi phát xít Nhật.",
-          "Lật đổ chế độ phong kiến.",
-          "Bảo vệ vững chắc Tổ quốc.",
-          "Giành độc lập dân tộc."
-        ],
-        "answer": 2,
-        "subItems": [],
-        "answers": [],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_29",
-        "origNum": 29,
-        "type": "mc",
-        "text": "Để bảo vệ chủ quyền trên biển hiện nay, Chính phủ Việt Nam có chủ trương nào sau đây?",
-        "options": [
-          "Sửa lại Công ước quốc tế về Luật biển.",
-          "Tranh thủ ủng hộ quốc tế.",
-          "Đưa toàn bộ ngư dân ra các đảo.",
-          "Liên minh với các nước Đông Dương."
-        ],
-        "answer": 1,
-        "subItems": [],
-        "answers": [],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_30",
-        "origNum": 30,
-        "type": "mc",
-        "text": "Sau năm 1975, một trong những hoạt động để bảo vệ chủ quyền quốc gia ở Biển Đông của Việt Nam là",
-        "options": [
-          "phê chuẩn Công ước của Liên hợp quốc về Luật Biển năm 1982 (UNCLOS).",
-          "giải quyết mọi tranh chấp trong khuôn khổ Diễn đàn Biển ASEAN (AMF).",
-          "cùng các nước Đông Nam Á thiết lập khối phòng thủ chung khu vực.",
-          "thành lập Tòa án Công lí quốc tế để răn đe ý đồ xâm phạm Biển Đông."
-        ],
-        "answer": 0,
-        "subItems": [],
-        "answers": [],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_31",
-        "origNum": 31,
-        "type": "mc",
-        "text": "Chủ trương nhất quán của nước Cộng hòa xã hội chủ nghĩa Việt Nam trong việc giải quyết các tranh chấp ở Biển Đông hiện nay là sử dụng biện pháp",
-        "options": [
-          "biểu tình có vũ trang.",
-          "vũ lực.",
-          "hòa bình.",
-          "bạo lực cách mạng."
-        ],
-        "answer": 2,
-        "subItems": [],
-        "answers": [],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_32",
-        "origNum": 32,
-        "type": "mc",
-        "text": "Sau khi giải phóng miền Nam (1975), nhân dân Việt Nam tiếp tục chiến đấu chống lại sự xâm phạm chủ quyền lãnh thổ của tập đoàn Pôn Pốt ở vùng biên giới",
-        "options": [
-          "Tây Bắc.",
-          "Đông Nam.",
-          "Tây Nam.",
-          "Đông Bắc."
-        ],
-        "answer": 2,
-        "subItems": [],
-        "answers": [],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_33",
-        "origNum": 33,
-        "type": "mc",
-        "text": "Trong những năm 1975 – 1989, Việt Nam liên tục tiến hành các cuộc đấu tranh bảo vệ Tổ quốc ở vùng biên giới và",
-        "options": [
-          "tham gia vào các tổ chức kinh tế, văn hóa quốc tế.",
-          "thực thi các điều khoản của Hiệp định Giơ-ne-vơ.",
-          "bảo vệ chủ quyền, lợi ích hợp pháp ở biển Đông.",
-          "xây dựng thành công mô hình kinh tế thị trường."
-        ],
-        "answer": 2,
-        "subItems": [],
-        "answers": [],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_34",
-        "origNum": 34,
-        "type": "mc",
-        "text": "Năm 2012, Việt Nam đã ban hành văn bản nào để tạo cơ sở bảo vệ vững chắc chủ quyền biển đảo của Tổ quốc?",
-        "options": [
-          "Luật hàng hải Việt Nam.",
-          "Hiến pháp Việt Nam mới.",
-          "Luật Biên giới quốc gia.",
-          "Luật Biển Việt Nam."
-        ],
-        "answer": 3,
-        "subItems": [],
-        "answers": [],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_35",
-        "origNum": 35,
-        "type": "mc",
-        "text": "Trong việc thực thi chủ quyền trên Biển Đông, năm 2007, Chính phủ Việt Nam quyết định thành lập",
-        "options": [
-          "Mặt trận Việt Minh.",
-          "chiến khu Việt Bắc.",
-          "thị trấn Trường Sa.",
-          "Mặt trận Liên Việt."
-        ],
-        "answer": 2,
-        "subItems": [],
-        "answers": [],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_36",
-        "origNum": 36,
-        "type": "mc",
-        "text": "Một trong những nguyên tắc của Việt Nam trong quá trình bảo vệ chủ quyền quốc gia ở Biển Đông là",
-        "options": [
-          "ban hành Tuyên bố về ứng xử của các bên ở Biển Đông.",
-          "bảo vệ vững chắc độc lập, chủ quyền và lợi ích quốc gia.",
-          "thành lập các xã đảo trực thuộc huyện đảo Trường Sa.",
-          "thiết kế các mô hình phát triển kinh tế-xã hội ở các xã đảo."
-        ],
-        "answer": 1,
-        "subItems": [],
-        "answers": [],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_37",
-        "origNum": 37,
-        "type": "mc",
-        "text": "Trong việc thực thi chủ quyền trên biển, đảo và quần đảo, năm 1982, Chính phủ Việt Nam thành lập huyện đảo Hoàng Sa trực thuộc tỉnh nào sau đây?",
-        "options": [
-          "Quảng Nam-Đà Nẵng.",
-          "Thừa Thiên-Huế.",
-          "Hải Phòng.",
-          "Cần Thơ."
-        ],
-        "answer": 0,
-        "subItems": [],
-        "answers": [],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_38",
-        "origNum": 38,
-        "type": "mc",
-        "text": "Trong công cuộc bảo vệ Tổ quốc hiện nay, khối đại đoàn kết dân tộc có tầm quan trọng như thế nào?",
-        "options": [
-          "Góp phần bảo vệ vững chắc chủ quyền của đất nước.",
-          "Bước đầu xây dựng cơ sở vật chất của chủ nghĩa xã hội.",
-          "Tạo điều kiện cho công cuộc thống nhất đất nước.",
-          "Góp phần làm suy yếu chủ nghĩa thực dân kiểu cũ."
-        ],
-        "answer": 0,
-        "subItems": [],
-        "answers": [],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_39",
-        "origNum": 39,
-        "type": "mc",
-        "text": "Cuộc đấu tranh bảo vệ Tổ quốc từ sau tháng 4 - 1975 của nhân dân Việt Nam có ý nghĩa quốc tế nào sau đây?",
-        "options": [
-          "Bảo vệ độc lập, chủ quyền và toàn vẹn lãnh thổ của Tổ quốc.",
-          "Khẳng định ý chí độc lập, tự chủ và tinh thần đoàn kết dân tộc.",
-          "Góp phần bảo vệ hòa bình, ổn định ở khu vực Đông Nam Á.",
-          "Hoàn thành công cuộc thống nhất đất nước về mặt nhà nước."
-        ],
-        "answer": 2,
-        "subItems": [],
-        "answers": [],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_40",
-        "origNum": 40,
-        "type": "mc",
-        "text": "Nội dung nào sau đây phản ánh ý nghĩa thắng lợi trong sự nghiệp đấu tranh bảo vệ Tổ quốc của nhân dân Việt Nam từ sau tháng 4 - 1975 đến nay?",
-        "options": [
-          "Bảo vệ vững chắc thành trì chủ nghĩa xã hội ở Đông Nam Á.",
-          "Mở ra kỉ nguyên độc lập, thống nhất đi lên chủ nghĩa xã hội.",
-          "Hoàn thành thống nhất đất nước về mặt nhà nước.",
-          "Bảo vệ vững chắc Tổ quốc Việt Nam xã hội chủ nghĩa."
-        ],
-        "answer": 3,
-        "subItems": [],
-        "answers": [],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_41",
-        "origNum": 1,
-        "type": "tf",
-        "text": "Đọc đoạn tư liệu sau đây: \"Trong những ngày đầu của cuộc kháng chiến toàn quốc, quân và dân ta đã anh dũng chiến đấu trong các thành phố và thị xã phía Bắc vĩ tuyến 16, thực hiện chủ trương giam chân địch trong đô thị, bảo vệ và tạo điều kiện cho cơ quan đầu não của Đảng và Chính phủ rút lên căn cứ an toàn, đồng thời làm thất bại âm mưu “đánh nhanh, thắng nhanh” của thực dân Pháp.\" (Viện Lịch sử Quân sự Việt Nam, Lịch sử cuộc kháng chiến chống thực dân Pháp (1945 –1954), NXB Quân đội nhân dân, 2010, tr. 122–123).",
-        "options": [],
-        "answer": null,
-        "subItems": [
-          "Cuộc chiến đấu trong các đô thị phía Bắc vĩ tuyến 16 (1946 - 1947) của quân dân Việt Nam nhằm giam chân quân Pháp, tạo điều kiện cho Trung ương Đảng, Chính phủ và lực lượng vũ trang rút lên căn cứ an toàn.",
-          "Cuộc chiến đấu trong các đô thị phía Bắc vĩ tuyến 16 (1946 -1947) đã trực tiếp đánh bại kế hoạch \"đánh nhanh thắng nhanh\" của thực dân Pháp.",
-          "Cuộc chiến đấu trong các đô thị phía Bắc vĩ tuyến 16 (1946 -1947) đã phản ánh đô thị là không gian tác chiến chủ yếu và phù hợp với cuộc kháng chiến chống Pháp của quân dân Việt Nam.",
-          "Cuộc chiến đấu trong các đô thị phía Bắc vĩ tuyến 16 (1946 -1947) đã chuyển cách mạng Việt Nam từ thế phòng ngự sang thế chủ động tiến công trên phạm vi toàn quốc."
-        ],
-        "answers": [
-          true,
-          false,
-          false,
-          false
-        ],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_42",
-        "origNum": 2,
-        "type": "tf",
-        "text": "Cho bảng thông tin sau:\n[[TABLE:0]]",
-        "options": [],
-        "answer": null,
-        "subItems": [
-          "Chiến dịch Việt Bắc thu – đông (1947), chiến dịch Biên giới thu – đông (1950) đều tạo thuận lợi cho Việt Nam trên bàn đàm phán với Chính phủ Pháp.",
-          "Chiến dịch Điện Biên Phủ (1954) đã kết thúc hoàn toàn cuộc kháng chiến chống Pháp của nhân dân Việt Nam.",
-          "Chiến dịch Việt Bắc thu – đông (1947), Biên giới thu – đông (1950) và Điện Biên Phủ (1954) cho thấy từng bước trưởng thành của lực lượng vũ trang nhân dân Việt Nam.",
-          "Chiến dịch Biên giới thu – đông (1950) thắng lợi đã củng cố hậu phương quốc tế, mở ra bước phát triển mới trong cuộc kháng chiến chống Pháp của nhân dân Việt Nam."
-        ],
-        "answers": [
-          false,
-          false,
-          true,
-          true
-        ],
-        "answerText": "",
-        "images": [],
-        "tables": [
-          [
-            [
-              "Tên chiến dịch",
-              "Thời gian",
-              "Cách đánh",
-              "Kết quả"
-            ],
-            [
-              "Việt Bắc thu – đông (1947)",
-              "Từ 7–10–1947 đến 19–12–1947",
-              "Kết hợp du kích chiến với vận động chiến; chủ động bao vây, chia cắt, bẻ gãy từng gọng kìm của địch.",
-              "Đánh bại cuộc tiến công quy mô lớn của Pháp lên Việt Bắc; bảo vệ an toàn cơ quan đầu não kháng chiến."
-            ],
-            [
-              "Biên giới thu – đông (1950)",
-              "Từ 16–9–1950 đến 22–10–1950",
-              "Sử dụng bộ đội chủ lực tiến công quy mô lớn, đánh điểm – diệt viện.",
-              "Khai thông biên giới Việt – Trung, mở rộng căn cứ địa Việt Bắc."
-            ],
-            [
-              "Điện Biên Phủ (1954)",
-              "Từ 13–3–1954 đến 7–5–1954",
-              "Đánh chắc, tiến chắc; tiến hành vây lấn, chia cắt, tiêu diệt từng cụm cứ điểm; kết hợp bộ binh – pháo binh – công binh.",
-              "Loại khỏi vòng chiến đấu toàn bộ quân Pháp ở tập đoàn cứ điểm Điện Biên Phủ, đập tan hình thức tổ chức phòng ngự cao nhất, mạnh nhất của Pháp trên chiến trường Đông Dương."
-            ]
-          ]
-        ]
-      },
-      {
-        "id": "q_43",
-        "origNum": 3,
-        "type": "tf",
-        "text": "Cho đoạn tư liệu sau đây: \"Từ đêm 30, rạng sáng ngày 31-1-1968, quân dân ta đồng loạt tiến công và nổi dậy trên toàn miền Nam Việt Nam. Cuộc Tổng tiến công và nổi dậy vào dịp Tết Mậu Thân 1968 đã tác động mạnh đến nước Mĩ: Ngày 31-3-1968, Tổng thống Mĩ L. Giôn-xon phải tuyên bố: 1- Đơn phương ngừng đánh phá miền Bắc từ vĩ tuyến 20 trở ra; 2- Không ra tranh cử Tổng thống Mĩ nhiệm kì hai; 3- Nhận đàm phán với ta [Việt Nam] tại Hội nghị Pari\". (Ban chỉ đạo Tổng kết chiến tranh trực thuộc Bộ Chính trị, Chiến tranh cách mạng Việt Nam 1945-1975 - Thắng lợi và bài học, NXB Chính trị quốc gia, Hà Nội, 2000, tr. 159-160)",
-        "options": [],
-        "answer": null,
-        "subItems": [
-          "Cuộc Tổng tiến công và nổi dậy Xuân Mậu Thân 1968 diễn ra khi nhân dân miền Nam Việt Nam đang đấu tranh chống chiến lược \"Chiến tranh đặc biệt\" của Mĩ.",
-          "Là đòn đánh bất ngờ, cuộc tiến công và nổi dậy đồng loạt của quân dân miền Nam Việt Nam từ đêm 30, rạng sáng ngày 31-1-1968 đã đập tan ý chí xâm lược của Mĩ.",
-          "Cuộc Tổng tiến công và nổi dậy Xuân Mậu Thân 1968 mở ra khả năng kết thúc cuộc kháng chiến chống Mĩ cứu nước bằng một giải pháp ngoại giao.",
-          "Với cuộc Tổng tiến công và nổi dậy Xuân Mậu Thân 1968 của quân dân miền Nam Việt Nam đã góp phần bảo vệ công cuộc xây dựng chủ nghĩa xã hội ở miền Bắc."
-        ],
-        "answers": [
-          false,
-          false,
-          true,
-          true
-        ],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_44",
-        "origNum": 4,
-        "type": "tf",
-        "text": "Cho đoạn tư liệu sau đây: \"Việc ký kết Hiệp định Paris là thắng lợi tổng hợp của cuộc đấu tranh trên các mặt trận quân sự, chính trị và ngoại giao. Với hiệp định, đế quốc Mỹ buộc phải chấm dứt chiến tranh, rút khỏi Việt Nam và Đông Dương, chấm dứt dính líu quân sự. Nguy mất chỗ dựa, bị suy yếu và lún sâu vào khủng hoảng. Mỹ phải lùi về chiến lược, rút lui về quân sự khỏi Đông Dương và tránh một Việt Nam thứ hai\". (Nguyễn Đình Bin (Chủ biên), Ngoại giao Việt Nam 1945-2000, NXB Chính trị quốc gia Sự thật, Hà Nội, 2015, tr.266)",
-        "options": [],
-        "answer": null,
-        "subItems": [
-          "Thắng lợi của đấu tranh ngoại giao phải dựa trên thực lực của toàn dân tộc là một trong những bài học kinh nghiệm được rút ra từ việc ký kết Hiệp định Paris (1973).",
-          "Việc ký kết Hiệp định Paris (1973) đã đánh dấu sự thắng lợi của cuộc kháng chiến chống Mỹ, cứu nước của nhân dân Việt Nam.",
-          "Đoạn tư liệu khẳng định Hiệp định Paris (1973) được ký kết là thắng lợi của sự kết hợp giữa đấu tranh quân sự, chính trị và ngoại giao của nhân dân Việt Nam trong kháng chiến chống Mỹ, cứu nước.",
-          "Hiệp định Paris (1973) là văn bản pháp lí quốc tế đầu tiên ghi nhận các quyền dân tộc cơ bản của Việt Nam, được các nước tham dự hội nghị cam kết tôn trọng."
-        ],
-        "answers": [
-          true,
-          false,
-          true,
-          false
-        ],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_45",
-        "origNum": 5,
-        "type": "tf",
-        "text": "Cho đoạn tư liệu sau đây: “Dù cuộc chiến phải lâu dài, gian khổ, song nhân dân miền Nam nhất định sẽ giành được thắng lợi cuối cùng vì có chính nghĩa. Thắng lợi vì triệu người một lòng, đoàn kết chặt chẽ trong Mặt trận Giải phóng miền Nam, kiên quyết chiến đấu vì độc lập, tự do, vì thống nhất Tổ quốc. Thắng lợi vì có các nước anh em trong phe xã hội chủ nghĩa ủng hộ và được nhân dân yêu chuộng hoà bình và công lí trên thế giới (kể cả nhân dân Mĩ) đồng tình”. (Hồ Chí Minh, Hồ Chí Minh toàn tập, Tập 14, NXB Chính trị quốc gia - Sự thật, Hà Nội, 2011, tr.315, 318-319)",
-        "options": [],
-        "answer": null,
-        "subItems": [
-          "Thắng lợi của cuộc kháng chiến chống Mỹ, cứu nước khẳng định đường lối lãnh đạo của Đảng Lao động Việt Nam là đúng đắn, sáng tạo.",
-          "Cuộc kháng chiến chống Mỹ, cứu nước của nhân dân Việt Nam đã nhận được sự giúp đỡ của Trung Quốc, Liên Xô và các nước xã hội chủ nghĩa.",
-          "Thắng lợi của cuộc kháng chiến chống Mỹ, cứu nước đã đánh dấu sự thất bại của chủ nghĩa thực dân kiểu mới trên toàn cầu.",
-          "Đoạn tư liệu trên đề cập đến thắng lợi của cuộc kháng chiến chống Mỹ, cứu nước."
-        ],
-        "answers": [
-          true,
-          true,
-          false,
-          true
-        ],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_46",
-        "origNum": 6,
-        "type": "tf",
-        "text": "Đọc đoạn tư liệu sau đây: “Năm tháng sẽ trôi qua, nhưng thắng lợi của nhân dân ta trong sự nghiệp kháng chiến chống Mỹ, cứu nước mãi mãi được ghi vào lịch sử dân tộc ta như một trong những trang chói lọi nhất, một biểu tượng sáng ngời về sự toàn thắng của chủ nghĩa anh hùng cách mạng và trí tuệ con người, và đi vào lịch sử thế giới như một chiến công vĩ đại của thế kỉ XX, một sự kiện có tầm quan trọng quốc tế to lớn và có thời đại sâu sắc”. (Đảng Cộng sản Việt Nam, Báo cáo chính trị của Ban Chấp hành Trung ương tại Đại hội đại biểu toàn quốc lần thứ VI, trích trong: Văn kiện Đảng, Toàn tập, Tập 37, NXB Chính trị quốc gia, Hà Nội, 2004, tr.457).",
-        "options": [],
-        "answer": null,
-        "subItems": [
-          "Cuộc chiến tranh Mỹ xâm lược Việt Nam (1954-1975) là cuộc chiến tranh cục bộ lớn nhất và duy nhất diễn ra trong thời kỳ Chiến tranh lạnh.",
-          "Thắng lợi của cuộc kháng chiến chống Mỹ, cứu nước đã đánh dấu hoàn thành cuộc cách mạng dân tộc dân chủ nhân dân ở Việt Nam trên phạm vi cả nước.",
-          "Cuộc kháng chiến chống Mỹ, cứu nước của nhân dân Việt Nam thắng lợi đã góp phần làm sụp đổ hoàn toàn hệ thống thuộc địa trên thế giới.",
-          "Cuộc kháng chiến chống Mỹ, cứu nước của nhân dân ta là một sự kiện có tầm quan trọng quốc tế to lớn vì đã góp phần làm thất bại âm mưu của Mỹ trong chiến lược toàn cầu."
-        ],
-        "answers": [
-          false,
-          true,
-          false,
-          true
-        ],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_47",
-        "origNum": 7,
-        "type": "tf",
-        "text": "Đọc đoạn tư liệu sau đây: \"Trước mỗi lần thử thách của lịch sử, cả dân tộc Việt Nam đều lớn mạnh lên, phát huy cao độ lòng dũng cảm, trí thông minh và tài năng sáng tạo trong sản xuất và chiến đấu. Tăng cường lực lượng vật chất và tinh thần để chiến thắng quân thù. Mỗi bản làng, xí nghiệp, hợp tác xã, thị xã, quận, huyện là một pháo đài kiên cường chống giặc. Mỗi tỉnh, thành là một chiến trường, cả nước là một chiến trường. Bất cứ người nào trên đất nước ta đều là những Chi Lăng, Đống Đa, sông biển ta đều là những Bạch Đằng, Hàm Tử\" (Lời kêu gọi của Ban Chấp hành Trung ương Đảng Cộng sản Việt Nam, ngày 04-3-1979)",
-        "options": [],
-        "answer": null,
-        "subItems": [
-          "Chi Lăng, Đống Đa là tên những vị anh hùng dân tộc nổi tiếng của Việt Nam.",
-          "Để chiến đấu chống ngoại xâm, cần xây dựng nhiều thành lũy, pháo đài kiên cố.",
-          "Chiến tranh nhân dân ở Việt Nam lấy sức mạnh cả dân tộc làm yếu tố quyết định.",
-          "Tư liệu trên nói về vai trò của cuộc kháng chiến toàn dân, chiến tranh nhân dân."
-        ],
-        "answers": [
-          false,
-          false,
-          true,
-          true
-        ],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_48",
-        "origNum": 8,
-        "type": "tf",
-        "text": "Đọc đoạn tư liệu sau đây: Tinh thần yêu nước cũng giống như một cái thứ của quý. Có khi được trưng bày trong tủ kính, trong bình pha lê, rõ ràng, dễ thấy. Nhưng cũng có khi cất giấu kín đáo trong rương, trong hòm. Bổn phận của chúng ta là làm cho những thứ của quý kín đáo ấy đều được đưa ra trưng bày. Nghĩa là phải ra sức giải thích, tuyên truyền tổ chức, lãnh đạo, làm cho tinh thần yêu nước của tất cả mọi người đều được thực hành vào công việc yêu nước, công việc kháng chiến. (Theo Hồ Chí Minh: toàn tập, tập 7, NXB Chính trị quốc gia, 2011, tr.38 -39)",
-        "options": [],
-        "answer": null,
-        "subItems": [
-          "Tư liệu trên nói về tinh thần đoàn kết, thông minh của dân tộc Việt Nam",
-          "Tư liệu trên cho thấy tinh thần yêu nước nếu được tổ chức, lãnh đạo sẽ được phát huy hiệu quả",
-          "Tư liệu trên cho thấy tinh thần yêu nước chỉ được phát huy hiệu quả khi có chiến tranh xảy ra",
-          "Tư liệu trên cho thấy tinh thần yêu nước là yếu tố duy nhất quyết định thắng lợi trong kháng chiến"
-        ],
-        "answers": [
-          false,
-          true,
-          false,
-          false
         ],
         "answerText": "",
         "images": [],
