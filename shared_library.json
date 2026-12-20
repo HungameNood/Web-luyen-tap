@@ -1,1739 +1,5 @@
 [
   {
-    "id": "lib_1797690097719",
-    "title": "Tin Học CK1",
-    "updatedAt": "2026-12-19T14:21:51.156Z",
-    "questionCount": 46,
-    "mcCount": 40,
-    "tfCount": 6,
-    "saCount": 0,
-    "quiz": {
-      "title": "Tin Học CK1",
-      "questions": [
-        {
-          "id": "q_1",
-          "origNum": 1,
-          "type": "mc",
-          "text": "HTML là gì?",
-          "options": [
-            "Ngôn ngữ lập trình siêu văn bản.",
-            "Ngôn ngữ thiết kế siêu văn bản.",
-            "Ngôn ngữ đánh dấu siêu văn bản.",
-            "Ngôn ngữ trình bày siêu văn bản."
-          ],
-          "answer": 2,
-          "subItems": [],
-          "answers": [],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_9",
-          "origNum": 1,
-          "type": "mc",
-          "text": "Phát biểu nào sau đây đúng?",
-          "options": [
-            "Thẻ <hr> dùng để xuống dòng trên trang web.",
-            "Tiêu đề văn bản được định dạng bởi thẻ <hx> với 7 mức tiêu đề từ <h1> đến <h7>.",
-            "Cặp thẻ <div>…</div> hay <span>…</span> tạo một khối chứa nội dung bất kì đặt ở giữa hai thẻ.",
-            "Mỗi thẻ HTML đều phải có thuộc tính."
-          ],
-          "answer": 2,
-          "subItems": [],
-          "answers": [],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_17",
-          "origNum": 1,
-          "type": "mc",
-          "text": "Khi tạo danh sách, thuộc tính type được dùng để làm gì?",
-          "options": [
-            "Xác định giá trị bắt đầu đánh số, nhận giá trị là các số nguyên.",
-            "Xác định kiểu danh sách.",
-            "Xác định kiểu kí tự đầu dòng.",
-            "Xác định kiểu đánh số, các kiểu đánh số là \"1\", \"A\", \"a\", \"I\" và \"i\"."
-          ],
-          "answer": 3,
-          "subItems": [],
-          "answers": [],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_25",
-          "origNum": 1,
-          "type": "mc",
-          "text": "Thẻ nào trong HTML được dùng để tạo liên kết?",
-          "options": [
-            "<b>.",
-            "<i>.",
-            "<a>.",
-            "<l>."
-          ],
-          "answer": 2,
-          "subItems": [],
-          "answers": [],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_29",
-          "origNum": 1,
-          "type": "mc",
-          "text": "Phát biểu nào sau đây đúng?",
-          "options": [
-            "Khi chèn ảnh, nên dùng đường dẫn tuyệt đối để tránh trường hợp tệp ảnh lưu trong máy tính bị lỗi.",
-            "Thẻ <img> là thẻ đôi, dùng để thêm ảnh vào trang web.",
-            "Khi chèn hình ảnh vào trang web, ta cần quan tâm tới dung lượng của tệp hình ảnh.",
-            "PNG là định dạng tệp ảnh đồ hoạ vectơ."
-          ],
-          "answer": 2,
-          "subItems": [],
-          "answers": [],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_35",
-          "origNum": 1,
-          "type": "mc",
-          "text": "Phát biểu nào sau đây sai?",
-          "options": [
-            "Thẻ <label> là thẻ đôi.",
-            "Dữ liệu người dùng nhập vào biểu mẫu được xử lí tại chỗ hoặc gửi về máy chủ.",
-            "Biểu mẫu hiển thị trên web và script xử lí dữ liệu đều thuộc phạm vi ngôn ngữ HTML.",
-            "Ta thường xuyên gặp các biểu mẫu khi đăng kí tài khoản, mua hàng, tìm kiếm thông tin,…"
-          ],
-          "answer": 2,
-          "subItems": [],
-          "answers": [],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_2",
-          "origNum": 2,
-          "type": "mc",
-          "text": "HTML là viết tắt của...",
-          "options": [
-            "Hyperlinks and Text Markup Language",
-            "Home Tool Markup Language",
-            "Hyper Text Markup Language",
-            "Home Text Markup Language"
-          ],
-          "answer": 2,
-          "subItems": [],
-          "answers": [],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_10",
-          "origNum": 2,
-          "type": "mc",
-          "text": "Giá trị nào trong thuộc tính style dùng để định dạng phông chữ?",
-          "options": [
-            "font-style.",
-            "font-size.",
-            "font-type.",
-            "font-family."
-          ],
-          "answer": 3,
-          "subItems": [],
-          "answers": [],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_18",
-          "origNum": 2,
-          "type": "mc",
-          "text": "Phát biểu nào sau đây đúng?",
-          "options": [
-            "Để thêm tiêu đề cho bảng, ta sử dụng thẻ <caption>, ngay trước thẻ <table>.",
-            "Các dạng danh sách trong HTML cơ bản gồm danh sách có thứ tự và danh sách không có thứ tự.",
-            "Để chọn kí tự đầu dòng, ta thiết lập giá trị của đặc tính list-style-type trong thuộc tính style bằng một trong 4 giá trị disc, circle, square và none.",
-            "Sử dụng thuộc tính con length và height của thuộc tính style để điều chỉnh kích thước của bảng."
-          ],
-          "answer": 2,
-          "subItems": [],
-          "answers": [],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_26",
-          "origNum": 2,
-          "type": "mc",
-          "text": "Trường hợp liên kết nào sau đây là liên kết ngoài?",
-          "options": [
-            "Liên kết từ một trang web tới một trang web khác trên Internet.",
-            "Liên kết tới trang web thuộc thư mục khác, dưới hai (hay nhiều) cấp.",
-            "Liên kết tới vị trí khác trong cùng trang web.",
-            "Liên kết tới trang web cùng thư mục."
-          ],
-          "answer": 0,
-          "subItems": [],
-          "answers": [],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_30",
-          "origNum": 2,
-          "type": "mc",
-          "text": "Thẻ <audio> không có thuộc tính nào sau đây?",
-          "options": [
-            "preload.",
-            "width.",
-            "muted.",
-            "autoplay."
-          ],
-          "answer": 1,
-          "subItems": [],
-          "answers": [],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_36",
-          "origNum": 2,
-          "type": "mc",
-          "text": "Phần tử fieldset của biểu mẫu được dùng để làm gì?",
-          "options": [
-            "Nhóm các phần tử có liên quan trong biểu mẫu.",
-            "Nhập dữ liệu.",
-            "Chỉ định cho trình duyệt tự động lấy dữ liệu người dùng đã nhập trước đây.",
-            "Kiểm tra tính hợp lệ của dữ liệu người dùng nhập vào."
-          ],
-          "answer": 0,
-          "subItems": [],
-          "answers": [],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_3",
-          "origNum": 3,
-          "type": "mc",
-          "text": "Phần mở rộng của trang HTML là",
-          "options": [
-            ".hltm.",
-            ".hml.",
-            ".htl.",
-            ".htm."
-          ],
-          "answer": 3,
-          "subItems": [],
-          "answers": [],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_11",
-          "origNum": 3,
-          "type": "mc",
-          "text": "Thuộc tính nào dùng để thiết lập định dạng văn bản như chọn màu sắc, phông chữ, cỡ chữ, kiểu chữ, căn lề, tạo khung,… cho một phần tử HTML?",
-          "options": [
-            "format.",
-            "style.",
-            "design.",
-            "set."
-          ],
-          "answer": 1,
-          "subItems": [],
-          "answers": [],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_19",
-          "origNum": 3,
-          "type": "mc",
-          "text": "Thẻ HTML dùng để tạo các ô dữ liệu trong bảng là",
-          "options": [
-            "<td>.",
-            "<th>.",
-            "<table>.",
-            "<tr>."
-          ],
-          "answer": 0,
-          "subItems": [],
-          "answers": [],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_27",
-          "origNum": 3,
-          "type": "mc",
-          "text": "Đoạn mã HTML dùng để tạo liên kết tới trang web https://www.google.com/ là",
-          "options": [
-            "<a url=\"https://www.google.com/\">Google</a>.",
-            "<a href=\"https://www.google.com/\">Google</a>.",
-            "<a link=\"https://www.google.com/\">Google</a>.",
-            "<a domain=\"https://www.google.com/\">Google</a>."
-          ],
-          "answer": 1,
-          "subItems": [],
-          "answers": [],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_31",
-          "origNum": 3,
-          "type": "mc",
-          "text": "Để chèn tệp âm thanh vào trang web, em sử dụng thẻ HTML nào?",
-          "options": [
-            "<sound>.",
-            "<music>.",
-            "<audio>.",
-            "<video>."
-          ],
-          "answer": 2,
-          "subItems": [],
-          "answers": [],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_37",
-          "origNum": 3,
-          "type": "mc",
-          "text": "Biểu mẫu web đầy đủ gồm mấy thành phần?",
-          "options": [
-            "2.",
-            "3.",
-            "4.",
-            "5."
-          ],
-          "answer": 0,
-          "subItems": [],
-          "answers": [],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_4",
-          "origNum": 4,
-          "type": "mc",
-          "text": "Trên trang HTML, thẻ p có ý nghĩa gì?",
-          "options": [
-            "Đoạn văn bản.",
-            "Tiêu đề trang web.",
-            "Tiêu đề văn bản.",
-            "Một câu trích dẫn ngắn."
-          ],
-          "answer": 0,
-          "subItems": [],
-          "answers": [],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_12",
-          "origNum": 4,
-          "type": "mc",
-          "text": "Trên trang HTML, giá trị màu sắc được sử dụng theo giá trị trong hệ màu nào?",
-          "options": [
-            "RBG.",
-            "CMYK.",
-            "RGB.",
-            "RYB."
-          ],
-          "answer": 2,
-          "subItems": [],
-          "answers": [],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_20",
-          "origNum": 4,
-          "type": "mc",
-          "text": "Khi định dạng tạo khung bảng, thuộc tính nhỏ độ dày của thuộc tính con border trong thuộc tính style được đặt theo",
-          "options": [
-            "%.",
-            "px.",
-            "mm.",
-            "pt."
-          ],
-          "answer": 1,
-          "subItems": [],
-          "answers": [],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_28",
-          "origNum": 4,
-          "type": "mc",
-          "text": "Đoạn mã HTML dùng để tạo liên kết từ trang homepage.html tới trang product.html trong thư mục project là BÀI 11: CHÈN TỆP TIN ĐA PHƯƠNG TIỆN VÀ KHUNG NỘI TUYẾN VÀO TRANG WEB",
-          "options": [
-            "<a href=\"project/homepage.html\">Product List</a>.",
-            "<a url=\"project/product\">Product List</a>.",
-            "<a link=\"project/product.html\">Product List</a>.",
-            "<a href=\"project/product.html\">Product List</a>."
-          ],
-          "answer": 3,
-          "subItems": [],
-          "answers": [],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_32",
-          "origNum": 4,
-          "type": "mc",
-          "text": "Trong trường hợp có nhiều video hoặc nhiều tệp âm thanh tương ứng với các định dạng khác nhau, em có thể sử dụng thẻ HTML nào để chỉ định các loại định dạng khác nhau?",
-          "options": [
-            "type.",
-            "source.",
-            "control.",
-            "form."
-          ],
-          "answer": 1,
-          "subItems": [],
-          "answers": [],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_38",
-          "origNum": 4,
-          "type": "mc",
-          "text": "Phần tử nào của biểu mẫu xác định vùng nhập dữ liệu?",
-          "options": [
-            "name.",
-            "label.",
-            "textarea.",
-            "input."
-          ],
-          "answer": 3,
-          "subItems": [],
-          "answers": [],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_5",
-          "origNum": 5,
-          "type": "mc",
-          "text": "Nội dung hiển thị chính của trang web mà người dùng nhìn thấy được đặt bên trong thẻ nào?",
-          "options": [
-            "<head>",
-            "<body>",
-            "<main>",
-            "<title>"
-          ],
-          "answer": 1,
-          "subItems": [],
-          "answers": [],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_13",
-          "origNum": 5,
-          "type": "mc",
-          "text": "Để giảm cỡ chữ, em sử dụng thẻ nào trong HTML?",
-          "options": [
-            "<small>.",
-            "<downsize>.",
-            "<sup>.",
-            "<figure>."
-          ],
-          "answer": 0,
-          "subItems": [],
-          "answers": [],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_21",
-          "origNum": 5,
-          "type": "mc",
-          "text": "Khi định dạng tạo khung bảng, thuộc tính nhỏ kiểu viền của thuộc tính con border trong thuộc tính style không nhận giá trị nào sau đây?",
-          "options": [
-            "None.",
-            "Dotted.",
-            "Shadow.",
-            "Solid."
-          ],
-          "answer": 2,
-          "subItems": [],
-          "answers": [],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_33",
-          "origNum": 5,
-          "type": "mc",
-          "text": "Để trình duyệt chạy video ngay khi hiển thị, em cần sử dụng thuộc tính nào cho thẻ <video>?",
-          "options": [
-            "autoplay.",
-            "controls.",
-            "poster.",
-            "active."
-          ],
-          "answer": 0,
-          "subItems": [],
-          "answers": [],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_39",
-          "origNum": 5,
-          "type": "mc",
-          "text": "Kiểu dữ liệu input của [ô nhập hiển thị các dấu chấm ••••••] là",
-          "options": [
-            "radio.",
-            "password.",
-            "text.",
-            "file."
-          ],
-          "answer": 1,
-          "subItems": [],
-          "answers": [],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_6",
-          "origNum": 6,
-          "type": "mc",
-          "text": "Thẻ <title> dùng để làm gì?",
-          "options": [
-            "Tạo tiêu đề cho bài viết trong trang web",
-            "Đặt tên cho tiêu đề trang hiển thị trên thẻ (tab) của trình duyệt",
-            "In đậm văn bản tiêu đề",
-            "Tạo thanh điều hướng trang web"
-          ],
-          "answer": 1,
-          "subItems": [],
-          "answers": [],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_14",
-          "origNum": 6,
-          "type": "mc",
-          "text": "Để định dạng kiểu chữ đậm và chữ màu đỏ cho tiêu đề “Lịch sử phát triển của HTML”, em cần viết mã HTML như thế nào?",
-          "options": [
-            "<h1 style=\"color:red\"><em>Lịch sử phát triển của HTML</em></h1>.",
-            "<h1 style=\"color:rgb(205, 0, 0)\"><b>Lịch sử phát triển của HTML</b></h1>.",
-            "<p style=\"color:red\"><strong>Lịch sử phát triển của HTML</strong></p>.",
-            "<h1 style=\"color:red\"><strong>Lịch sử phát triển của HTML</strong></h1>."
-          ],
-          "answer": 3,
-          "subItems": [],
-          "answers": [],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_22",
-          "origNum": 6,
-          "type": "mc",
-          "text": "Cặp thẻ nào trong HTML dùng để tạo danh sách có thứ tự?",
-          "options": [
-            "<ul></ul>.",
-            "<il></il>.",
-            "<ol></ol>.",
-            "<al></al>."
-          ],
-          "answer": 2,
-          "subItems": [],
-          "answers": [],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_34",
-          "origNum": 6,
-          "type": "mc",
-          "text": "Cho ảnh có kích thước gốc là 960 x 750 pixel. Chèn ảnh vào trang web bằng câu lệnh: <img src=\"images/daisy.png\" alt=\"Daisy\" width=\"800\"> Hỏi ảnh trong trang web có kích thước bao nhiêu? BÀI 12: TẠO BIỂU MẪU",
-          "options": [
-            "800 x 750 pixel.",
-            "800 x 590 pixel.",
-            "800 x 625 pixel.",
-            "800 x 675 pixel."
-          ],
-          "answer": 2,
-          "subItems": [],
-          "answers": [],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_40",
-          "origNum": 6,
-          "type": "mc",
-          "text": "Để tham chiếu tới dữ liệu đã nhập khi thực hiện tính toán hay gửi tới máy chủ, em cần sử dụng thuộc tính nào của phần tử input?",
-          "options": [
-            "id.",
-            "value.",
-            "name.",
-            "type."
-          ],
-          "answer": 2,
-          "subItems": [],
-          "answers": [],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_7",
-          "origNum": 7,
-          "type": "mc",
-          "text": "Phần mềm nào dùng để đọc và hiển thị các trang web HTML thành giao diện trực quan cho người dùng?",
-          "options": [
-            "Trình soạn thảo văn bản",
-            "Trình duyệt web (Google Chrome, Microsoft Edge, Firefox...)",
-            "Hệ điều hành",
-            "Phần mềm diệt virus"
-          ],
-          "answer": 1,
-          "subItems": [],
-          "answers": [],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_15",
-          "origNum": 7,
-          "type": "mc",
-          "text": "Thẻ HTML nào được sử dụng để làm đậm văn bản?",
-          "options": [
-            "<strong>",
-            "<em>",
-            "<b>",
-            "<i>"
-          ],
-          "answer": 2,
-          "subItems": [],
-          "answers": [],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_23",
-          "origNum": 7,
-          "type": "mc",
-          "text": "Để gộp ô trong cột, em sử dụng thuộc tính nào?",
-          "options": [
-            "rowspan.",
-            "colspan.",
-            "colframe.",
-            "rowsize."
-          ],
-          "answer": 0,
-          "subItems": [],
-          "answers": [],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_8",
-          "origNum": 8,
-          "type": "mc",
-          "text": "Cho đoạn mã: <meta charset=\"UTF-8\">. Thuộc tính charset=\"UTF-8\" có tác dụng gì? BÀI 8: ĐỊNH DẠNG VĂN BẢN",
-          "options": [
-            "Đặt màu nền cho trang web",
-            "Khai báo bảng mã ký tự giúp hiển thị đúng tiếng Việt có dấu",
-            "Định dạng kích thước font chữ",
-            "Chèn hình ảnh vào trang web."
-          ],
-          "answer": 1,
-          "subItems": [],
-          "answers": [],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_16",
-          "origNum": 8,
-          "type": "mc",
-          "text": "Thẻ nào được dùng để gạch dưới văn bản trong HTML? BÀI 9: TẠO DANH SÁCH, BẢNG",
-          "options": [
-            "",
-            "<ins>",
-            "<underline>",
-            "<mark>"
-          ],
-          "answer": 1,
-          "subItems": [],
-          "answers": [],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_24",
-          "origNum": 8,
-          "type": "mc",
-          "text": "Để định dạng màu nền cho bảng, em sử dụng thuộc tính nào? BÀI 10: TẠO LIÊN KẾT",
-          "options": [
-            "background.",
-            "color.",
-            "bgcolor.",
-            "tablecolor."
-          ],
-          "answer": 0,
-          "subItems": [],
-          "answers": [],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_41",
-          "origNum": 1,
-          "type": "tf",
-          "text": "Để làm việc hiệu quả với HTML và cấu trúc trang web, cần hiểu rõ về các phần tử và công cụ soạn thảo. Dưới đây là một số nhận định liên quan đến phần tử HTML và công cụ soạn thảo:",
-          "options": [],
-          "answer": null,
-          "subItems": [
-            "Phần tử <title> nằm trong phần <body> và được sử dụng để đặt tiêu đề cho trang web.",
-            "Phần mềm Notepad là một công cụ cơ bản nhưng hữu ích để soạn thảo mã HTML.",
-            "Phần tử <meta> trong phần <head> được sử dụng để cung cấp thông tin meta về trang web, như mô tả và từ khóa.",
-            "Các trang web như JSFiddle và CodePen chỉ hỗ trợ viết mã JavaScript và không hỗ trợ mã HTML."
-          ],
-          "answers": [
-            false,
-            true,
-            true,
-            false
-          ],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_42",
-          "origNum": 2,
-          "type": "tf",
-          "text": "Định dạng văn bản trong HTML giúp tạo ra trang web có bố cục rõ ràng và dễ đọc. Hãy xem xét các nhận định sau:",
-          "options": [],
-          "answer": null,
-          "subItems": [
-            "Thuộc tính của thẻ luôn phải được đặt trong cặp thẻ đóng và thẻ mở.",
-            "Các thuộc tính của thẻ HTML có thể đi kèm với các giá trị để điều chỉnh cách hiển thị nội dung.",
-            "Thẻ <p> ... </p> chỉ có thể chứa văn bản, không thể chứa các thẻ HTML khác.",
-            "Thẻ <hr> được sử dụng để tạo ra một đường kẻ ngang phân cách nội dung trên trang."
-          ],
-          "answers": [
-            false,
-            true,
-            false,
-            true
-          ],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_43",
-          "origNum": 3,
-          "type": "tf",
-          "text": "Xem xét đoạn mã HTML ngắn sau và đánh giá các nhận định dưới đây: <ul> <li>Apple</li> <li>Banana</li> </ul> <table> <tr><td>1</td><td>Item</td></tr> </table> Hãy xem xét các nhận định sau và xác định đúng hay sai:",
-          "options": [],
-          "answer": null,
-          "subItems": [
-            "Danh sách không có thứ tự được tạo bằng thẻ <ul> và các mục được định dạng bằng thẻ <li>.",
-            "Đoạn mã HTML trên không có thuộc tính border, vì vậy bảng không hiển thị đường viền.",
-            "Thẻ <td> được sử dụng để định dạng tiêu đề của bảng.",
-            "Thẻ <ul> dùng để tạo danh sách có thứ tự."
-          ],
-          "answers": [
-            true,
-            true,
-            false,
-            false
-          ],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_44",
-          "origNum": 4,
-          "type": "tf",
-          "text": "Xem xét đoạn mã HTML sau và đánh giá các nhận định dưới đây: <img src=\"images/photo.jpg\" alt=\"Ảnh đẹp\" width=\"300\"> <audio src=\"music.mp3\" controls autoplay muted></audio> <iframe src=\"https://example.com\" width=\"600\" height=\"400\"></iframe>",
-          "options": [],
-          "answer": null,
-          "subItems": [
-            "Đoạn mã <img src=\"images/photo.jpg\" alt=\"Ảnh đẹp\" width=\"300\"> sẽ hiển thị ảnh với chiều rộng 300 pixel và chiều cao tự động điều chỉnh để giữ tỷ lệ gốc của ảnh.",
-            "Thẻ <audio> trong đoạn mã sẽ phát nhạc ngay khi trang được tải, và điều khiển âm thanh sẽ không được hiển thị vì thuộc tính controls không được cung cấp.",
-            "Thẻ <iframe> trong đoạn mã sẽ chèn một trang web từ địa chỉ https://example.com vào trang hiện tại với chiều rộng 600 pixel và chiều cao 400 pixel.",
-            "Nếu đoạn mã <audio> không chỉ định thuộc tính type, trình duyệt sẽ không thể nhận diện được định dạng của tệp âm thanh và sẽ không phát âm thanh."
-          ],
-          "answers": [
-            true,
-            false,
-            true,
-            false
-          ],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_45",
-          "origNum": 5,
-          "type": "tf",
-          "text": "Khi tạo biểu mẫu trong HTML, các thuộc tính và phần tử của biểu mẫu có vai trò khác nhau. Hãy xem xét các nhận định sau và xác định chúng là đúng hay sai:",
-          "options": [],
-          "answer": null,
-          "subItems": [
-            "Để tạo một trường nhập văn bản trong biểu mẫu, bạn có thể sử dụng thẻ <input> với thuộc tính type=\"text\", và bạn có thể chỉ định một giá trị mặc định cho trường này bằng cách sử dụng thuộc tính value.",
-            "Thuộc tính method=\"GET\" trong thẻ <form> sẽ gửi dữ liệu biểu mẫu qua URL của trang đích, và dữ liệu sẽ được hiển thị trên thanh địa chỉ của trình duyệt.",
-            "Thẻ <textarea> dùng để tạo một vùng nhập văn bản có thể chứa nhiều dòng, nhưng nó không hỗ trợ việc chỉ định số lượng cột và hàng cho vùng nhập văn bản.",
-            "Thẻ <input> với type=\"file\" cho phép người dùng chọn một tệp tin từ máy tính của họ và gửi nó đến máy chủ, tuy nhiên, thuộc tính name là bắt buộc để gửi tệp tin."
-          ],
-          "answers": [
-            true,
-            true,
-            false,
-            true
-          ],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        },
-        {
-          "id": "q_46",
-          "origNum": 6,
-          "type": "tf",
-          "text": "Đoạn mã dưới đây có chức năng gì trong biểu mẫu HTML? Xem xét các nhận định sau và đánh giá đúng sai: <form action=\"submit_form.php\" method=\"post\"> <input type=\"checkbox\" id=\"newsletter\" name=\"newsletter\" value=\"subscribe\"> <label for=\"newsletter\">Nhận bản tin</label> <input type=\"submit\" value=\"Gửi\"> </form>",
-          "options": [],
-          "answer": null,
-          "subItems": [
-            "Đoạn mã trên tạo một biểu mẫu với một ô chọn và một nút gửi, cho phép người dùng đăng ký nhận bản tin.",
-            "Thuộc tính method=\"post\" trong thẻ <form> gửi dữ liệu biểu mẫu qua URL và dữ liệu không hiển thị trên thanh địa chỉ của trình duyệt.",
-            "Thẻ <label> không cần thuộc tính for để liên kết với phần tử <input>, tuy nhiên việc sử dụng thuộc tính for giúp cải thiện khả năng truy cập.",
-            "Thẻ <input type=\"checkbox\"> tạo một trường nhập văn bản cho phép người dùng nhập văn bản tự do, không phải một ô chọn."
-          ],
-          "answers": [
-            true,
-            false,
-            true,
-            false
-          ],
-          "answerText": "",
-          "images": [],
-          "tables": []
-        }
-      ]
-    },
-    "originalQuestions": [
-      {
-        "id": "q_1",
-        "origNum": 1,
-        "type": "mc",
-        "text": "HTML là gì?",
-        "options": [
-          "Ngôn ngữ lập trình siêu văn bản.",
-          "Ngôn ngữ thiết kế siêu văn bản.",
-          "Ngôn ngữ đánh dấu siêu văn bản.",
-          "Ngôn ngữ trình bày siêu văn bản."
-        ],
-        "answer": 2,
-        "subItems": [],
-        "answers": [],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_9",
-        "origNum": 1,
-        "type": "mc",
-        "text": "Phát biểu nào sau đây đúng?",
-        "options": [
-          "Thẻ <hr> dùng để xuống dòng trên trang web.",
-          "Tiêu đề văn bản được định dạng bởi thẻ <hx> với 7 mức tiêu đề từ <h1> đến <h7>.",
-          "Cặp thẻ <div>…</div> hay <span>…</span> tạo một khối chứa nội dung bất kì đặt ở giữa hai thẻ.",
-          "Mỗi thẻ HTML đều phải có thuộc tính."
-        ],
-        "answer": 2,
-        "subItems": [],
-        "answers": [],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_17",
-        "origNum": 1,
-        "type": "mc",
-        "text": "Khi tạo danh sách, thuộc tính type được dùng để làm gì?",
-        "options": [
-          "Xác định giá trị bắt đầu đánh số, nhận giá trị là các số nguyên.",
-          "Xác định kiểu danh sách.",
-          "Xác định kiểu kí tự đầu dòng.",
-          "Xác định kiểu đánh số, các kiểu đánh số là \"1\", \"A\", \"a\", \"I\" và \"i\"."
-        ],
-        "answer": 3,
-        "subItems": [],
-        "answers": [],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_25",
-        "origNum": 1,
-        "type": "mc",
-        "text": "Thẻ nào trong HTML được dùng để tạo liên kết?",
-        "options": [
-          "<b>.",
-          "<i>.",
-          "<a>.",
-          "<l>."
-        ],
-        "answer": 2,
-        "subItems": [],
-        "answers": [],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_29",
-        "origNum": 1,
-        "type": "mc",
-        "text": "Phát biểu nào sau đây đúng?",
-        "options": [
-          "Khi chèn ảnh, nên dùng đường dẫn tuyệt đối để tránh trường hợp tệp ảnh lưu trong máy tính bị lỗi.",
-          "Thẻ <img> là thẻ đôi, dùng để thêm ảnh vào trang web.",
-          "Khi chèn hình ảnh vào trang web, ta cần quan tâm tới dung lượng của tệp hình ảnh.",
-          "PNG là định dạng tệp ảnh đồ hoạ vectơ."
-        ],
-        "answer": 2,
-        "subItems": [],
-        "answers": [],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_35",
-        "origNum": 1,
-        "type": "mc",
-        "text": "Phát biểu nào sau đây sai?",
-        "options": [
-          "Thẻ <label> là thẻ đôi.",
-          "Dữ liệu người dùng nhập vào biểu mẫu được xử lí tại chỗ hoặc gửi về máy chủ.",
-          "Biểu mẫu hiển thị trên web và script xử lí dữ liệu đều thuộc phạm vi ngôn ngữ HTML.",
-          "Ta thường xuyên gặp các biểu mẫu khi đăng kí tài khoản, mua hàng, tìm kiếm thông tin,…"
-        ],
-        "answer": 2,
-        "subItems": [],
-        "answers": [],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_2",
-        "origNum": 2,
-        "type": "mc",
-        "text": "HTML là viết tắt của...",
-        "options": [
-          "Hyperlinks and Text Markup Language",
-          "Home Tool Markup Language",
-          "Hyper Text Markup Language",
-          "Home Text Markup Language"
-        ],
-        "answer": 2,
-        "subItems": [],
-        "answers": [],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_10",
-        "origNum": 2,
-        "type": "mc",
-        "text": "Giá trị nào trong thuộc tính style dùng để định dạng phông chữ?",
-        "options": [
-          "font-style.",
-          "font-size.",
-          "font-type.",
-          "font-family."
-        ],
-        "answer": 3,
-        "subItems": [],
-        "answers": [],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_18",
-        "origNum": 2,
-        "type": "mc",
-        "text": "Phát biểu nào sau đây đúng?",
-        "options": [
-          "Để thêm tiêu đề cho bảng, ta sử dụng thẻ <caption>, ngay trước thẻ <table>.",
-          "Các dạng danh sách trong HTML cơ bản gồm danh sách có thứ tự và danh sách không có thứ tự.",
-          "Để chọn kí tự đầu dòng, ta thiết lập giá trị của đặc tính list-style-type trong thuộc tính style bằng một trong 4 giá trị disc, circle, square và none.",
-          "Sử dụng thuộc tính con length và height của thuộc tính style để điều chỉnh kích thước của bảng."
-        ],
-        "answer": 2,
-        "subItems": [],
-        "answers": [],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_26",
-        "origNum": 2,
-        "type": "mc",
-        "text": "Trường hợp liên kết nào sau đây là liên kết ngoài?",
-        "options": [
-          "Liên kết từ một trang web tới một trang web khác trên Internet.",
-          "Liên kết tới trang web thuộc thư mục khác, dưới hai (hay nhiều) cấp.",
-          "Liên kết tới vị trí khác trong cùng trang web.",
-          "Liên kết tới trang web cùng thư mục."
-        ],
-        "answer": 0,
-        "subItems": [],
-        "answers": [],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_30",
-        "origNum": 2,
-        "type": "mc",
-        "text": "Thẻ <audio> không có thuộc tính nào sau đây?",
-        "options": [
-          "preload.",
-          "width.",
-          "muted.",
-          "autoplay."
-        ],
-        "answer": 1,
-        "subItems": [],
-        "answers": [],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_36",
-        "origNum": 2,
-        "type": "mc",
-        "text": "Phần tử fieldset của biểu mẫu được dùng để làm gì?",
-        "options": [
-          "Nhóm các phần tử có liên quan trong biểu mẫu.",
-          "Nhập dữ liệu.",
-          "Chỉ định cho trình duyệt tự động lấy dữ liệu người dùng đã nhập trước đây.",
-          "Kiểm tra tính hợp lệ của dữ liệu người dùng nhập vào."
-        ],
-        "answer": 0,
-        "subItems": [],
-        "answers": [],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_3",
-        "origNum": 3,
-        "type": "mc",
-        "text": "Phần mở rộng của trang HTML là",
-        "options": [
-          ".hltm.",
-          ".hml.",
-          ".htl.",
-          ".htm."
-        ],
-        "answer": 3,
-        "subItems": [],
-        "answers": [],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_11",
-        "origNum": 3,
-        "type": "mc",
-        "text": "Thuộc tính nào dùng để thiết lập định dạng văn bản như chọn màu sắc, phông chữ, cỡ chữ, kiểu chữ, căn lề, tạo khung,… cho một phần tử HTML?",
-        "options": [
-          "format.",
-          "style.",
-          "design.",
-          "set."
-        ],
-        "answer": 1,
-        "subItems": [],
-        "answers": [],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_19",
-        "origNum": 3,
-        "type": "mc",
-        "text": "Thẻ HTML dùng để tạo các ô dữ liệu trong bảng là",
-        "options": [
-          "<td>.",
-          "<th>.",
-          "<table>.",
-          "<tr>."
-        ],
-        "answer": 0,
-        "subItems": [],
-        "answers": [],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_27",
-        "origNum": 3,
-        "type": "mc",
-        "text": "Đoạn mã HTML dùng để tạo liên kết tới trang web https://www.google.com/ là",
-        "options": [
-          "<a url=\"https://www.google.com/\">Google</a>.",
-          "<a href=\"https://www.google.com/\">Google</a>.",
-          "<a link=\"https://www.google.com/\">Google</a>.",
-          "<a domain=\"https://www.google.com/\">Google</a>."
-        ],
-        "answer": 1,
-        "subItems": [],
-        "answers": [],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_31",
-        "origNum": 3,
-        "type": "mc",
-        "text": "Để chèn tệp âm thanh vào trang web, em sử dụng thẻ HTML nào?",
-        "options": [
-          "<sound>.",
-          "<music>.",
-          "<audio>.",
-          "<video>."
-        ],
-        "answer": 2,
-        "subItems": [],
-        "answers": [],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_37",
-        "origNum": 3,
-        "type": "mc",
-        "text": "Biểu mẫu web đầy đủ gồm mấy thành phần?",
-        "options": [
-          "2.",
-          "3.",
-          "4.",
-          "5."
-        ],
-        "answer": 0,
-        "subItems": [],
-        "answers": [],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_4",
-        "origNum": 4,
-        "type": "mc",
-        "text": "Trên trang HTML, thẻ p có ý nghĩa gì?",
-        "options": [
-          "Đoạn văn bản.",
-          "Tiêu đề trang web.",
-          "Tiêu đề văn bản.",
-          "Một câu trích dẫn ngắn."
-        ],
-        "answer": 0,
-        "subItems": [],
-        "answers": [],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_12",
-        "origNum": 4,
-        "type": "mc",
-        "text": "Trên trang HTML, giá trị màu sắc được sử dụng theo giá trị trong hệ màu nào?",
-        "options": [
-          "RBG.",
-          "CMYK.",
-          "RGB.",
-          "RYB."
-        ],
-        "answer": 2,
-        "subItems": [],
-        "answers": [],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_20",
-        "origNum": 4,
-        "type": "mc",
-        "text": "Khi định dạng tạo khung bảng, thuộc tính nhỏ độ dày của thuộc tính con border trong thuộc tính style được đặt theo",
-        "options": [
-          "%.",
-          "px.",
-          "mm.",
-          "pt."
-        ],
-        "answer": 1,
-        "subItems": [],
-        "answers": [],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_28",
-        "origNum": 4,
-        "type": "mc",
-        "text": "Đoạn mã HTML dùng để tạo liên kết từ trang homepage.html tới trang product.html trong thư mục project là BÀI 11: CHÈN TỆP TIN ĐA PHƯƠNG TIỆN VÀ KHUNG NỘI TUYẾN VÀO TRANG WEB",
-        "options": [
-          "<a href=\"project/homepage.html\">Product List</a>.",
-          "<a url=\"project/product\">Product List</a>.",
-          "<a link=\"project/product.html\">Product List</a>.",
-          "<a href=\"project/product.html\">Product List</a>."
-        ],
-        "answer": 3,
-        "subItems": [],
-        "answers": [],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_32",
-        "origNum": 4,
-        "type": "mc",
-        "text": "Trong trường hợp có nhiều video hoặc nhiều tệp âm thanh tương ứng với các định dạng khác nhau, em có thể sử dụng thẻ HTML nào để chỉ định các loại định dạng khác nhau?",
-        "options": [
-          "type.",
-          "source.",
-          "control.",
-          "form."
-        ],
-        "answer": 1,
-        "subItems": [],
-        "answers": [],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_38",
-        "origNum": 4,
-        "type": "mc",
-        "text": "Phần tử nào của biểu mẫu xác định vùng nhập dữ liệu?",
-        "options": [
-          "name.",
-          "label.",
-          "textarea.",
-          "input."
-        ],
-        "answer": 3,
-        "subItems": [],
-        "answers": [],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_5",
-        "origNum": 5,
-        "type": "mc",
-        "text": "Nội dung hiển thị chính của trang web mà người dùng nhìn thấy được đặt bên trong thẻ nào?",
-        "options": [
-          "<head>",
-          "<body>",
-          "<main>",
-          "<title>"
-        ],
-        "answer": 1,
-        "subItems": [],
-        "answers": [],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_13",
-        "origNum": 5,
-        "type": "mc",
-        "text": "Để giảm cỡ chữ, em sử dụng thẻ nào trong HTML?",
-        "options": [
-          "<small>.",
-          "<downsize>.",
-          "<sup>.",
-          "<figure>."
-        ],
-        "answer": 0,
-        "subItems": [],
-        "answers": [],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_21",
-        "origNum": 5,
-        "type": "mc",
-        "text": "Khi định dạng tạo khung bảng, thuộc tính nhỏ kiểu viền của thuộc tính con border trong thuộc tính style không nhận giá trị nào sau đây?",
-        "options": [
-          "None.",
-          "Dotted.",
-          "Shadow.",
-          "Solid."
-        ],
-        "answer": 2,
-        "subItems": [],
-        "answers": [],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_33",
-        "origNum": 5,
-        "type": "mc",
-        "text": "Để trình duyệt chạy video ngay khi hiển thị, em cần sử dụng thuộc tính nào cho thẻ <video>?",
-        "options": [
-          "autoplay.",
-          "controls.",
-          "poster.",
-          "active."
-        ],
-        "answer": 0,
-        "subItems": [],
-        "answers": [],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_39",
-        "origNum": 5,
-        "type": "mc",
-        "text": "Kiểu dữ liệu input của [ô nhập hiển thị các dấu chấm ••••••] là",
-        "options": [
-          "radio.",
-          "password.",
-          "text.",
-          "file."
-        ],
-        "answer": 1,
-        "subItems": [],
-        "answers": [],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_6",
-        "origNum": 6,
-        "type": "mc",
-        "text": "Thẻ <title> dùng để làm gì?",
-        "options": [
-          "Tạo tiêu đề cho bài viết trong trang web",
-          "Đặt tên cho tiêu đề trang hiển thị trên thẻ (tab) của trình duyệt",
-          "In đậm văn bản tiêu đề",
-          "Tạo thanh điều hướng trang web"
-        ],
-        "answer": 1,
-        "subItems": [],
-        "answers": [],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_14",
-        "origNum": 6,
-        "type": "mc",
-        "text": "Để định dạng kiểu chữ đậm và chữ màu đỏ cho tiêu đề “Lịch sử phát triển của HTML”, em cần viết mã HTML như thế nào?",
-        "options": [
-          "<h1 style=\"color:red\"><em>Lịch sử phát triển của HTML</em></h1>.",
-          "<h1 style=\"color:rgb(205, 0, 0)\"><b>Lịch sử phát triển của HTML</b></h1>.",
-          "<p style=\"color:red\"><strong>Lịch sử phát triển của HTML</strong></p>.",
-          "<h1 style=\"color:red\"><strong>Lịch sử phát triển của HTML</strong></h1>."
-        ],
-        "answer": 3,
-        "subItems": [],
-        "answers": [],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_22",
-        "origNum": 6,
-        "type": "mc",
-        "text": "Cặp thẻ nào trong HTML dùng để tạo danh sách có thứ tự?",
-        "options": [
-          "<ul></ul>.",
-          "<il></il>.",
-          "<ol></ol>.",
-          "<al></al>."
-        ],
-        "answer": 2,
-        "subItems": [],
-        "answers": [],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_34",
-        "origNum": 6,
-        "type": "mc",
-        "text": "Cho ảnh có kích thước gốc là 960 x 750 pixel. Chèn ảnh vào trang web bằng câu lệnh: <img src=\"images/daisy.png\" alt=\"Daisy\" width=\"800\"> Hỏi ảnh trong trang web có kích thước bao nhiêu? BÀI 12: TẠO BIỂU MẪU",
-        "options": [
-          "800 x 750 pixel.",
-          "800 x 590 pixel.",
-          "800 x 625 pixel.",
-          "800 x 675 pixel."
-        ],
-        "answer": 2,
-        "subItems": [],
-        "answers": [],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_40",
-        "origNum": 6,
-        "type": "mc",
-        "text": "Để tham chiếu tới dữ liệu đã nhập khi thực hiện tính toán hay gửi tới máy chủ, em cần sử dụng thuộc tính nào của phần tử input?",
-        "options": [
-          "id.",
-          "value.",
-          "name.",
-          "type."
-        ],
-        "answer": 2,
-        "subItems": [],
-        "answers": [],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_7",
-        "origNum": 7,
-        "type": "mc",
-        "text": "Phần mềm nào dùng để đọc và hiển thị các trang web HTML thành giao diện trực quan cho người dùng?",
-        "options": [
-          "Trình soạn thảo văn bản",
-          "Trình duyệt web (Google Chrome, Microsoft Edge, Firefox...)",
-          "Hệ điều hành",
-          "Phần mềm diệt virus"
-        ],
-        "answer": 1,
-        "subItems": [],
-        "answers": [],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_15",
-        "origNum": 7,
-        "type": "mc",
-        "text": "Thẻ HTML nào được sử dụng để làm đậm văn bản?",
-        "options": [
-          "<strong>",
-          "<em>",
-          "<b>",
-          "<i>"
-        ],
-        "answer": 2,
-        "subItems": [],
-        "answers": [],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_23",
-        "origNum": 7,
-        "type": "mc",
-        "text": "Để gộp ô trong cột, em sử dụng thuộc tính nào?",
-        "options": [
-          "rowspan.",
-          "colspan.",
-          "colframe.",
-          "rowsize."
-        ],
-        "answer": 0,
-        "subItems": [],
-        "answers": [],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_8",
-        "origNum": 8,
-        "type": "mc",
-        "text": "Cho đoạn mã: <meta charset=\"UTF-8\">. Thuộc tính charset=\"UTF-8\" có tác dụng gì? BÀI 8: ĐỊNH DẠNG VĂN BẢN",
-        "options": [
-          "Đặt màu nền cho trang web",
-          "Khai báo bảng mã ký tự giúp hiển thị đúng tiếng Việt có dấu",
-          "Định dạng kích thước font chữ",
-          "Chèn hình ảnh vào trang web."
-        ],
-        "answer": 1,
-        "subItems": [],
-        "answers": [],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_16",
-        "origNum": 8,
-        "type": "mc",
-        "text": "Thẻ nào được dùng để gạch dưới văn bản trong HTML? BÀI 9: TẠO DANH SÁCH, BẢNG",
-        "options": [
-          "",
-          "<ins>",
-          "<underline>",
-          "<mark>"
-        ],
-        "answer": 1,
-        "subItems": [],
-        "answers": [],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_24",
-        "origNum": 8,
-        "type": "mc",
-        "text": "Để định dạng màu nền cho bảng, em sử dụng thuộc tính nào? BÀI 10: TẠO LIÊN KẾT",
-        "options": [
-          "background.",
-          "color.",
-          "bgcolor.",
-          "tablecolor."
-        ],
-        "answer": 0,
-        "subItems": [],
-        "answers": [],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_41",
-        "origNum": 1,
-        "type": "tf",
-        "text": "Để làm việc hiệu quả với HTML và cấu trúc trang web, cần hiểu rõ về các phần tử và công cụ soạn thảo. Dưới đây là một số nhận định liên quan đến phần tử HTML và công cụ soạn thảo:",
-        "options": [],
-        "answer": null,
-        "subItems": [
-          "Phần tử <title> nằm trong phần <body> và được sử dụng để đặt tiêu đề cho trang web.",
-          "Phần mềm Notepad là một công cụ cơ bản nhưng hữu ích để soạn thảo mã HTML.",
-          "Phần tử <meta> trong phần <head> được sử dụng để cung cấp thông tin meta về trang web, như mô tả và từ khóa.",
-          "Các trang web như JSFiddle và CodePen chỉ hỗ trợ viết mã JavaScript và không hỗ trợ mã HTML."
-        ],
-        "answers": [
-          false,
-          true,
-          true,
-          false
-        ],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_42",
-        "origNum": 2,
-        "type": "tf",
-        "text": "Định dạng văn bản trong HTML giúp tạo ra trang web có bố cục rõ ràng và dễ đọc. Hãy xem xét các nhận định sau:",
-        "options": [],
-        "answer": null,
-        "subItems": [
-          "Thuộc tính của thẻ luôn phải được đặt trong cặp thẻ đóng và thẻ mở.",
-          "Các thuộc tính của thẻ HTML có thể đi kèm với các giá trị để điều chỉnh cách hiển thị nội dung.",
-          "Thẻ <p> ... </p> chỉ có thể chứa văn bản, không thể chứa các thẻ HTML khác.",
-          "Thẻ <hr> được sử dụng để tạo ra một đường kẻ ngang phân cách nội dung trên trang."
-        ],
-        "answers": [
-          false,
-          true,
-          false,
-          true
-        ],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_43",
-        "origNum": 3,
-        "type": "tf",
-        "text": "Xem xét đoạn mã HTML ngắn sau và đánh giá các nhận định dưới đây: <ul> <li>Apple</li> <li>Banana</li> </ul> <table> <tr><td>1</td><td>Item</td></tr> </table> Hãy xem xét các nhận định sau và xác định đúng hay sai:",
-        "options": [],
-        "answer": null,
-        "subItems": [
-          "Danh sách không có thứ tự được tạo bằng thẻ <ul> và các mục được định dạng bằng thẻ <li>.",
-          "Đoạn mã HTML trên không có thuộc tính border, vì vậy bảng không hiển thị đường viền.",
-          "Thẻ <td> được sử dụng để định dạng tiêu đề của bảng.",
-          "Thẻ <ul> dùng để tạo danh sách có thứ tự."
-        ],
-        "answers": [
-          true,
-          true,
-          false,
-          false
-        ],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_44",
-        "origNum": 4,
-        "type": "tf",
-        "text": "Xem xét đoạn mã HTML sau và đánh giá các nhận định dưới đây: <img src=\"images/photo.jpg\" alt=\"Ảnh đẹp\" width=\"300\"> <audio src=\"music.mp3\" controls autoplay muted></audio> <iframe src=\"https://example.com\" width=\"600\" height=\"400\"></iframe>",
-        "options": [],
-        "answer": null,
-        "subItems": [
-          "Đoạn mã <img src=\"images/photo.jpg\" alt=\"Ảnh đẹp\" width=\"300\"> sẽ hiển thị ảnh với chiều rộng 300 pixel và chiều cao tự động điều chỉnh để giữ tỷ lệ gốc của ảnh.",
-          "Thẻ <audio> trong đoạn mã sẽ phát nhạc ngay khi trang được tải, và điều khiển âm thanh sẽ không được hiển thị vì thuộc tính controls không được cung cấp.",
-          "Thẻ <iframe> trong đoạn mã sẽ chèn một trang web từ địa chỉ https://example.com vào trang hiện tại với chiều rộng 600 pixel và chiều cao 400 pixel.",
-          "Nếu đoạn mã <audio> không chỉ định thuộc tính type, trình duyệt sẽ không thể nhận diện được định dạng của tệp âm thanh và sẽ không phát âm thanh."
-        ],
-        "answers": [
-          true,
-          false,
-          true,
-          false
-        ],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_45",
-        "origNum": 5,
-        "type": "tf",
-        "text": "Khi tạo biểu mẫu trong HTML, các thuộc tính và phần tử của biểu mẫu có vai trò khác nhau. Hãy xem xét các nhận định sau và xác định chúng là đúng hay sai:",
-        "options": [],
-        "answer": null,
-        "subItems": [
-          "Để tạo một trường nhập văn bản trong biểu mẫu, bạn có thể sử dụng thẻ <input> với thuộc tính type=\"text\", và bạn có thể chỉ định một giá trị mặc định cho trường này bằng cách sử dụng thuộc tính value.",
-          "Thuộc tính method=\"GET\" trong thẻ <form> sẽ gửi dữ liệu biểu mẫu qua URL của trang đích, và dữ liệu sẽ được hiển thị trên thanh địa chỉ của trình duyệt.",
-          "Thẻ <textarea> dùng để tạo một vùng nhập văn bản có thể chứa nhiều dòng, nhưng nó không hỗ trợ việc chỉ định số lượng cột và hàng cho vùng nhập văn bản.",
-          "Thẻ <input> với type=\"file\" cho phép người dùng chọn một tệp tin từ máy tính của họ và gửi nó đến máy chủ, tuy nhiên, thuộc tính name là bắt buộc để gửi tệp tin."
-        ],
-        "answers": [
-          true,
-          true,
-          false,
-          true
-        ],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      },
-      {
-        "id": "q_46",
-        "origNum": 6,
-        "type": "tf",
-        "text": "Đoạn mã dưới đây có chức năng gì trong biểu mẫu HTML? Xem xét các nhận định sau và đánh giá đúng sai: <form action=\"submit_form.php\" method=\"post\"> <input type=\"checkbox\" id=\"newsletter\" name=\"newsletter\" value=\"subscribe\"> <label for=\"newsletter\">Nhận bản tin</label> <input type=\"submit\" value=\"Gửi\"> </form>",
-        "options": [],
-        "answer": null,
-        "subItems": [
-          "Đoạn mã trên tạo một biểu mẫu với một ô chọn và một nút gửi, cho phép người dùng đăng ký nhận bản tin.",
-          "Thuộc tính method=\"post\" trong thẻ <form> gửi dữ liệu biểu mẫu qua URL và dữ liệu không hiển thị trên thanh địa chỉ của trình duyệt.",
-          "Thẻ <label> không cần thuộc tính for để liên kết với phần tử <input>, tuy nhiên việc sử dụng thuộc tính for giúp cải thiện khả năng truy cập.",
-          "Thẻ <input type=\"checkbox\"> tạo một trường nhập văn bản cho phép người dùng nhập văn bản tự do, không phải một ô chọn."
-        ],
-        "answers": [
-          true,
-          false,
-          true,
-          false
-        ],
-        "answerText": "",
-        "images": [],
-        "tables": []
-      }
-    ],
-    "important": false,
-    "isShared": true
-  },
-  {
     "id": "lib_1797589220003",
     "title": "Lịch sử CK1",
     "updatedAt": "2026-12-19T13:56:48.637Z",
@@ -3603,6 +1869,1740 @@
           false,
           true,
           false,
+          false
+        ],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      }
+    ],
+    "important": false,
+    "isShared": true
+  },
+  {
+    "id": "lib_1797690097719",
+    "title": "Tin Học CK1",
+    "updatedAt": "2026-12-20T07:03:28.091Z",
+    "questionCount": 46,
+    "mcCount": 40,
+    "tfCount": 6,
+    "saCount": 0,
+    "quiz": {
+      "title": "Tin Học CK1",
+      "questions": [
+        {
+          "id": "q_1",
+          "origNum": 1,
+          "type": "mc",
+          "text": "HTML là gì?",
+          "options": [
+            "Ngôn ngữ lập trình siêu văn bản.",
+            "Ngôn ngữ thiết kế siêu văn bản.",
+            "Ngôn ngữ đánh dấu siêu văn bản.",
+            "Ngôn ngữ trình bày siêu văn bản."
+          ],
+          "answer": 2,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_9",
+          "origNum": 1,
+          "type": "mc",
+          "text": "Phát biểu nào sau đây đúng?",
+          "options": [
+            "Thẻ <hr> dùng để xuống dòng trên trang web.",
+            "Tiêu đề văn bản được định dạng bởi thẻ <hx> với 7 mức tiêu đề từ <h1> đến <h7>.",
+            "Cặp thẻ <div>…</div> hay <span>…</span> tạo một khối chứa nội dung bất kì đặt ở giữa hai thẻ.",
+            "Mỗi thẻ HTML đều phải có thuộc tính."
+          ],
+          "answer": 2,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_17",
+          "origNum": 1,
+          "type": "mc",
+          "text": "Khi tạo danh sách, thuộc tính type được dùng để làm gì?",
+          "options": [
+            "Xác định giá trị bắt đầu đánh số, nhận giá trị là các số nguyên.",
+            "Xác định kiểu danh sách.",
+            "Xác định kiểu kí tự đầu dòng.",
+            "Xác định kiểu đánh số, các kiểu đánh số là \"1\", \"A\", \"a\", \"I\" và \"i\"."
+          ],
+          "answer": 3,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_25",
+          "origNum": 1,
+          "type": "mc",
+          "text": "Thẻ nào trong HTML được dùng để tạo liên kết?",
+          "options": [
+            "<b>.",
+            "<i>.",
+            "<a>.",
+            "<l>."
+          ],
+          "answer": 2,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_29",
+          "origNum": 1,
+          "type": "mc",
+          "text": "Phát biểu nào sau đây đúng?",
+          "options": [
+            "Khi chèn ảnh, nên dùng đường dẫn tuyệt đối để tránh trường hợp tệp ảnh lưu trong máy tính bị lỗi.",
+            "Thẻ <img> là thẻ đôi, dùng để thêm ảnh vào trang web.",
+            "Khi chèn hình ảnh vào trang web, ta cần quan tâm tới dung lượng của tệp hình ảnh.",
+            "PNG là định dạng tệp ảnh đồ hoạ vectơ."
+          ],
+          "answer": 2,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_35",
+          "origNum": 1,
+          "type": "mc",
+          "text": "Phát biểu nào sau đây sai?",
+          "options": [
+            "Thẻ <label> là thẻ đôi.",
+            "Dữ liệu người dùng nhập vào biểu mẫu được xử lí tại chỗ hoặc gửi về máy chủ.",
+            "Biểu mẫu hiển thị trên web và script xử lí dữ liệu đều thuộc phạm vi ngôn ngữ HTML.",
+            "Ta thường xuyên gặp các biểu mẫu khi đăng kí tài khoản, mua hàng, tìm kiếm thông tin,…"
+          ],
+          "answer": 2,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_2",
+          "origNum": 2,
+          "type": "mc",
+          "text": "HTML là viết tắt của...",
+          "options": [
+            "Hyperlinks and Text Markup Language",
+            "Home Tool Markup Language",
+            "Hyper Text Markup Language",
+            "Home Text Markup Language"
+          ],
+          "answer": 2,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_10",
+          "origNum": 2,
+          "type": "mc",
+          "text": "Giá trị nào trong thuộc tính style dùng để định dạng phông chữ?",
+          "options": [
+            "font-style.",
+            "font-size.",
+            "font-type.",
+            "font-family."
+          ],
+          "answer": 3,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_18",
+          "origNum": 2,
+          "type": "mc",
+          "text": "Phát biểu nào sau đây đúng?",
+          "options": [
+            "Để thêm tiêu đề cho bảng, ta sử dụng thẻ <caption>, ngay trước thẻ <table>.",
+            "Các dạng danh sách trong HTML cơ bản gồm danh sách có thứ tự và danh sách không có thứ tự.",
+            "Để chọn kí tự đầu dòng, ta thiết lập giá trị của đặc tính list-style-type trong thuộc tính style bằng một trong 4 giá trị disc, circle, square và none.",
+            "Sử dụng thuộc tính con length và height của thuộc tính style để điều chỉnh kích thước của bảng."
+          ],
+          "answer": 2,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_26",
+          "origNum": 2,
+          "type": "mc",
+          "text": "Trường hợp liên kết nào sau đây là liên kết ngoài?",
+          "options": [
+            "Liên kết từ một trang web tới một trang web khác trên Internet.",
+            "Liên kết tới trang web thuộc thư mục khác, dưới hai (hay nhiều) cấp.",
+            "Liên kết tới vị trí khác trong cùng trang web.",
+            "Liên kết tới trang web cùng thư mục."
+          ],
+          "answer": 0,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_30",
+          "origNum": 2,
+          "type": "mc",
+          "text": "Thẻ <audio> không có thuộc tính nào sau đây?",
+          "options": [
+            "preload.",
+            "width.",
+            "muted.",
+            "autoplay."
+          ],
+          "answer": 1,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_36",
+          "origNum": 2,
+          "type": "mc",
+          "text": "Phần tử fieldset của biểu mẫu được dùng để làm gì?",
+          "options": [
+            "Nhóm các phần tử có liên quan trong biểu mẫu.",
+            "Nhập dữ liệu.",
+            "Chỉ định cho trình duyệt tự động lấy dữ liệu người dùng đã nhập trước đây.",
+            "Kiểm tra tính hợp lệ của dữ liệu người dùng nhập vào."
+          ],
+          "answer": 0,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_3",
+          "origNum": 3,
+          "type": "mc",
+          "text": "Phần mở rộng của trang HTML là",
+          "options": [
+            ".hltm.",
+            ".hml.",
+            ".htl.",
+            ".htm."
+          ],
+          "answer": 3,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_11",
+          "origNum": 3,
+          "type": "mc",
+          "text": "Thuộc tính nào dùng để thiết lập định dạng văn bản như chọn màu sắc, phông chữ, cỡ chữ, kiểu chữ, căn lề, tạo khung,… cho một phần tử HTML?",
+          "options": [
+            "format.",
+            "style.",
+            "design.",
+            "set."
+          ],
+          "answer": 1,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_19",
+          "origNum": 3,
+          "type": "mc",
+          "text": "Thẻ HTML dùng để tạo các ô dữ liệu trong bảng là",
+          "options": [
+            "<td>.",
+            "<th>.",
+            "<table>.",
+            "<tr>."
+          ],
+          "answer": 0,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_27",
+          "origNum": 3,
+          "type": "mc",
+          "text": "Đoạn mã HTML dùng để tạo liên kết tới trang web https://www.google.com/ là",
+          "options": [
+            "<a url=\"https://www.google.com/\">Google</a>.",
+            "<a href=\"https://www.google.com/\">Google</a>.",
+            "<a link=\"https://www.google.com/\">Google</a>.",
+            "<a domain=\"https://www.google.com/\">Google</a>."
+          ],
+          "answer": 1,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_31",
+          "origNum": 3,
+          "type": "mc",
+          "text": "Để chèn tệp âm thanh vào trang web, em sử dụng thẻ HTML nào?",
+          "options": [
+            "<sound>.",
+            "<music>.",
+            "<audio>.",
+            "<video>."
+          ],
+          "answer": 2,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_37",
+          "origNum": 3,
+          "type": "mc",
+          "text": "Biểu mẫu web đầy đủ gồm mấy thành phần?",
+          "options": [
+            "2.",
+            "3.",
+            "4.",
+            "5."
+          ],
+          "answer": 0,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_4",
+          "origNum": 4,
+          "type": "mc",
+          "text": "Trên trang HTML, thẻ p có ý nghĩa gì?",
+          "options": [
+            "Đoạn văn bản.",
+            "Tiêu đề trang web.",
+            "Tiêu đề văn bản.",
+            "Một câu trích dẫn ngắn."
+          ],
+          "answer": 0,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_12",
+          "origNum": 4,
+          "type": "mc",
+          "text": "Trên trang HTML, giá trị màu sắc được sử dụng theo giá trị trong hệ màu nào?",
+          "options": [
+            "RBG.",
+            "CMYK.",
+            "RGB.",
+            "RYB."
+          ],
+          "answer": 2,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_20",
+          "origNum": 4,
+          "type": "mc",
+          "text": "Khi định dạng tạo khung bảng, thuộc tính nhỏ độ dày của thuộc tính con border trong thuộc tính style được đặt theo",
+          "options": [
+            "%.",
+            "px.",
+            "mm.",
+            "pt."
+          ],
+          "answer": 1,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_28",
+          "origNum": 4,
+          "type": "mc",
+          "text": "Đoạn mã HTML dùng để tạo liên kết từ trang homepage.html tới trang product.html trong thư mục project là BÀI 11: CHÈN TỆP TIN ĐA PHƯƠNG TIỆN VÀ KHUNG NỘI TUYẾN VÀO TRANG WEB",
+          "options": [
+            "<a href=\"project/homepage.html\">Product List</a>.",
+            "<a url=\"project/product\">Product List</a>.",
+            "<a link=\"project/product.html\">Product List</a>.",
+            "<a href=\"project/product.html\">Product List</a>."
+          ],
+          "answer": 3,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_32",
+          "origNum": 4,
+          "type": "mc",
+          "text": "Trong trường hợp có nhiều video hoặc nhiều tệp âm thanh tương ứng với các định dạng khác nhau, em có thể sử dụng thẻ HTML nào để chỉ định các loại định dạng khác nhau?",
+          "options": [
+            "type.",
+            "source.",
+            "control.",
+            "form."
+          ],
+          "answer": 1,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_38",
+          "origNum": 4,
+          "type": "mc",
+          "text": "Phần tử nào của biểu mẫu xác định vùng nhập dữ liệu?",
+          "options": [
+            "name.",
+            "label.",
+            "textarea.",
+            "input."
+          ],
+          "answer": 3,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_5",
+          "origNum": 5,
+          "type": "mc",
+          "text": "Nội dung hiển thị chính của trang web mà người dùng nhìn thấy được đặt bên trong thẻ nào?",
+          "options": [
+            "<head>",
+            "<body>",
+            "<main>",
+            "<title>"
+          ],
+          "answer": 1,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_13",
+          "origNum": 5,
+          "type": "mc",
+          "text": "Để giảm cỡ chữ, em sử dụng thẻ nào trong HTML?",
+          "options": [
+            "<small>.",
+            "<downsize>.",
+            "<sup>.",
+            "<figure>."
+          ],
+          "answer": 0,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_21",
+          "origNum": 5,
+          "type": "mc",
+          "text": "Khi định dạng tạo khung bảng, thuộc tính nhỏ kiểu viền của thuộc tính con border trong thuộc tính style không nhận giá trị nào sau đây?",
+          "options": [
+            "None.",
+            "Dotted.",
+            "Shadow.",
+            "Solid."
+          ],
+          "answer": 2,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_33",
+          "origNum": 5,
+          "type": "mc",
+          "text": "Để trình duyệt chạy video ngay khi hiển thị, em cần sử dụng thuộc tính nào cho thẻ <video>?",
+          "options": [
+            "autoplay.",
+            "controls.",
+            "poster.",
+            "active."
+          ],
+          "answer": 0,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_39",
+          "origNum": 5,
+          "type": "mc",
+          "text": "Kiểu dữ liệu input của [ô nhập hiển thị các dấu chấm ••••••] là",
+          "options": [
+            "radio.",
+            "password.",
+            "text.",
+            "file."
+          ],
+          "answer": 1,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_6",
+          "origNum": 6,
+          "type": "mc",
+          "text": "Thẻ <title> dùng để làm gì?",
+          "options": [
+            "Tạo tiêu đề cho bài viết trong trang web",
+            "Đặt tên cho tiêu đề trang hiển thị trên thẻ (tab) của trình duyệt",
+            "In đậm văn bản tiêu đề",
+            "Tạo thanh điều hướng trang web"
+          ],
+          "answer": 1,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_14",
+          "origNum": 6,
+          "type": "mc",
+          "text": "Để định dạng kiểu chữ đậm và chữ màu đỏ cho tiêu đề “Lịch sử phát triển của HTML”, em cần viết mã HTML như thế nào?",
+          "options": [
+            "<h1 style=\"color:red\"><em>Lịch sử phát triển của HTML</em></h1>.",
+            "<h1 style=\"color:rgb(205, 0, 0)\"><b>Lịch sử phát triển của HTML</b></h1>.",
+            "<p style=\"color:red\"><strong>Lịch sử phát triển của HTML</strong></p>.",
+            "<h1 style=\"color:red\"><strong>Lịch sử phát triển của HTML</strong></h1>."
+          ],
+          "answer": 3,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_22",
+          "origNum": 6,
+          "type": "mc",
+          "text": "Cặp thẻ nào trong HTML dùng để tạo danh sách có thứ tự?",
+          "options": [
+            "<ul></ul>.",
+            "<il></il>.",
+            "<ol></ol>.",
+            "<al></al>."
+          ],
+          "answer": 2,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_34",
+          "origNum": 6,
+          "type": "mc",
+          "text": "Cho ảnh có kích thước gốc là 960 x 750 pixel. Chèn ảnh vào trang web bằng câu lệnh: <img src=\"images/daisy.png\" alt=\"Daisy\" width=\"800\"> Hỏi ảnh trong trang web có kích thước bao nhiêu? BÀI 12: TẠO BIỂU MẪU",
+          "options": [
+            "800 x 750 pixel.",
+            "800 x 590 pixel.",
+            "800 x 625 pixel.",
+            "800 x 675 pixel."
+          ],
+          "answer": 2,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_40",
+          "origNum": 6,
+          "type": "mc",
+          "text": "Để tham chiếu tới dữ liệu đã nhập khi thực hiện tính toán hay gửi tới máy chủ, em cần sử dụng thuộc tính nào của phần tử input?",
+          "options": [
+            "id.",
+            "value.",
+            "name.",
+            "type."
+          ],
+          "answer": 2,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_7",
+          "origNum": 7,
+          "type": "mc",
+          "text": "Phần mềm nào dùng để đọc và hiển thị các trang web HTML thành giao diện trực quan cho người dùng?",
+          "options": [
+            "Trình soạn thảo văn bản",
+            "Trình duyệt web (Google Chrome, Microsoft Edge, Firefox...)",
+            "Hệ điều hành",
+            "Phần mềm diệt virus"
+          ],
+          "answer": 1,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_15",
+          "origNum": 7,
+          "type": "mc",
+          "text": "Thẻ HTML nào được sử dụng để làm đậm văn bản?",
+          "options": [
+            "<strong>",
+            "<em>",
+            "<b>",
+            "<i>"
+          ],
+          "answer": 2,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_23",
+          "origNum": 7,
+          "type": "mc",
+          "text": "Để gộp ô trong cột, em sử dụng thuộc tính nào?",
+          "options": [
+            "rowspan.",
+            "colspan.",
+            "colframe.",
+            "rowsize."
+          ],
+          "answer": 1,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_8",
+          "origNum": 8,
+          "type": "mc",
+          "text": "Cho đoạn mã: <meta charset=\"UTF-8\">. Thuộc tính charset=\"UTF-8\" có tác dụng gì? BÀI 8: ĐỊNH DẠNG VĂN BẢN",
+          "options": [
+            "Đặt màu nền cho trang web",
+            "Khai báo bảng mã ký tự giúp hiển thị đúng tiếng Việt có dấu",
+            "Định dạng kích thước font chữ",
+            "Chèn hình ảnh vào trang web."
+          ],
+          "answer": 1,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_16",
+          "origNum": 8,
+          "type": "mc",
+          "text": "Thẻ nào được dùng để gạch dưới văn bản trong HTML? BÀI 9: TẠO DANH SÁCH, BẢNG",
+          "options": [
+            "<u>",
+            "<ins>",
+            "<underline>",
+            "<mark>"
+          ],
+          "answer": 0,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_24",
+          "origNum": 8,
+          "type": "mc",
+          "text": "Để định dạng màu nền cho bảng, em sử dụng thuộc tính nào? BÀI 10: TẠO LIÊN KẾT",
+          "options": [
+            "background.",
+            "color.",
+            "bgcolor.",
+            "tablecolor."
+          ],
+          "answer": 2,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_41",
+          "origNum": 1,
+          "type": "tf",
+          "text": "Để làm việc hiệu quả với HTML và cấu trúc trang web, cần hiểu rõ về các phần tử và công cụ soạn thảo. Dưới đây là một số nhận định liên quan đến phần tử HTML và công cụ soạn thảo:",
+          "options": [],
+          "answer": null,
+          "subItems": [
+            "Phần tử <title> nằm trong phần <body> và được sử dụng để đặt tiêu đề cho trang web.",
+            "Phần mềm Notepad là một công cụ cơ bản nhưng hữu ích để soạn thảo mã HTML.",
+            "Phần tử <meta> trong phần <head> được sử dụng để cung cấp thông tin meta về trang web, như mô tả và từ khóa.",
+            "Các trang web như JSFiddle và CodePen chỉ hỗ trợ viết mã JavaScript và không hỗ trợ mã HTML."
+          ],
+          "answers": [
+            false,
+            true,
+            true,
+            false
+          ],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_42",
+          "origNum": 2,
+          "type": "tf",
+          "text": "Định dạng văn bản trong HTML giúp tạo ra trang web có bố cục rõ ràng và dễ đọc. Hãy xem xét các nhận định sau:",
+          "options": [],
+          "answer": null,
+          "subItems": [
+            "Thuộc tính của thẻ luôn phải được đặt trong cặp thẻ đóng và thẻ mở.",
+            "Các thuộc tính của thẻ HTML có thể đi kèm với các giá trị để điều chỉnh cách hiển thị nội dung.",
+            "Thẻ <p> ... </p> chỉ có thể chứa văn bản, không thể chứa các thẻ HTML khác.",
+            "Thẻ <hr> được sử dụng để tạo ra một đường kẻ ngang phân cách nội dung trên trang."
+          ],
+          "answers": [
+            false,
+            true,
+            false,
+            true
+          ],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_43",
+          "origNum": 3,
+          "type": "tf",
+          "text": "Xem xét đoạn mã HTML ngắn sau và đánh giá các nhận định dưới đây: <ul> <li>Apple</li> <li>Banana</li> </ul> <table> <tr><td>1</td><td>Item</td></tr> </table> Hãy xem xét các nhận định sau và xác định đúng hay sai:",
+          "options": [],
+          "answer": null,
+          "subItems": [
+            "Danh sách không có thứ tự được tạo bằng thẻ <ul> và các mục được định dạng bằng thẻ <li>.",
+            "Đoạn mã HTML trên không có thuộc tính border, vì vậy bảng không hiển thị đường viền.",
+            "Thẻ <td> được sử dụng để định dạng tiêu đề của bảng.",
+            "Thẻ <ul> dùng để tạo danh sách có thứ tự."
+          ],
+          "answers": [
+            true,
+            true,
+            false,
+            false
+          ],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_44",
+          "origNum": 4,
+          "type": "tf",
+          "text": "Xem xét đoạn mã HTML sau và đánh giá các nhận định dưới đây: <img src=\"images/photo.jpg\" alt=\"Ảnh đẹp\" width=\"300\"> <audio src=\"music.mp3\" controls autoplay muted></audio> <iframe src=\"https://example.com\" width=\"600\" height=\"400\"></iframe>",
+          "options": [],
+          "answer": null,
+          "subItems": [
+            "Đoạn mã <img src=\"images/photo.jpg\" alt=\"Ảnh đẹp\" width=\"300\"> sẽ hiển thị ảnh với chiều rộng 300 pixel và chiều cao tự động điều chỉnh để giữ tỷ lệ gốc của ảnh.",
+            "Thẻ <audio> trong đoạn mã sẽ phát nhạc ngay khi trang được tải, và điều khiển âm thanh sẽ không được hiển thị vì thuộc tính controls không được cung cấp.",
+            "Thẻ <iframe> trong đoạn mã sẽ chèn một trang web từ địa chỉ https://example.com vào trang hiện tại với chiều rộng 600 pixel và chiều cao 400 pixel.",
+            "Nếu đoạn mã <audio> không chỉ định thuộc tính type, trình duyệt sẽ không thể nhận diện được định dạng của tệp âm thanh và sẽ không phát âm thanh."
+          ],
+          "answers": [
+            true,
+            false,
+            true,
+            false
+          ],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_45",
+          "origNum": 5,
+          "type": "tf",
+          "text": "Khi tạo biểu mẫu trong HTML, các thuộc tính và phần tử của biểu mẫu có vai trò khác nhau. Hãy xem xét các nhận định sau và xác định chúng là đúng hay sai:",
+          "options": [],
+          "answer": null,
+          "subItems": [
+            "Để tạo một trường nhập văn bản trong biểu mẫu, bạn có thể sử dụng thẻ <input> với thuộc tính type=\"text\", và bạn có thể chỉ định một giá trị mặc định cho trường này bằng cách sử dụng thuộc tính value.",
+            "Thuộc tính method=\"GET\" trong thẻ <form> sẽ gửi dữ liệu biểu mẫu qua URL của trang đích, và dữ liệu sẽ được hiển thị trên thanh địa chỉ của trình duyệt.",
+            "Thẻ <textarea> dùng để tạo một vùng nhập văn bản có thể chứa nhiều dòng, nhưng nó không hỗ trợ việc chỉ định số lượng cột và hàng cho vùng nhập văn bản.",
+            "Thẻ <input> với type=\"file\" cho phép người dùng chọn một tệp tin từ máy tính của họ và gửi nó đến máy chủ, tuy nhiên, thuộc tính name là bắt buộc để gửi tệp tin."
+          ],
+          "answers": [
+            true,
+            true,
+            false,
+            true
+          ],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_46",
+          "origNum": 6,
+          "type": "tf",
+          "text": "Đoạn mã dưới đây có chức năng gì trong biểu mẫu HTML? Xem xét các nhận định sau và đánh giá đúng sai: <form action=\"submit_form.php\" method=\"post\"> <input type=\"checkbox\" id=\"newsletter\" name=\"newsletter\" value=\"subscribe\"> <label for=\"newsletter\">Nhận bản tin</label> <input type=\"submit\" value=\"Gửi\"> </form>",
+          "options": [],
+          "answer": null,
+          "subItems": [
+            "Đoạn mã trên tạo một biểu mẫu với một ô chọn và một nút gửi, cho phép người dùng đăng ký nhận bản tin.",
+            "Thuộc tính method=\"post\" trong thẻ <form> gửi dữ liệu biểu mẫu qua URL và dữ liệu không hiển thị trên thanh địa chỉ của trình duyệt.",
+            "Thẻ <label> không cần thuộc tính for để liên kết với phần tử <input>, tuy nhiên việc sử dụng thuộc tính for giúp cải thiện khả năng truy cập.",
+            "Thẻ <input type=\"checkbox\"> tạo một trường nhập văn bản cho phép người dùng nhập văn bản tự do, không phải một ô chọn."
+          ],
+          "answers": [
+            true,
+            false,
+            true,
+            false
+          ],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        }
+      ]
+    },
+    "originalQuestions": [
+      {
+        "id": "q_1",
+        "origNum": 1,
+        "type": "mc",
+        "text": "HTML là gì?",
+        "options": [
+          "Ngôn ngữ lập trình siêu văn bản.",
+          "Ngôn ngữ thiết kế siêu văn bản.",
+          "Ngôn ngữ đánh dấu siêu văn bản.",
+          "Ngôn ngữ trình bày siêu văn bản."
+        ],
+        "answer": 2,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_9",
+        "origNum": 1,
+        "type": "mc",
+        "text": "Phát biểu nào sau đây đúng?",
+        "options": [
+          "Thẻ <hr> dùng để xuống dòng trên trang web.",
+          "Tiêu đề văn bản được định dạng bởi thẻ <hx> với 7 mức tiêu đề từ <h1> đến <h7>.",
+          "Cặp thẻ <div>…</div> hay <span>…</span> tạo một khối chứa nội dung bất kì đặt ở giữa hai thẻ.",
+          "Mỗi thẻ HTML đều phải có thuộc tính."
+        ],
+        "answer": 2,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_17",
+        "origNum": 1,
+        "type": "mc",
+        "text": "Khi tạo danh sách, thuộc tính type được dùng để làm gì?",
+        "options": [
+          "Xác định giá trị bắt đầu đánh số, nhận giá trị là các số nguyên.",
+          "Xác định kiểu danh sách.",
+          "Xác định kiểu kí tự đầu dòng.",
+          "Xác định kiểu đánh số, các kiểu đánh số là \"1\", \"A\", \"a\", \"I\" và \"i\"."
+        ],
+        "answer": 3,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_25",
+        "origNum": 1,
+        "type": "mc",
+        "text": "Thẻ nào trong HTML được dùng để tạo liên kết?",
+        "options": [
+          "<b>.",
+          "<i>.",
+          "<a>.",
+          "<l>."
+        ],
+        "answer": 2,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_29",
+        "origNum": 1,
+        "type": "mc",
+        "text": "Phát biểu nào sau đây đúng?",
+        "options": [
+          "Khi chèn ảnh, nên dùng đường dẫn tuyệt đối để tránh trường hợp tệp ảnh lưu trong máy tính bị lỗi.",
+          "Thẻ <img> là thẻ đôi, dùng để thêm ảnh vào trang web.",
+          "Khi chèn hình ảnh vào trang web, ta cần quan tâm tới dung lượng của tệp hình ảnh.",
+          "PNG là định dạng tệp ảnh đồ hoạ vectơ."
+        ],
+        "answer": 2,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_35",
+        "origNum": 1,
+        "type": "mc",
+        "text": "Phát biểu nào sau đây sai?",
+        "options": [
+          "Thẻ <label> là thẻ đôi.",
+          "Dữ liệu người dùng nhập vào biểu mẫu được xử lí tại chỗ hoặc gửi về máy chủ.",
+          "Biểu mẫu hiển thị trên web và script xử lí dữ liệu đều thuộc phạm vi ngôn ngữ HTML.",
+          "Ta thường xuyên gặp các biểu mẫu khi đăng kí tài khoản, mua hàng, tìm kiếm thông tin,…"
+        ],
+        "answer": 2,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_2",
+        "origNum": 2,
+        "type": "mc",
+        "text": "HTML là viết tắt của...",
+        "options": [
+          "Hyperlinks and Text Markup Language",
+          "Home Tool Markup Language",
+          "Hyper Text Markup Language",
+          "Home Text Markup Language"
+        ],
+        "answer": 2,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_10",
+        "origNum": 2,
+        "type": "mc",
+        "text": "Giá trị nào trong thuộc tính style dùng để định dạng phông chữ?",
+        "options": [
+          "font-style.",
+          "font-size.",
+          "font-type.",
+          "font-family."
+        ],
+        "answer": 3,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_18",
+        "origNum": 2,
+        "type": "mc",
+        "text": "Phát biểu nào sau đây đúng?",
+        "options": [
+          "Để thêm tiêu đề cho bảng, ta sử dụng thẻ <caption>, ngay trước thẻ <table>.",
+          "Các dạng danh sách trong HTML cơ bản gồm danh sách có thứ tự và danh sách không có thứ tự.",
+          "Để chọn kí tự đầu dòng, ta thiết lập giá trị của đặc tính list-style-type trong thuộc tính style bằng một trong 4 giá trị disc, circle, square và none.",
+          "Sử dụng thuộc tính con length và height của thuộc tính style để điều chỉnh kích thước của bảng."
+        ],
+        "answer": 2,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_26",
+        "origNum": 2,
+        "type": "mc",
+        "text": "Trường hợp liên kết nào sau đây là liên kết ngoài?",
+        "options": [
+          "Liên kết từ một trang web tới một trang web khác trên Internet.",
+          "Liên kết tới trang web thuộc thư mục khác, dưới hai (hay nhiều) cấp.",
+          "Liên kết tới vị trí khác trong cùng trang web.",
+          "Liên kết tới trang web cùng thư mục."
+        ],
+        "answer": 0,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_30",
+        "origNum": 2,
+        "type": "mc",
+        "text": "Thẻ <audio> không có thuộc tính nào sau đây?",
+        "options": [
+          "preload.",
+          "width.",
+          "muted.",
+          "autoplay."
+        ],
+        "answer": 1,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_36",
+        "origNum": 2,
+        "type": "mc",
+        "text": "Phần tử fieldset của biểu mẫu được dùng để làm gì?",
+        "options": [
+          "Nhóm các phần tử có liên quan trong biểu mẫu.",
+          "Nhập dữ liệu.",
+          "Chỉ định cho trình duyệt tự động lấy dữ liệu người dùng đã nhập trước đây.",
+          "Kiểm tra tính hợp lệ của dữ liệu người dùng nhập vào."
+        ],
+        "answer": 0,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_3",
+        "origNum": 3,
+        "type": "mc",
+        "text": "Phần mở rộng của trang HTML là",
+        "options": [
+          ".hltm.",
+          ".hml.",
+          ".htl.",
+          ".htm."
+        ],
+        "answer": 3,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_11",
+        "origNum": 3,
+        "type": "mc",
+        "text": "Thuộc tính nào dùng để thiết lập định dạng văn bản như chọn màu sắc, phông chữ, cỡ chữ, kiểu chữ, căn lề, tạo khung,… cho một phần tử HTML?",
+        "options": [
+          "format.",
+          "style.",
+          "design.",
+          "set."
+        ],
+        "answer": 1,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_19",
+        "origNum": 3,
+        "type": "mc",
+        "text": "Thẻ HTML dùng để tạo các ô dữ liệu trong bảng là",
+        "options": [
+          "<td>.",
+          "<th>.",
+          "<table>.",
+          "<tr>."
+        ],
+        "answer": 0,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_27",
+        "origNum": 3,
+        "type": "mc",
+        "text": "Đoạn mã HTML dùng để tạo liên kết tới trang web https://www.google.com/ là",
+        "options": [
+          "<a url=\"https://www.google.com/\">Google</a>.",
+          "<a href=\"https://www.google.com/\">Google</a>.",
+          "<a link=\"https://www.google.com/\">Google</a>.",
+          "<a domain=\"https://www.google.com/\">Google</a>."
+        ],
+        "answer": 1,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_31",
+        "origNum": 3,
+        "type": "mc",
+        "text": "Để chèn tệp âm thanh vào trang web, em sử dụng thẻ HTML nào?",
+        "options": [
+          "<sound>.",
+          "<music>.",
+          "<audio>.",
+          "<video>."
+        ],
+        "answer": 2,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_37",
+        "origNum": 3,
+        "type": "mc",
+        "text": "Biểu mẫu web đầy đủ gồm mấy thành phần?",
+        "options": [
+          "2.",
+          "3.",
+          "4.",
+          "5."
+        ],
+        "answer": 0,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_4",
+        "origNum": 4,
+        "type": "mc",
+        "text": "Trên trang HTML, thẻ p có ý nghĩa gì?",
+        "options": [
+          "Đoạn văn bản.",
+          "Tiêu đề trang web.",
+          "Tiêu đề văn bản.",
+          "Một câu trích dẫn ngắn."
+        ],
+        "answer": 0,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_12",
+        "origNum": 4,
+        "type": "mc",
+        "text": "Trên trang HTML, giá trị màu sắc được sử dụng theo giá trị trong hệ màu nào?",
+        "options": [
+          "RBG.",
+          "CMYK.",
+          "RGB.",
+          "RYB."
+        ],
+        "answer": 2,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_20",
+        "origNum": 4,
+        "type": "mc",
+        "text": "Khi định dạng tạo khung bảng, thuộc tính nhỏ độ dày của thuộc tính con border trong thuộc tính style được đặt theo",
+        "options": [
+          "%.",
+          "px.",
+          "mm.",
+          "pt."
+        ],
+        "answer": 1,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_28",
+        "origNum": 4,
+        "type": "mc",
+        "text": "Đoạn mã HTML dùng để tạo liên kết từ trang homepage.html tới trang product.html trong thư mục project là BÀI 11: CHÈN TỆP TIN ĐA PHƯƠNG TIỆN VÀ KHUNG NỘI TUYẾN VÀO TRANG WEB",
+        "options": [
+          "<a href=\"project/homepage.html\">Product List</a>.",
+          "<a url=\"project/product\">Product List</a>.",
+          "<a link=\"project/product.html\">Product List</a>.",
+          "<a href=\"project/product.html\">Product List</a>."
+        ],
+        "answer": 3,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_32",
+        "origNum": 4,
+        "type": "mc",
+        "text": "Trong trường hợp có nhiều video hoặc nhiều tệp âm thanh tương ứng với các định dạng khác nhau, em có thể sử dụng thẻ HTML nào để chỉ định các loại định dạng khác nhau?",
+        "options": [
+          "type.",
+          "source.",
+          "control.",
+          "form."
+        ],
+        "answer": 1,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_38",
+        "origNum": 4,
+        "type": "mc",
+        "text": "Phần tử nào của biểu mẫu xác định vùng nhập dữ liệu?",
+        "options": [
+          "name.",
+          "label.",
+          "textarea.",
+          "input."
+        ],
+        "answer": 3,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_5",
+        "origNum": 5,
+        "type": "mc",
+        "text": "Nội dung hiển thị chính của trang web mà người dùng nhìn thấy được đặt bên trong thẻ nào?",
+        "options": [
+          "<head>",
+          "<body>",
+          "<main>",
+          "<title>"
+        ],
+        "answer": 1,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_13",
+        "origNum": 5,
+        "type": "mc",
+        "text": "Để giảm cỡ chữ, em sử dụng thẻ nào trong HTML?",
+        "options": [
+          "<small>.",
+          "<downsize>.",
+          "<sup>.",
+          "<figure>."
+        ],
+        "answer": 0,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_21",
+        "origNum": 5,
+        "type": "mc",
+        "text": "Khi định dạng tạo khung bảng, thuộc tính nhỏ kiểu viền của thuộc tính con border trong thuộc tính style không nhận giá trị nào sau đây?",
+        "options": [
+          "None.",
+          "Dotted.",
+          "Shadow.",
+          "Solid."
+        ],
+        "answer": 2,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_33",
+        "origNum": 5,
+        "type": "mc",
+        "text": "Để trình duyệt chạy video ngay khi hiển thị, em cần sử dụng thuộc tính nào cho thẻ <video>?",
+        "options": [
+          "autoplay.",
+          "controls.",
+          "poster.",
+          "active."
+        ],
+        "answer": 0,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_39",
+        "origNum": 5,
+        "type": "mc",
+        "text": "Kiểu dữ liệu input của [ô nhập hiển thị các dấu chấm ••••••] là",
+        "options": [
+          "radio.",
+          "password.",
+          "text.",
+          "file."
+        ],
+        "answer": 1,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_6",
+        "origNum": 6,
+        "type": "mc",
+        "text": "Thẻ <title> dùng để làm gì?",
+        "options": [
+          "Tạo tiêu đề cho bài viết trong trang web",
+          "Đặt tên cho tiêu đề trang hiển thị trên thẻ (tab) của trình duyệt",
+          "In đậm văn bản tiêu đề",
+          "Tạo thanh điều hướng trang web"
+        ],
+        "answer": 1,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_14",
+        "origNum": 6,
+        "type": "mc",
+        "text": "Để định dạng kiểu chữ đậm và chữ màu đỏ cho tiêu đề “Lịch sử phát triển của HTML”, em cần viết mã HTML như thế nào?",
+        "options": [
+          "<h1 style=\"color:red\"><em>Lịch sử phát triển của HTML</em></h1>.",
+          "<h1 style=\"color:rgb(205, 0, 0)\"><b>Lịch sử phát triển của HTML</b></h1>.",
+          "<p style=\"color:red\"><strong>Lịch sử phát triển của HTML</strong></p>.",
+          "<h1 style=\"color:red\"><strong>Lịch sử phát triển của HTML</strong></h1>."
+        ],
+        "answer": 3,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_22",
+        "origNum": 6,
+        "type": "mc",
+        "text": "Cặp thẻ nào trong HTML dùng để tạo danh sách có thứ tự?",
+        "options": [
+          "<ul></ul>.",
+          "<il></il>.",
+          "<ol></ol>.",
+          "<al></al>."
+        ],
+        "answer": 2,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_34",
+        "origNum": 6,
+        "type": "mc",
+        "text": "Cho ảnh có kích thước gốc là 960 x 750 pixel. Chèn ảnh vào trang web bằng câu lệnh: <img src=\"images/daisy.png\" alt=\"Daisy\" width=\"800\"> Hỏi ảnh trong trang web có kích thước bao nhiêu? BÀI 12: TẠO BIỂU MẪU",
+        "options": [
+          "800 x 750 pixel.",
+          "800 x 590 pixel.",
+          "800 x 625 pixel.",
+          "800 x 675 pixel."
+        ],
+        "answer": 2,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_40",
+        "origNum": 6,
+        "type": "mc",
+        "text": "Để tham chiếu tới dữ liệu đã nhập khi thực hiện tính toán hay gửi tới máy chủ, em cần sử dụng thuộc tính nào của phần tử input?",
+        "options": [
+          "id.",
+          "value.",
+          "name.",
+          "type."
+        ],
+        "answer": 2,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_7",
+        "origNum": 7,
+        "type": "mc",
+        "text": "Phần mềm nào dùng để đọc và hiển thị các trang web HTML thành giao diện trực quan cho người dùng?",
+        "options": [
+          "Trình soạn thảo văn bản",
+          "Trình duyệt web (Google Chrome, Microsoft Edge, Firefox...)",
+          "Hệ điều hành",
+          "Phần mềm diệt virus"
+        ],
+        "answer": 1,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_15",
+        "origNum": 7,
+        "type": "mc",
+        "text": "Thẻ HTML nào được sử dụng để làm đậm văn bản?",
+        "options": [
+          "<strong>",
+          "<em>",
+          "<b>",
+          "<i>"
+        ],
+        "answer": 2,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_23",
+        "origNum": 7,
+        "type": "mc",
+        "text": "Để gộp ô trong cột, em sử dụng thuộc tính nào?",
+        "options": [
+          "rowspan.",
+          "colspan.",
+          "colframe.",
+          "rowsize."
+        ],
+        "answer": 0,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_8",
+        "origNum": 8,
+        "type": "mc",
+        "text": "Cho đoạn mã: <meta charset=\"UTF-8\">. Thuộc tính charset=\"UTF-8\" có tác dụng gì? BÀI 8: ĐỊNH DẠNG VĂN BẢN",
+        "options": [
+          "Đặt màu nền cho trang web",
+          "Khai báo bảng mã ký tự giúp hiển thị đúng tiếng Việt có dấu",
+          "Định dạng kích thước font chữ",
+          "Chèn hình ảnh vào trang web."
+        ],
+        "answer": 1,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_16",
+        "origNum": 8,
+        "type": "mc",
+        "text": "Thẻ nào được dùng để gạch dưới văn bản trong HTML? BÀI 9: TẠO DANH SÁCH, BẢNG",
+        "options": [
+          "",
+          "<ins>",
+          "<underline>",
+          "<mark>"
+        ],
+        "answer": 1,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_24",
+        "origNum": 8,
+        "type": "mc",
+        "text": "Để định dạng màu nền cho bảng, em sử dụng thuộc tính nào? BÀI 10: TẠO LIÊN KẾT",
+        "options": [
+          "background.",
+          "color.",
+          "bgcolor.",
+          "tablecolor."
+        ],
+        "answer": 0,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_41",
+        "origNum": 1,
+        "type": "tf",
+        "text": "Để làm việc hiệu quả với HTML và cấu trúc trang web, cần hiểu rõ về các phần tử và công cụ soạn thảo. Dưới đây là một số nhận định liên quan đến phần tử HTML và công cụ soạn thảo:",
+        "options": [],
+        "answer": null,
+        "subItems": [
+          "Phần tử <title> nằm trong phần <body> và được sử dụng để đặt tiêu đề cho trang web.",
+          "Phần mềm Notepad là một công cụ cơ bản nhưng hữu ích để soạn thảo mã HTML.",
+          "Phần tử <meta> trong phần <head> được sử dụng để cung cấp thông tin meta về trang web, như mô tả và từ khóa.",
+          "Các trang web như JSFiddle và CodePen chỉ hỗ trợ viết mã JavaScript và không hỗ trợ mã HTML."
+        ],
+        "answers": [
+          false,
+          true,
+          true,
+          false
+        ],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_42",
+        "origNum": 2,
+        "type": "tf",
+        "text": "Định dạng văn bản trong HTML giúp tạo ra trang web có bố cục rõ ràng và dễ đọc. Hãy xem xét các nhận định sau:",
+        "options": [],
+        "answer": null,
+        "subItems": [
+          "Thuộc tính của thẻ luôn phải được đặt trong cặp thẻ đóng và thẻ mở.",
+          "Các thuộc tính của thẻ HTML có thể đi kèm với các giá trị để điều chỉnh cách hiển thị nội dung.",
+          "Thẻ <p> ... </p> chỉ có thể chứa văn bản, không thể chứa các thẻ HTML khác.",
+          "Thẻ <hr> được sử dụng để tạo ra một đường kẻ ngang phân cách nội dung trên trang."
+        ],
+        "answers": [
+          false,
+          true,
+          false,
+          true
+        ],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_43",
+        "origNum": 3,
+        "type": "tf",
+        "text": "Xem xét đoạn mã HTML ngắn sau và đánh giá các nhận định dưới đây: <ul> <li>Apple</li> <li>Banana</li> </ul> <table> <tr><td>1</td><td>Item</td></tr> </table> Hãy xem xét các nhận định sau và xác định đúng hay sai:",
+        "options": [],
+        "answer": null,
+        "subItems": [
+          "Danh sách không có thứ tự được tạo bằng thẻ <ul> và các mục được định dạng bằng thẻ <li>.",
+          "Đoạn mã HTML trên không có thuộc tính border, vì vậy bảng không hiển thị đường viền.",
+          "Thẻ <td> được sử dụng để định dạng tiêu đề của bảng.",
+          "Thẻ <ul> dùng để tạo danh sách có thứ tự."
+        ],
+        "answers": [
+          true,
+          true,
+          false,
+          false
+        ],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_44",
+        "origNum": 4,
+        "type": "tf",
+        "text": "Xem xét đoạn mã HTML sau và đánh giá các nhận định dưới đây: <img src=\"images/photo.jpg\" alt=\"Ảnh đẹp\" width=\"300\"> <audio src=\"music.mp3\" controls autoplay muted></audio> <iframe src=\"https://example.com\" width=\"600\" height=\"400\"></iframe>",
+        "options": [],
+        "answer": null,
+        "subItems": [
+          "Đoạn mã <img src=\"images/photo.jpg\" alt=\"Ảnh đẹp\" width=\"300\"> sẽ hiển thị ảnh với chiều rộng 300 pixel và chiều cao tự động điều chỉnh để giữ tỷ lệ gốc của ảnh.",
+          "Thẻ <audio> trong đoạn mã sẽ phát nhạc ngay khi trang được tải, và điều khiển âm thanh sẽ không được hiển thị vì thuộc tính controls không được cung cấp.",
+          "Thẻ <iframe> trong đoạn mã sẽ chèn một trang web từ địa chỉ https://example.com vào trang hiện tại với chiều rộng 600 pixel và chiều cao 400 pixel.",
+          "Nếu đoạn mã <audio> không chỉ định thuộc tính type, trình duyệt sẽ không thể nhận diện được định dạng của tệp âm thanh và sẽ không phát âm thanh."
+        ],
+        "answers": [
+          true,
+          false,
+          true,
+          false
+        ],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_45",
+        "origNum": 5,
+        "type": "tf",
+        "text": "Khi tạo biểu mẫu trong HTML, các thuộc tính và phần tử của biểu mẫu có vai trò khác nhau. Hãy xem xét các nhận định sau và xác định chúng là đúng hay sai:",
+        "options": [],
+        "answer": null,
+        "subItems": [
+          "Để tạo một trường nhập văn bản trong biểu mẫu, bạn có thể sử dụng thẻ <input> với thuộc tính type=\"text\", và bạn có thể chỉ định một giá trị mặc định cho trường này bằng cách sử dụng thuộc tính value.",
+          "Thuộc tính method=\"GET\" trong thẻ <form> sẽ gửi dữ liệu biểu mẫu qua URL của trang đích, và dữ liệu sẽ được hiển thị trên thanh địa chỉ của trình duyệt.",
+          "Thẻ <textarea> dùng để tạo một vùng nhập văn bản có thể chứa nhiều dòng, nhưng nó không hỗ trợ việc chỉ định số lượng cột và hàng cho vùng nhập văn bản.",
+          "Thẻ <input> với type=\"file\" cho phép người dùng chọn một tệp tin từ máy tính của họ và gửi nó đến máy chủ, tuy nhiên, thuộc tính name là bắt buộc để gửi tệp tin."
+        ],
+        "answers": [
+          true,
+          true,
+          false,
+          true
+        ],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_46",
+        "origNum": 6,
+        "type": "tf",
+        "text": "Đoạn mã dưới đây có chức năng gì trong biểu mẫu HTML? Xem xét các nhận định sau và đánh giá đúng sai: <form action=\"submit_form.php\" method=\"post\"> <input type=\"checkbox\" id=\"newsletter\" name=\"newsletter\" value=\"subscribe\"> <label for=\"newsletter\">Nhận bản tin</label> <input type=\"submit\" value=\"Gửi\"> </form>",
+        "options": [],
+        "answer": null,
+        "subItems": [
+          "Đoạn mã trên tạo một biểu mẫu với một ô chọn và một nút gửi, cho phép người dùng đăng ký nhận bản tin.",
+          "Thuộc tính method=\"post\" trong thẻ <form> gửi dữ liệu biểu mẫu qua URL và dữ liệu không hiển thị trên thanh địa chỉ của trình duyệt.",
+          "Thẻ <label> không cần thuộc tính for để liên kết với phần tử <input>, tuy nhiên việc sử dụng thuộc tính for giúp cải thiện khả năng truy cập.",
+          "Thẻ <input type=\"checkbox\"> tạo một trường nhập văn bản cho phép người dùng nhập văn bản tự do, không phải một ô chọn."
+        ],
+        "answers": [
+          true,
+          false,
+          true,
           false
         ],
         "answerText": "",
