@@ -5842,7 +5842,7 @@
   {
     "id": "lib_1797688616804",
     "title": "Địa Lí CK1",
-    "updatedAt": "2026-12-19T14:09:32.393Z",
+    "updatedAt": "2026-12-27T04:47:15.518Z",
     "questionCount": 64,
     "mcCount": 50,
     "tfCount": 14,
@@ -6905,7 +6905,7 @@
             true,
             true,
             false,
-            false
+            true
           ],
           "answerText": "",
           "images": [],
@@ -8130,7 +8130,7 @@
           true,
           true,
           false,
-          false
+          true
         ],
         "answerText": "",
         "images": [],
