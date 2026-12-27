@@ -1882,7 +1882,7 @@
   {
     "id": "lib_1797690097719",
     "title": "Tin Học CK1",
-    "updatedAt": "2026-12-20T07:03:28.091Z",
+    "updatedAt": "2026-12-27T05:23:19.172Z",
     "questionCount": 46,
     "mcCount": 40,
     "tfCount": 6,
@@ -3410,7 +3410,7 @@
           "colframe.",
           "rowsize."
         ],
-        "answer": 0,
+        "answer": 1,
         "subItems": [],
         "answers": [],
         "answerText": "",
@@ -3441,12 +3441,12 @@
         "type": "mc",
         "text": "Thẻ nào được dùng để gạch dưới văn bản trong HTML? BÀI 9: TẠO DANH SÁCH, BẢNG",
         "options": [
-          "",
+          "<u>",
           "<ins>",
           "<underline>",
           "<mark>"
         ],
-        "answer": 1,
+        "answer": 0,
         "subItems": [],
         "answers": [],
         "answerText": "",
@@ -3464,7 +3464,7 @@
           "bgcolor.",
           "tablecolor."
         ],
-        "answer": 0,
+        "answer": 2,
         "subItems": [],
         "answers": [],
         "answerText": "",
