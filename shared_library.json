@@ -5470,7 +5470,7 @@
   {
     "id": "lib_1797688665109",
     "title": "Hóa Học CK1",
-    "updatedAt": "2026-12-19T13:58:10.098Z",
+    "updatedAt": "2026-12-28T10:19:48.667Z",
     "questionCount": 59,
     "mcCount": 40,
     "tfCount": 8,
@@ -6290,11 +6290,11 @@
           "id": "q_43",
           "origNum": 3,
           "type": "tf",
-          "text": "Tơ và cao su là các vật liệu polymer có ứng dụng cực kì rộng rãi trong đời sống và sản xuất. Phát biểu về tơ và cao su như sau: a) Cao su lưu hoá có cấu trúc mạng lưới không gian. dạng đó khi thôi tác dụng.",
+          "text": "Tơ và cao su là các vật liệu polymer có ứng dụng cực kì rộng rãi trong đời sống và sản xuất. Phát biểu về tơ và cao su như sau:",
           "options": [],
           "answer": null,
           "subItems": [
-            null,
+            "Cao su lưu hoá có cấu trúc mạng lưới không gian. dạng đó khi thôi tác dụng.",
             "Cao su là những vật liệu polymer bị biến dạng dưới tác dụng của lực bên ngoài và vẫn giữ nguyên biến",
             "Tơ là loại vật liệu polymer có dạng hình sợi dài, mảnh với độ bền không xác định.",
             "Quần áo được dệt bằng sợi len lông cừu, tơ tằm không nên giặt với xà phòng có độ kiềm cao."
@@ -7397,11 +7397,11 @@
         "id": "q_43",
         "origNum": 3,
         "type": "tf",
-        "text": "Tơ và cao su là các vật liệu polymer có ứng dụng cực kì rộng rãi trong đời sống và sản xuất. Phát biểu về tơ và cao su như sau: a) Cao su lưu hoá có cấu trúc mạng lưới không gian. dạng đó khi thôi tác dụng.",
+        "text": "Tơ và cao su là các vật liệu polymer có ứng dụng cực kì rộng rãi trong đời sống và sản xuất. Phát biểu về tơ và cao su như sau:",
         "options": [],
         "answer": null,
         "subItems": [
-          null,
+          "Cao su lưu hoá có cấu trúc mạng lưới không gian. dạng đó khi thôi tác dụng.",
           "Cao su là những vật liệu polymer bị biến dạng dưới tác dụng của lực bên ngoài và vẫn giữ nguyên biến",
           "Tơ là loại vật liệu polymer có dạng hình sợi dài, mảnh với độ bền không xác định.",
           "Quần áo được dệt bằng sợi len lông cừu, tơ tằm không nên giặt với xà phòng có độ kiềm cao."
