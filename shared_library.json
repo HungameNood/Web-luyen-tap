@@ -1,5 +1,1715 @@
 [
   {
+    "id": "lib_1798445730010",
+    "title": "Vật Lí CK1",
+    "updatedAt": "2026-12-28T08:22:09.475Z",
+    "questionCount": 47,
+    "mcCount": 47,
+    "tfCount": 0,
+    "saCount": 0,
+    "quiz": {
+      "title": "Vật Lí CK1",
+      "questions": [
+        {
+          "id": "q_1",
+          "origNum": 1,
+          "type": "mc",
+          "text": "Kết luận nào dưới đây là không đúng với thể rắn?",
+          "options": [
+            "Khoảng cách giữa các phân tử rất gần nhau ( cỡ kích thước phân tử).",
+            "Các phân tử sắp xếp có trật trụ.",
+            "Các phân tử dao động quanh vị trí cân bằng cố định.",
+            "Các phân tử dao động quanh vị trí cân bằng luôn thay đổi."
+          ],
+          "answer": 3,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_2",
+          "origNum": 2,
+          "type": "mc",
+          "text": "Lực liên kết giữa các phân tử là",
+          "options": [
+            "lực đẩy.",
+            "lực hút.",
+            "lực hút và lực đẩy.",
+            "lực tương tác."
+          ],
+          "answer": 2,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_3",
+          "origNum": 3,
+          "type": "mc",
+          "text": "Sự hóa hơi có thể xảy ra dưới hình thức nào?",
+          "options": [
+            "Bay hơi và sôi.",
+            "Bay hơi và nóng chảy.",
+            "Nóng chảy và thăng hoa.",
+            "Sôi và đông đặc."
+          ],
+          "answer": 0,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_4",
+          "origNum": 4,
+          "type": "mc",
+          "text": "Sự bay hơi xảy ra ở đâu?",
+          "options": [
+            "Bên trong chất lỏng.",
+            "Mặt thoáng của chất lỏng.",
+            "Gần mặt thoáng chất lỏng.",
+            "Đồng thời ở bên trong và trên mặt thoáng của chất lỏng."
+          ],
+          "answer": 1,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_5",
+          "origNum": 5,
+          "type": "mc",
+          "text": "Quá trình chuyển từ thể khí sang thể rắn được gọi là gì?",
+          "options": [
+            "Ngưng kết.",
+            "Thăng hoa.",
+            "Nóng chảy.",
+            "Đông đặc."
+          ],
+          "answer": 0,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_6",
+          "origNum": 6,
+          "type": "mc",
+          "text": "Quá trình chuyển từ thể khí sang thể rắn được gọi là gì?",
+          "options": [
+            "Ngưng kết.",
+            "Thăng hoa.",
+            "Nóng chảy.",
+            "Đông đặc."
+          ],
+          "answer": 0,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_7",
+          "origNum": 7,
+          "type": "mc",
+          "text": "Theo mô hình động học phân tử về cấu tạo chất, phát biểu nào sau đây là không đúng?",
+          "options": [
+            "Các chất được cấu tạo từ các hạt riêng biệt là phân tử.",
+            "Các phân tử chuyển động hỗn loạn không ngừng.",
+            "Tốc độ chuyển động của các phân tử không phụ thuộc vào nhiệt độ của vật.",
+            "Giữa các phân tử có lực hút và lực đẩy gọi chung là lực liên kết phân tử."
+          ],
+          "answer": 2,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_8",
+          "origNum": 8,
+          "type": "mc",
+          "text": "Nhiệt độ của một vật cho biết điều gì?",
+          "options": [
+            "Số phân tử chuyển động trong vật.",
+            "Độ nóng chảy của vật đó.",
+            "Mức độ rung động của các nguyên tử trong vật.",
+            "Trạng thái cân bằng nhiệt và chiều truyền nhiệt năng khi tiếp xúc."
+          ],
+          "answer": 3,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_9",
+          "origNum": 9,
+          "type": "mc",
+          "text": "Sau khi hai vật tiếp xúc một thời gian và nhiệt độ không thay đổi nữa, ta kết luận rằng:",
+          "options": [
+            "Vật nóng hơn đã truyền hết nhiệt lượng cho vật kia.",
+            "Hai vật đã đạt trạng thái cân bằng nhiệt.",
+            "Vật nặng hơn có nhiệt độ cao hơn.",
+            "Nhiệt độ của mỗi vật phụ thuộc vào vật liệu cấu tạo."
+          ],
+          "answer": 1,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_10",
+          "origNum": 10,
+          "type": "mc",
+          "text": "Thiết bị nào dùng để đo nhiệt độ được chế tạo dựa trên một số tính chất vật lí phụ thuộc vào nhiệt độ?",
+          "options": [
+            "Ampe kế.",
+            "Công tơ điện.",
+            "Nhiệt kế.",
+            "Vôn kế."
+          ],
+          "answer": 2,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_11",
+          "origNum": 11,
+          "type": "mc",
+          "text": "Tính chất vật lí được sử dụng nhiều trong việc chế tạo nhiệt kế là gì?",
+          "options": [
+            "Sự truyền nhiệt.",
+            "Sự nở dài của chất rắn.",
+            "Đối lưu.",
+            "Sự nở vì nhiệt."
+          ],
+          "answer": 3,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_12",
+          "origNum": 12,
+          "type": "mc",
+          "text": "Trong các yếu tố sau, yếu tố nào ảnh hưởng đến nội năng của một vật?",
+          "options": [
+            "Màu sắc và khối lượng của vật",
+            "Vị trí và hình dạng của vật",
+            "Nhiệt độ và thể tích của vật.",
+            "Chiều cao và khối lượng riêng của vật"
+          ],
+          "answer": 2,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_13",
+          "origNum": 13,
+          "type": "mc",
+          "text": "Nội năng của một vật là:",
+          "options": [
+            "Nhiệt độ của vật.",
+            "Tổng khối lượng và thể tích của vật.",
+            "Tổng động năng và thế năng của các phân tử cấu tạo nên vật.",
+            "Lượng nhiệt mà vật tỏa ra."
+          ],
+          "answer": 2,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_14",
+          "origNum": 14,
+          "type": "mc",
+          "text": "Sự truyền nhiệt là:",
+          "options": [
+            "Sự chuyển hóa năng lượng từ dạng này sang dạng khác.",
+            "Sự truyền trực tiếp nội năng từ vật này sang vật khác",
+            "Sự chuyển hóa năng lượng từ nội năng sang dạng khác.",
+            "Sự truyền trực tiếp nội năng và chuyển hóa năng lượng từ dạng này sang dạng khác."
+          ],
+          "answer": 1,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_15",
+          "origNum": 15,
+          "type": "mc",
+          "text": "Nhiệt dung riêng của một chất là:",
+          "options": [
+            "Nhiệt lượng cần thiết để tăng khối lượng chất đó lên 1 kg.",
+            "Nhiệt độ thay đổi khi truyền cho chất 1 J năng lượng.",
+            "Nhiệt lượng cần thiết để làm tăng 1 kg chất đó lên 1 K.",
+            "Lượng nhiệt vật đó mất đi trong quá trình nguội."
+          ],
+          "answer": 2,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_16",
+          "origNum": 16,
+          "type": "mc",
+          "text": "Hệ thức ΔU = A + Q với A > 0, Q < 0 diễn tả cho quá trình nào của chất khí?",
+          "options": [
+            "Nhận công và truyền nhiệt.",
+            "Nhận nhiệt và sinh công.",
+            "Truyền nhiệt và nội năng giảm.",
+            "Nhận công và nội năng giảm."
+          ],
+          "answer": 0,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_17",
+          "origNum": 17,
+          "type": "mc",
+          "text": "Nhiệt nóng chảy riêng của một chất là",
+          "options": [
+            "nhiệt độ nóng chảy riêng của chất rắn",
+            "nhiệt lượng cần cung cấp cho vật để làm vật nóng chảy",
+            "là nhiệt lượng cần để làm cho một đơn vị khối lượng chất đó nóng chảy hoàn toàn.",
+            "là nhiệt lượng cần để làm cho một đơn vị khối lượng chất đó nóng chảy hoàn toàn ở nhiệt độ nóng chảy mà không làm thay đổi nhiệt độ."
+          ],
+          "answer": 3,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_18",
+          "origNum": 18,
+          "type": "mc",
+          "text": "Công thức tính nhiệt lượng Q cần để hóa hơi một lượng chất lỏng m là gì?",
+          "options": [
+            "Q = mcΔt",
+            "Q = m/L",
+            "Q = L/m",
+            "Q = Lm"
+          ],
+          "answer": 3,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_19",
+          "origNum": 19,
+          "type": "mc",
+          "text": "Trong thang nhiệt độ Kelvin, nhiệt độ của nước đang sôi là",
+          "options": [
+            "273 K",
+            "212 K.",
+            "373 K.",
+            "312 K."
+          ],
+          "answer": 2,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_20",
+          "origNum": 20,
+          "type": "mc",
+          "text": "Tính nhiệt lượng cần phải cung cấp để làm nóng chảy hoàn toàn một cục nước đá có khối lượng 100 g ở 0°C. Nhiệt nóng chảy riêng của nước đá là 3,4.10^5 J/kg.",
+          "options": [
+            "68 kJ.",
+            "17 kJ.",
+            "46 kJ.",
+            "34 kJ."
+          ],
+          "answer": 3,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_21",
+          "origNum": 21,
+          "type": "mc",
+          "text": "Hình dưới là đồ thị sự thay đổi nhiệt độ của vật rắn kết tinh khi được làm nóng chảy. Trong khoảng thời gian từ t_a đến t_b, thì [Đồ thị: Trục tung là Nhiệt độ, trục hoành là Thời gian. Đoạn đồ thị nằm ngang ở mức \"Nhiệt độ nóng chảy\" từ t_a đến t_b.]",
+          "options": [
+            "vật rắn không nhận năng lượng.",
+            "nhiệt độ của vật rắn tăng.",
+            "nhiệt độ của vật rắn giảm.",
+            "vật rắn đang nóng chảy."
+          ],
+          "answer": 3,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_22",
+          "origNum": 22,
+          "type": "mc",
+          "text": "Tính nhiệt lượng cần phải cung cấp để làm nóng chảy hoàn toàn một cục nước đá có khối lượng 100 g ở 0°C. Nhiệt nóng chảy riêng của nước đá là 3,4.10^5 J/kg. .B. 17 kJ.",
+          "options": [
+            "68 kJ",
+            "17 kJ",
+            "46 kJ.",
+            "34 kJ."
+          ],
+          "answer": 3,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_23",
+          "origNum": 23,
+          "type": "mc",
+          "text": "Nếu khối lượng của nước đá là 2 kg và nhiệt nóng chảy riêng của nó là 3,34.10□ J/kg, nhiệt lượng cần để làm nóng chảy hoàn toàn khối nước đá này là:",
+          "options": [
+            "3,34 . 10□ J",
+            "6,68 . 10□ J",
+            "1,67 . 10□ J",
+            "2 . 10□ J"
+          ],
+          "answer": 1,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_25",
+          "origNum": 25,
+          "type": "mc",
+          "text": "Thời gian nước đá đông đặc từ phút nào: [Đồ thị: Trục tung là Nhiệt độ (°C), trục hoành là Thời gian (phút). Đoạn A(0; 8) -> B(6; 0) -> C(12; 0) -> D(18; -4).]",
+          "options": [
+            "Từ phút thứ 6 đến phút thứ 18",
+            "Từ phút thứ 12 trở đi",
+            "Từ 0 đến phút thứ 6",
+            "Từ phút thứ 6 đến phút thứ 12"
+          ],
+          "answer": 3,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_26",
+          "origNum": 26,
+          "type": "mc",
+          "text": "Hình bên dưới là đường biểu diễn sự thay đổi nhiệt độ theo thời gian của nước khi được đun nóng và để nguội. Thời gian sôi là bao nhiêu? [Đồ thị: Trục tung là Nhiệt độ (°C), trục hoành là Thời gian (phút). Từ 0 đến 10 phút nhiệt độ tăng từ 0°C đến 100°C; đoạn BC nằm ngang ở 100°C từ phút thứ 10 đến phút thứ 14; sau đó giảm từ phút 14 đến 20.]",
+          "options": [
+            "2 phút.",
+            "4 phút.",
+            "6phút.",
+            "8 phút."
+          ],
+          "answer": 1,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_27",
+          "origNum": 27,
+          "type": "mc",
+          "text": "Nội năng của khối khí tăng 15 J khi truyền cho khối khí một nhiệt lượng 35 J. Khi đó, khối khí đã",
+          "options": [
+            "thực hiện công là 40 J.",
+            "nhận công là 20 J.",
+            "thực hiện công là 20 J.",
+            "nhận công là 40 J."
+          ],
+          "answer": 2,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_28",
+          "origNum": 28,
+          "type": "mc",
+          "text": "Thực hiện công 100J để nén khí trong xylanh và khí truyền ra môi trường một nhiệt lượng 20J. Kết luận nào sau đây là đúng.",
+          "options": [
+            "Nội năng của khí tăng 80J.",
+            "Nội năng của khí tăng 120J.",
+            "Nội năng của khí giảm 80J.",
+            "Nội năng của khí giảm 120J."
+          ],
+          "answer": 0,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_29",
+          "origNum": 29,
+          "type": "mc",
+          "text": "Theo thuyết động học phân tử chất khí, các phân tử khí",
+          "options": [
+            "chuyển động càng nhanh thì nhiệt độ chất khí càng cao.",
+            "chuyển động càng nhanh thì nhiệt độ chất khí càng thấp.",
+            "có kích thước đáng kể so với khoảng cách giữa chúng.",
+            "luôn dao động quanh vị trí cân bằng cố định."
+          ],
+          "answer": 0,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_30",
+          "origNum": 30,
+          "type": "mc",
+          "text": "Điền vào chỗ trống: chất khí trong đó các phân tử được coi là...và chỉ tương tác khi... được gọi là khí lí tưởng",
+          "options": [
+            "chất điểm; va chạm",
+            "vật rắn; va chạm",
+            "chất điểm; ở gần nhau",
+            "vật rắn; ở gần nhau"
+          ],
+          "answer": 0,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_31",
+          "origNum": 31,
+          "type": "mc",
+          "text": "Nếu bạn có 28g khí nitơ (M = 14 g/mol), hãy tính số mol nitơ mà bạn có:",
+          "options": [
+            "2 mol.",
+            "1 mol.",
+            "0.5 mol.",
+            "0.1 mol."
+          ],
+          "answer": 1,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_32",
+          "origNum": 32,
+          "type": "mc",
+          "text": "Lượng chất (số mol) chứa trong 1 kg khí CO2 là (M = 44 g/mol),",
+          "options": [
+            "22,7 mol.",
+            "44 mol.",
+            "4,4 mol.",
+            "2,27 mol."
+          ],
+          "answer": 0,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_33",
+          "origNum": 33,
+          "type": "mc",
+          "text": "Dựa vào thuyết động học phân tử hãy cho biết chất khí gây áp suất lên thành bình chứa là do",
+          "options": [
+            "nhiệt độ.",
+            "va chạm vào thành bình.",
+            "thể tích.",
+            "khối lượng phân tử."
+          ],
+          "answer": 1,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_34",
+          "origNum": 34,
+          "type": "mc",
+          "text": "Tính chất nào sau đây chỉ đúng cho phân tử chất khí?",
+          "options": [
+            "Chuyển động hỗn loạn xung quanh các vị trí cân bằng cố định.",
+            "Chuyển động hỗn loạn không ngừng.",
+            "Chuyển động hoàn toàn tự do.",
+            "Chuyển động không ngừng theo một quỹ đạo xác định."
+          ],
+          "answer": 2,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_35",
+          "origNum": 35,
+          "type": "mc",
+          "text": "Tập hợp ba thông số nào sau đây xác định trạng thái của một lượng khí xác định?",
+          "options": [
+            "Áp suất, thể tích, khối lượng.",
+            "Áp suất, nhiệt độ, thể tích.",
+            "Thể tích, trọng lượng, áp suất.",
+            "Áp suất, nhiệt độ, khối lượng."
+          ],
+          "answer": 1,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_36",
+          "origNum": 36,
+          "type": "mc",
+          "text": "Định luật Boyle mô tả mối quan hệ giữa những yếu tố nào khi nhiệt độ không đổi?",
+          "options": [
+            "Áp suất và thể tích.",
+            "Thể tích và nhiệt độ.",
+            "Nhiệt độ và áp suất.",
+            "Lượng khí và nhiệt độ."
+          ],
+          "answer": 0,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_37",
+          "origNum": 37,
+          "type": "mc",
+          "text": "Cho ba thông số trạng thái của khối khí lí tưởng xác định: thể tích V, áp suất p và nhiệt độ tuyệt đối T. Hệ thức nào sau đây diễn tả đúng định luật Boyle?",
+          "options": [
+            "V1/T1 = T2/V2 .",
+            "T1V1 = T2V2 .",
+            "p1V1 = p2V2 .",
+            "V/T = hằng số."
+          ],
+          "answer": 2,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_38",
+          "origNum": 40,
+          "type": "mc",
+          "text": "Đối với một lượng khí lý tưởng xác định, khi nhiệt độ không đổi thì áp suất",
+          "options": [
+            "tỉ lệ nghịch với thể tích.",
+            "tỉ lệ thuận với thể tích.",
+            "tỉ lệ thuận với bình phương thể tích.",
+            "tỉ lệ nghịch với bình phương thể tích."
+          ],
+          "answer": 0,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_39",
+          "origNum": 41,
+          "type": "mc",
+          "text": "Đường nào sau đây không biểu diễn quá trình đẳng nhiệt?",
+          "options": [
+            "[Đồ thị P-V: đường hypebol]",
+            "[Đồ thị T-P: đường thẳng song song trục OP]",
+            "[Đồ thị T-V: đường thẳng song song trục OV]",
+            "[Đồ thị P-V: đường thẳng song song trục OV]"
+          ],
+          "answer": 3,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_40",
+          "origNum": 42,
+          "type": "mc",
+          "text": "Một lượng khí có thể tích 10m³ và áp suất 1atm. Người ta nén đẳng nhiệt khí tới áp suất 3,5 atm. Thể tích của khí nén là",
+          "options": [
+            "2,86m³.",
+            "2,5m³.",
+            "2,68m³.",
+            "0,35m³."
+          ],
+          "answer": 0,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_41",
+          "origNum": 43,
+          "type": "mc",
+          "text": "Nội dung của định luật Charles nào sau đây đúng?",
+          "options": [
+            "Ở áp suất không đổi, thể tích của một khối lượng khí xác định tỉ lệ nghịch với nhiệt độ tuyệt đối của nó.",
+            "Ở áp suất không đổi, thể tích của một khối lượng khí xác định tỉ lệ thuận với nhiệt độ tuyệt đối của nó.",
+            "Ở áp suất không đổi, thể tích của một khối lượng khí xác định tăng khi nhiệt độ tuyệt đối của nó giảm.",
+            "Ở áp suất không đổi, thể tích của một khối lượng khí xác định giảm với nhiệt độ tuyệt đối của nó tăng."
+          ],
+          "answer": 1,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_42",
+          "origNum": 44,
+          "type": "mc",
+          "text": "Cho ba thông số trạng thái của khối khí lí tưởng xác định: thể tích V, áp suất p và nhiệt độ tuyệt đối T. Hệ thức nào sau đây diễn tả định luật Charles?",
+          "options": [
+            "V1/T1 = V2/T2 .",
+            "p1/p2 = V1/V2 .",
+            "p1V1 = p2V2 .",
+            "p1V1 = p2V2 ."
+          ],
+          "answer": 0,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_43",
+          "origNum": 45,
+          "type": "mc",
+          "text": "Khi tăng nhiệt độ của một lượng khí xác định từ 32°C lên 117°C và giữ áp suất không đổi thì thể tích tăng thêm 1,7 lít. Thể tích ban đầu của lượng khí bằng",
+          "options": [
+            "6,1 lít.",
+            "7,8 lít.",
+            "3,4 lít.",
+            "5,2 lít."
+          ],
+          "answer": 0,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_44",
+          "origNum": 46,
+          "type": "mc",
+          "text": "Quá trình biến đổi trạng thái của một lượng khí nhất định khi thể tích không đổi gọi là",
+          "options": [
+            "quá trình đẳng tích.",
+            "quá trình đẳng nhiệt.",
+            "quá trình đẳng áp.",
+            "quá trình đoạn nhiệt."
+          ],
+          "answer": 0,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_45",
+          "origNum": 47,
+          "type": "mc",
+          "text": "Trong một bình kín chứa khí ở nhiệt độ 27°C và áp suất 2 atm, khi đun nóng đẳng tích khí trong bình lên đến 87°C thì áp suất khí lúc đó bằng",
+          "options": [
+            "24 atm.",
+            "2,4 atm.",
+            "2 atm.",
+            "0,24 atm."
+          ],
+          "answer": 1,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_46",
+          "origNum": 48,
+          "type": "mc",
+          "text": "Một khí lý tưởng có thể tích ban đầu 2 lít và áp suất 1 atm ở nhiệt độ 300 K. Nếu thể tích tăng lên thêm 1 lít và áp suất giảm xuống còn 0.5 atm, tính nhiệt độ cuối cùng của khí.",
+          "options": [
+            "200 K",
+            "250 K",
+            "300 K",
+            "225 K"
+          ],
+          "answer": 3,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_47",
+          "origNum": 49,
+          "type": "mc",
+          "text": "Người ta coi nhiệt độ là đại lượng đặc trưng cho động năng trung bình của chuyển động nhiệt của phân tử. Động năng trung bình của các phân tử cấu tạo nên vật càng lớn thì",
+          "options": [
+            "thể tích của vật càng bé.",
+            "thể tích của vật càng lớn.",
+            "nhiệt độ của vật càng thấp.",
+            "nhiệt độ của vật càng cao."
+          ],
+          "answer": 3,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        },
+        {
+          "id": "q_48",
+          "origNum": 50,
+          "type": "mc",
+          "text": "Gọi p suất chất khí, μ là mật độ phân tử khí, m là khối lượng của chất khí, v² trung bình là trung bình của bình phương tốc độ. Công thức nào sau đây mô tả đúng mối liên hệ giữa các đại lượng?",
+          "options": [
+            "p = (2/3)μmv²_tb .",
+            "p = 3μmv²_tb .",
+            "p = (1/3)μmv²_tb .",
+            "p = (3/2)μmv²_tb ."
+          ],
+          "answer": 2,
+          "subItems": [],
+          "answers": [],
+          "answerText": "",
+          "images": [],
+          "tables": []
+        }
+      ]
+    },
+    "originalQuestions": [
+      {
+        "id": "q_1",
+        "origNum": 1,
+        "type": "mc",
+        "text": "Kết luận nào dưới đây là không đúng với thể rắn?",
+        "options": [
+          "Khoảng cách giữa các phân tử rất gần nhau ( cỡ kích thước phân tử).",
+          "Các phân tử sắp xếp có trật trụ.",
+          "Các phân tử dao động quanh vị trí cân bằng cố định.",
+          "Các phân tử dao động quanh vị trí cân bằng luôn thay đổi."
+        ],
+        "answer": 3,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_2",
+        "origNum": 2,
+        "type": "mc",
+        "text": "Lực liên kết giữa các phân tử là",
+        "options": [
+          "lực đẩy.",
+          "lực hút.",
+          "lực hút và lực đẩy.",
+          "lực tương tác."
+        ],
+        "answer": 2,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_3",
+        "origNum": 3,
+        "type": "mc",
+        "text": "Sự hóa hơi có thể xảy ra dưới hình thức nào?",
+        "options": [
+          "Bay hơi và sôi.",
+          "Bay hơi và nóng chảy.",
+          "Nóng chảy và thăng hoa.",
+          "Sôi và đông đặc."
+        ],
+        "answer": 0,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_4",
+        "origNum": 4,
+        "type": "mc",
+        "text": "Sự bay hơi xảy ra ở đâu?",
+        "options": [
+          "Bên trong chất lỏng.",
+          "Mặt thoáng của chất lỏng.",
+          "Gần mặt thoáng chất lỏng.",
+          "Đồng thời ở bên trong và trên mặt thoáng của chất lỏng."
+        ],
+        "answer": 1,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_5",
+        "origNum": 5,
+        "type": "mc",
+        "text": "Quá trình chuyển từ thể khí sang thể rắn được gọi là gì?",
+        "options": [
+          "Ngưng kết.",
+          "Thăng hoa.",
+          "Nóng chảy.",
+          "Đông đặc."
+        ],
+        "answer": 0,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_6",
+        "origNum": 6,
+        "type": "mc",
+        "text": "Quá trình chuyển từ thể khí sang thể rắn được gọi là gì?",
+        "options": [
+          "Ngưng kết.",
+          "Thăng hoa.",
+          "Nóng chảy.",
+          "Đông đặc."
+        ],
+        "answer": 0,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_7",
+        "origNum": 7,
+        "type": "mc",
+        "text": "Theo mô hình động học phân tử về cấu tạo chất, phát biểu nào sau đây là không đúng?",
+        "options": [
+          "Các chất được cấu tạo từ các hạt riêng biệt là phân tử.",
+          "Các phân tử chuyển động hỗn loạn không ngừng.",
+          "Tốc độ chuyển động của các phân tử không phụ thuộc vào nhiệt độ của vật.",
+          "Giữa các phân tử có lực hút và lực đẩy gọi chung là lực liên kết phân tử."
+        ],
+        "answer": 2,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_8",
+        "origNum": 8,
+        "type": "mc",
+        "text": "Nhiệt độ của một vật cho biết điều gì?",
+        "options": [
+          "Số phân tử chuyển động trong vật.",
+          "Độ nóng chảy của vật đó.",
+          "Mức độ rung động của các nguyên tử trong vật.",
+          "Trạng thái cân bằng nhiệt và chiều truyền nhiệt năng khi tiếp xúc."
+        ],
+        "answer": 3,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_9",
+        "origNum": 9,
+        "type": "mc",
+        "text": "Sau khi hai vật tiếp xúc một thời gian và nhiệt độ không thay đổi nữa, ta kết luận rằng:",
+        "options": [
+          "Vật nóng hơn đã truyền hết nhiệt lượng cho vật kia.",
+          "Hai vật đã đạt trạng thái cân bằng nhiệt.",
+          "Vật nặng hơn có nhiệt độ cao hơn.",
+          "Nhiệt độ của mỗi vật phụ thuộc vào vật liệu cấu tạo."
+        ],
+        "answer": 1,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_10",
+        "origNum": 10,
+        "type": "mc",
+        "text": "Thiết bị nào dùng để đo nhiệt độ được chế tạo dựa trên một số tính chất vật lí phụ thuộc vào nhiệt độ?",
+        "options": [
+          "Ampe kế.",
+          "Công tơ điện.",
+          "Nhiệt kế.",
+          "Vôn kế."
+        ],
+        "answer": 2,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_11",
+        "origNum": 11,
+        "type": "mc",
+        "text": "Tính chất vật lí được sử dụng nhiều trong việc chế tạo nhiệt kế là gì?",
+        "options": [
+          "Sự truyền nhiệt.",
+          "Sự nở dài của chất rắn.",
+          "Đối lưu.",
+          "Sự nở vì nhiệt."
+        ],
+        "answer": 3,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_12",
+        "origNum": 12,
+        "type": "mc",
+        "text": "Trong các yếu tố sau, yếu tố nào ảnh hưởng đến nội năng của một vật?",
+        "options": [
+          "Màu sắc và khối lượng của vật",
+          "Vị trí và hình dạng của vật",
+          "Nhiệt độ và thể tích của vật.",
+          "Chiều cao và khối lượng riêng của vật"
+        ],
+        "answer": 2,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_13",
+        "origNum": 13,
+        "type": "mc",
+        "text": "Nội năng của một vật là:",
+        "options": [
+          "Nhiệt độ của vật.",
+          "Tổng khối lượng và thể tích của vật.",
+          "Tổng động năng và thế năng của các phân tử cấu tạo nên vật.",
+          "Lượng nhiệt mà vật tỏa ra."
+        ],
+        "answer": 2,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_14",
+        "origNum": 14,
+        "type": "mc",
+        "text": "Sự truyền nhiệt là:",
+        "options": [
+          "Sự chuyển hóa năng lượng từ dạng này sang dạng khác.",
+          "Sự truyền trực tiếp nội năng từ vật này sang vật khác",
+          "Sự chuyển hóa năng lượng từ nội năng sang dạng khác.",
+          "Sự truyền trực tiếp nội năng và chuyển hóa năng lượng từ dạng này sang dạng khác."
+        ],
+        "answer": 1,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_15",
+        "origNum": 15,
+        "type": "mc",
+        "text": "Nhiệt dung riêng của một chất là:",
+        "options": [
+          "Nhiệt lượng cần thiết để tăng khối lượng chất đó lên 1 kg.",
+          "Nhiệt độ thay đổi khi truyền cho chất 1 J năng lượng.",
+          "Nhiệt lượng cần thiết để làm tăng 1 kg chất đó lên 1 K.",
+          "Lượng nhiệt vật đó mất đi trong quá trình nguội."
+        ],
+        "answer": 2,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_16",
+        "origNum": 16,
+        "type": "mc",
+        "text": "Hệ thức ΔU = A + Q với A > 0, Q < 0 diễn tả cho quá trình nào của chất khí?",
+        "options": [
+          "Nhận công và truyền nhiệt.",
+          "Nhận nhiệt và sinh công.",
+          "Truyền nhiệt và nội năng giảm.",
+          "Nhận công và nội năng giảm."
+        ],
+        "answer": 0,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_17",
+        "origNum": 17,
+        "type": "mc",
+        "text": "Nhiệt nóng chảy riêng của một chất là",
+        "options": [
+          "nhiệt độ nóng chảy riêng của chất rắn",
+          "nhiệt lượng cần cung cấp cho vật để làm vật nóng chảy",
+          "là nhiệt lượng cần để làm cho một đơn vị khối lượng chất đó nóng chảy hoàn toàn.",
+          "là nhiệt lượng cần để làm cho một đơn vị khối lượng chất đó nóng chảy hoàn toàn ở nhiệt độ nóng chảy mà không làm thay đổi nhiệt độ."
+        ],
+        "answer": 3,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_18",
+        "origNum": 18,
+        "type": "mc",
+        "text": "Công thức tính nhiệt lượng Q cần để hóa hơi một lượng chất lỏng m là gì?",
+        "options": [
+          "Q = mcΔt",
+          "Q = m/L",
+          "Q = L/m",
+          "Q = Lm"
+        ],
+        "answer": 3,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_19",
+        "origNum": 19,
+        "type": "mc",
+        "text": "Trong thang nhiệt độ Kelvin, nhiệt độ của nước đang sôi là",
+        "options": [
+          "273 K",
+          "212 K.",
+          "373 K.",
+          "312 K."
+        ],
+        "answer": 2,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_20",
+        "origNum": 20,
+        "type": "mc",
+        "text": "Tính nhiệt lượng cần phải cung cấp để làm nóng chảy hoàn toàn một cục nước đá có khối lượng 100 g ở 0°C. Nhiệt nóng chảy riêng của nước đá là 3,4.10^5 J/kg.",
+        "options": [
+          "68 kJ.",
+          "17 kJ.",
+          "46 kJ.",
+          "34 kJ."
+        ],
+        "answer": 3,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_21",
+        "origNum": 21,
+        "type": "mc",
+        "text": "Hình dưới là đồ thị sự thay đổi nhiệt độ của vật rắn kết tinh khi được làm nóng chảy. Trong khoảng thời gian từ t_a đến t_b, thì [Đồ thị: Trục tung là Nhiệt độ, trục hoành là Thời gian. Đoạn đồ thị nằm ngang ở mức \"Nhiệt độ nóng chảy\" từ t_a đến t_b.]",
+        "options": [
+          "vật rắn không nhận năng lượng.",
+          "nhiệt độ của vật rắn tăng.",
+          "nhiệt độ của vật rắn giảm.",
+          "vật rắn đang nóng chảy."
+        ],
+        "answer": 3,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_22",
+        "origNum": 22,
+        "type": "mc",
+        "text": "Tính nhiệt lượng cần phải cung cấp để làm nóng chảy hoàn toàn một cục nước đá có khối lượng 100 g ở 0°C. Nhiệt nóng chảy riêng của nước đá là 3,4.10^5 J/kg. .B. 17 kJ.",
+        "options": [
+          "68 kJ",
+          "17 kJ",
+          "46 kJ.",
+          "34 kJ."
+        ],
+        "answer": 3,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_23",
+        "origNum": 23,
+        "type": "mc",
+        "text": "Nếu khối lượng của nước đá là 2 kg và nhiệt nóng chảy riêng của nó là 3,34.10□ J/kg, nhiệt lượng cần để làm nóng chảy hoàn toàn khối nước đá này là:",
+        "options": [
+          "3,34 . 10□ J",
+          "6,68 . 10□ J",
+          "1,67 . 10□ J",
+          "2 . 10□ J"
+        ],
+        "answer": 1,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_25",
+        "origNum": 25,
+        "type": "mc",
+        "text": "Thời gian nước đá đông đặc từ phút nào: [Đồ thị: Trục tung là Nhiệt độ (°C), trục hoành là Thời gian (phút). Đoạn A(0; 8) -> B(6; 0) -> C(12; 0) -> D(18; -4).]",
+        "options": [
+          "Từ phút thứ 6 đến phút thứ 18",
+          "Từ phút thứ 12 trở đi",
+          "Từ 0 đến phút thứ 6",
+          "Từ phút thứ 6 đến phút thứ 12"
+        ],
+        "answer": 3,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_26",
+        "origNum": 26,
+        "type": "mc",
+        "text": "Hình bên dưới là đường biểu diễn sự thay đổi nhiệt độ theo thời gian của nước khi được đun nóng và để nguội. Thời gian sôi là bao nhiêu? [Đồ thị: Trục tung là Nhiệt độ (°C), trục hoành là Thời gian (phút). Từ 0 đến 10 phút nhiệt độ tăng từ 0°C đến 100°C; đoạn BC nằm ngang ở 100°C từ phút thứ 10 đến phút thứ 14; sau đó giảm từ phút 14 đến 20.]",
+        "options": [
+          "2 phút.",
+          "4 phút.",
+          "6phút.",
+          "8 phút."
+        ],
+        "answer": 1,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_27",
+        "origNum": 27,
+        "type": "mc",
+        "text": "Nội năng của khối khí tăng 15 J khi truyền cho khối khí một nhiệt lượng 35 J. Khi đó, khối khí đã",
+        "options": [
+          "thực hiện công là 40 J.",
+          "nhận công là 20 J.",
+          "thực hiện công là 20 J.",
+          "nhận công là 40 J."
+        ],
+        "answer": 2,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_28",
+        "origNum": 28,
+        "type": "mc",
+        "text": "Thực hiện công 100J để nén khí trong xylanh và khí truyền ra môi trường một nhiệt lượng 20J. Kết luận nào sau đây là đúng.",
+        "options": [
+          "Nội năng của khí tăng 80J.",
+          "Nội năng của khí tăng 120J.",
+          "Nội năng của khí giảm 80J.",
+          "Nội năng của khí giảm 120J."
+        ],
+        "answer": 0,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_29",
+        "origNum": 29,
+        "type": "mc",
+        "text": "Theo thuyết động học phân tử chất khí, các phân tử khí",
+        "options": [
+          "chuyển động càng nhanh thì nhiệt độ chất khí càng cao.",
+          "chuyển động càng nhanh thì nhiệt độ chất khí càng thấp.",
+          "có kích thước đáng kể so với khoảng cách giữa chúng.",
+          "luôn dao động quanh vị trí cân bằng cố định."
+        ],
+        "answer": 0,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_30",
+        "origNum": 30,
+        "type": "mc",
+        "text": "Điền vào chỗ trống: chất khí trong đó các phân tử được coi là...và chỉ tương tác khi... được gọi là khí lí tưởng",
+        "options": [
+          "chất điểm; va chạm",
+          "vật rắn; va chạm",
+          "chất điểm; ở gần nhau",
+          "vật rắn; ở gần nhau"
+        ],
+        "answer": 0,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_31",
+        "origNum": 31,
+        "type": "mc",
+        "text": "Nếu bạn có 28g khí nitơ (M = 14 g/mol), hãy tính số mol nitơ mà bạn có:",
+        "options": [
+          "2 mol.",
+          "1 mol.",
+          "0.5 mol.",
+          "0.1 mol."
+        ],
+        "answer": 1,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_32",
+        "origNum": 32,
+        "type": "mc",
+        "text": "Lượng chất (số mol) chứa trong 1 kg khí CO2 là (M = 44 g/mol),",
+        "options": [
+          "22,7 mol.",
+          "44 mol.",
+          "4,4 mol.",
+          "2,27 mol."
+        ],
+        "answer": 0,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_33",
+        "origNum": 33,
+        "type": "mc",
+        "text": "Dựa vào thuyết động học phân tử hãy cho biết chất khí gây áp suất lên thành bình chứa là do",
+        "options": [
+          "nhiệt độ.",
+          "va chạm vào thành bình.",
+          "thể tích.",
+          "khối lượng phân tử."
+        ],
+        "answer": 1,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_34",
+        "origNum": 34,
+        "type": "mc",
+        "text": "Tính chất nào sau đây chỉ đúng cho phân tử chất khí?",
+        "options": [
+          "Chuyển động hỗn loạn xung quanh các vị trí cân bằng cố định.",
+          "Chuyển động hỗn loạn không ngừng.",
+          "Chuyển động hoàn toàn tự do.",
+          "Chuyển động không ngừng theo một quỹ đạo xác định."
+        ],
+        "answer": 2,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_35",
+        "origNum": 35,
+        "type": "mc",
+        "text": "Tập hợp ba thông số nào sau đây xác định trạng thái của một lượng khí xác định?",
+        "options": [
+          "Áp suất, thể tích, khối lượng.",
+          "Áp suất, nhiệt độ, thể tích.",
+          "Thể tích, trọng lượng, áp suất.",
+          "Áp suất, nhiệt độ, khối lượng."
+        ],
+        "answer": 1,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_36",
+        "origNum": 36,
+        "type": "mc",
+        "text": "Định luật Boyle mô tả mối quan hệ giữa những yếu tố nào khi nhiệt độ không đổi?",
+        "options": [
+          "Áp suất và thể tích.",
+          "Thể tích và nhiệt độ.",
+          "Nhiệt độ và áp suất.",
+          "Lượng khí và nhiệt độ."
+        ],
+        "answer": 0,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_37",
+        "origNum": 37,
+        "type": "mc",
+        "text": "Cho ba thông số trạng thái của khối khí lí tưởng xác định: thể tích V, áp suất p và nhiệt độ tuyệt đối T. Hệ thức nào sau đây diễn tả đúng định luật Boyle?",
+        "options": [
+          "V1/T1 = T2/V2 .",
+          "T1V1 = T2V2 .",
+          "p1V1 = p2V2 .",
+          "V/T = hằng số."
+        ],
+        "answer": 2,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_38",
+        "origNum": 40,
+        "type": "mc",
+        "text": "Đối với một lượng khí lý tưởng xác định, khi nhiệt độ không đổi thì áp suất",
+        "options": [
+          "tỉ lệ nghịch với thể tích.",
+          "tỉ lệ thuận với thể tích.",
+          "tỉ lệ thuận với bình phương thể tích.",
+          "tỉ lệ nghịch với bình phương thể tích."
+        ],
+        "answer": 0,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_39",
+        "origNum": 41,
+        "type": "mc",
+        "text": "Đường nào sau đây không biểu diễn quá trình đẳng nhiệt?",
+        "options": [
+          "[Đồ thị P-V: đường hypebol]",
+          "[Đồ thị T-P: đường thẳng song song trục OP]",
+          "[Đồ thị T-V: đường thẳng song song trục OV]",
+          "[Đồ thị P-V: đường thẳng song song trục OV]"
+        ],
+        "answer": 3,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_40",
+        "origNum": 42,
+        "type": "mc",
+        "text": "Một lượng khí có thể tích 10m³ và áp suất 1atm. Người ta nén đẳng nhiệt khí tới áp suất 3,5 atm. Thể tích của khí nén là",
+        "options": [
+          "2,86m³.",
+          "2,5m³.",
+          "2,68m³.",
+          "0,35m³."
+        ],
+        "answer": 0,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_41",
+        "origNum": 43,
+        "type": "mc",
+        "text": "Nội dung của định luật Charles nào sau đây đúng?",
+        "options": [
+          "Ở áp suất không đổi, thể tích của một khối lượng khí xác định tỉ lệ nghịch với nhiệt độ tuyệt đối của nó.",
+          "Ở áp suất không đổi, thể tích của một khối lượng khí xác định tỉ lệ thuận với nhiệt độ tuyệt đối của nó.",
+          "Ở áp suất không đổi, thể tích của một khối lượng khí xác định tăng khi nhiệt độ tuyệt đối của nó giảm.",
+          "Ở áp suất không đổi, thể tích của một khối lượng khí xác định giảm với nhiệt độ tuyệt đối của nó tăng."
+        ],
+        "answer": 1,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_42",
+        "origNum": 44,
+        "type": "mc",
+        "text": "Cho ba thông số trạng thái của khối khí lí tưởng xác định: thể tích V, áp suất p và nhiệt độ tuyệt đối T. Hệ thức nào sau đây diễn tả định luật Charles?",
+        "options": [
+          "V1/T1 = V2/T2 .",
+          "p1/p2 = V1/V2 .",
+          "p1V1 = p2V2 .",
+          "p1V1 = p2V2 ."
+        ],
+        "answer": 0,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_43",
+        "origNum": 45,
+        "type": "mc",
+        "text": "Khi tăng nhiệt độ của một lượng khí xác định từ 32°C lên 117°C và giữ áp suất không đổi thì thể tích tăng thêm 1,7 lít. Thể tích ban đầu của lượng khí bằng",
+        "options": [
+          "6,1 lít.",
+          "7,8 lít.",
+          "3,4 lít.",
+          "5,2 lít."
+        ],
+        "answer": 0,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_44",
+        "origNum": 46,
+        "type": "mc",
+        "text": "Quá trình biến đổi trạng thái của một lượng khí nhất định khi thể tích không đổi gọi là",
+        "options": [
+          "quá trình đẳng tích.",
+          "quá trình đẳng nhiệt.",
+          "quá trình đẳng áp.",
+          "quá trình đoạn nhiệt."
+        ],
+        "answer": 0,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_45",
+        "origNum": 47,
+        "type": "mc",
+        "text": "Trong một bình kín chứa khí ở nhiệt độ 27°C và áp suất 2 atm, khi đun nóng đẳng tích khí trong bình lên đến 87°C thì áp suất khí lúc đó bằng",
+        "options": [
+          "24 atm.",
+          "2,4 atm.",
+          "2 atm.",
+          "0,24 atm."
+        ],
+        "answer": 1,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_46",
+        "origNum": 48,
+        "type": "mc",
+        "text": "Một khí lý tưởng có thể tích ban đầu 2 lít và áp suất 1 atm ở nhiệt độ 300 K. Nếu thể tích tăng lên thêm 1 lít và áp suất giảm xuống còn 0.5 atm, tính nhiệt độ cuối cùng của khí.",
+        "options": [
+          "200 K",
+          "250 K",
+          "300 K",
+          "225 K"
+        ],
+        "answer": 3,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_47",
+        "origNum": 49,
+        "type": "mc",
+        "text": "Người ta coi nhiệt độ là đại lượng đặc trưng cho động năng trung bình của chuyển động nhiệt của phân tử. Động năng trung bình của các phân tử cấu tạo nên vật càng lớn thì",
+        "options": [
+          "thể tích của vật càng bé.",
+          "thể tích của vật càng lớn.",
+          "nhiệt độ của vật càng thấp.",
+          "nhiệt độ của vật càng cao."
+        ],
+        "answer": 3,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      },
+      {
+        "id": "q_48",
+        "origNum": 50,
+        "type": "mc",
+        "text": "Gọi p suất chất khí, μ là mật độ phân tử khí, m là khối lượng của chất khí, v² trung bình là trung bình của bình phương tốc độ. Công thức nào sau đây mô tả đúng mối liên hệ giữa các đại lượng?",
+        "options": [
+          "p = (2/3)μmv²_tb .",
+          "p = 3μmv²_tb .",
+          "p = (1/3)μmv²_tb .",
+          "p = (3/2)μmv²_tb ."
+        ],
+        "answer": 2,
+        "subItems": [],
+        "answers": [],
+        "answerText": "",
+        "images": [],
+        "tables": []
+      }
+    ],
+    "important": false,
+    "isShared": true
+  },
+  {
     "id": "lib_1797589220003",
     "title": "Lịch sử CK1",
     "updatedAt": "2026-12-23T13:45:21.936Z",
