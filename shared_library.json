@@ -5470,7 +5470,7 @@
   {
     "id": "lib_1797688665109",
     "title": "Hóa Học CK1",
-    "updatedAt": "2026-12-28T10:19:48.667Z",
+    "updatedAt": "2026-12-28T11:17:54.516Z",
     "questionCount": 59,
     "mcCount": 40,
     "tfCount": 8,
@@ -5791,11 +5791,11 @@
           "text": "Hợp chất nào sau đây thuộc loại protein?",
           "options": [
             "Saccharose.",
-            "Triglyceride. C.Albumin.",
-            null,
+            "Triglyceride.",
+            "Albumin.",
             "Cellulose."
           ],
-          "answer": 1,
+          "answer": 2,
           "subItems": [],
           "answers": [],
           "answerText": "",
@@ -6898,11 +6898,11 @@
         "text": "Hợp chất nào sau đây thuộc loại protein?",
         "options": [
           "Saccharose.",
-          "Triglyceride. C.Albumin.",
-          null,
+          "Triglyceride.",
+          "Albumin.",
           "Cellulose."
         ],
-        "answer": 1,
+        "answer": 2,
         "subItems": [],
         "answers": [],
         "answerText": "",
